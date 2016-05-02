@@ -1,0 +1,1 @@
+Placeholder for 0.7 new deployment documentation
