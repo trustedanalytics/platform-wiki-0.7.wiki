@@ -30,6 +30,10 @@ BasePath: /
 GET /rest/invitations
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must have a valid token containing console.admin scope 
+
 #### Responses
 |HTTP Code|Description|Schema|
 |----|----|----|
@@ -53,6 +57,10 @@ GET /rest/invitations
 ```
 POST /rest/invitations
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must have a valid token containing console.admin scope
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -85,6 +93,10 @@ POST /rest/invitations
 DELETE /rest/invitations/{email}
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must have a valid token containing console.admin scope 
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -116,6 +128,10 @@ DELETE /rest/invitations/{email}
 POST /rest/invitations/{email}/resend
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must have a valid token containing console.admin scope 
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -142,10 +158,14 @@ POST /rest/invitations/{email}/resend
 
 * invitations-controller
 
-### Returns list of organizations.
+### Returns list of organizations current user is member of.
 ```
 GET /rest/orgs
 ```
+
+#### Description
+
+Privilege level: Any consumer of this endpoint must have a valid access token
 
 #### Responses
 |HTTP Code|Description|Schema|
@@ -170,6 +190,10 @@ GET /rest/orgs
 ```
 POST /rest/orgs
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must have a valid token containing cloud_controller.admin scope
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -201,6 +225,10 @@ POST /rest/orgs
 GET /rest/orgs/permissions
 ```
 
+#### Description
+
+Privilege level: Any consumer of this endpoint must have a valid access token
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -231,6 +259,10 @@ GET /rest/orgs/permissions
 DELETE /rest/orgs/{org}
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must have a valid token containing cloud_controller.admin scope
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -257,10 +289,14 @@ DELETE /rest/orgs/{org}
 
 * orgs-controller
 
-### Renames organization name.
+### Renames organization name
 ```
 PUT /rest/orgs/{org}/name
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified organization  with OrgManager role, based on valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -289,10 +325,14 @@ PUT /rest/orgs/{org}/name
 
 * orgs-controller
 
-### Getting a list of spaces of given organization
+### Getting a list of spaces of given organization current user has access to.
 ```
 GET /rest/orgs/{org}/spaces
 ```
+
+#### Description
+
+Privilege level: Any consumer of this endpoint must have a valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -324,6 +364,10 @@ GET /rest/orgs/{org}/spaces
 GET /rest/orgs/{org}/users
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified organization based on valid access token
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -354,6 +398,10 @@ GET /rest/orgs/{org}/users
 ```
 POST /rest/orgs/{org}/users
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified organization with OrgManager role, based on valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -388,6 +436,10 @@ POST /rest/orgs/{org}/users
 DELETE /rest/orgs/{org}/users/{user}
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified organization with OrgManager role, based on valid access token
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -420,6 +472,10 @@ DELETE /rest/orgs/{org}/users/{user}
 ```
 POST /rest/orgs/{org}/users/{user}
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified organization with OrgManager role, based on valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -456,6 +512,10 @@ POST /rest/orgs/{org}/users/{user}
 POST /rest/registrations
 ```
 
+#### Description
+
+Privilege level: Consmer of this endpoint requires a valid one-time security code
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -490,6 +550,10 @@ POST /rest/registrations
 GET /rest/registrations/{code}
 ```
 
+#### Description
+
+Privilege level: Consmer of this endpoint requires a valid one-time security code
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -516,10 +580,14 @@ GET /rest/registrations/{code}
 
 * registrations-controller
 
-### Returns list of spaces.
+### Returns list of spaces current user has access to.
 ```
 GET /rest/spaces
 ```
+
+#### Description
+
+Privilege level: Any consumer of this endpoint must have a valid access token
 
 #### Responses
 |HTTP Code|Description|Schema|
@@ -544,6 +612,10 @@ GET /rest/spaces
 ```
 POST /rest/spaces
 ```
+
+#### Description
+
+Privilege level:Consumer of this endpoint must be a member of organization the space is created in with OrgManager role, based on valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -576,6 +648,10 @@ POST /rest/spaces
 DELETE /rest/spaces/{space}
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of organization the specified space is part of, with OrgManager role, based on valid access token
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -606,6 +682,10 @@ DELETE /rest/spaces/{space}
 ```
 GET /rest/spaces/{space}/users
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified space based on valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -638,6 +718,10 @@ GET /rest/spaces/{space}/users
 ```
 POST /rest/spaces/{space}/users
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified space with SpaceManager role, based on valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -672,6 +756,10 @@ POST /rest/spaces/{space}/users
 DELETE /rest/spaces/{space}/users/{user}
 ```
 
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified space with SpaceManager role, based on valid access token
+
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
 |----|----|----|----|----|----|
@@ -704,6 +792,10 @@ DELETE /rest/spaces/{space}/users/{user}
 ```
 POST /rest/spaces/{space}/users/{user}
 ```
+
+#### Description
+
+Privilege level: Consumer of this endpoint must be a member of specified space with SpaceManager role, based on valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -740,6 +832,10 @@ POST /rest/spaces/{space}/users/{user}
 GET /rest/users/current
 ```
 
+#### Description
+
+Privilege level: Any consumer of this endpoint must have a valid access token
+
 #### Responses
 |HTTP Code|Description|Schema|
 |----|----|----|
@@ -763,6 +859,10 @@ GET /rest/users/current
 ```
 PUT /rest/users/current/password
 ```
+
+#### Description
+
+Privilege level: Any consumer of this endpoint must have a valid access token
 
 #### Parameters
 |Type|Name|Description|Required|Schema|Default|
@@ -842,31 +942,31 @@ PUT /rest/users/current/password
 |password||false|string||
 
 
-### Collection??CcOrgPermission??
+### Collection«CcOrgPermission»
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |empty||false|boolean||
 
 
-### Collection??CcSpace??
+### Collection«CcSpace»
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |empty||false|boolean||
 
 
-### Collection??Organization??
+### Collection«Organization»
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |empty||false|boolean||
 
 
-### Collection??Space??
+### Collection«Space»
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |empty||false|boolean||
 
 
-### Collection??User??
+### Collection«User»
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |empty||false|boolean||
@@ -905,14 +1005,16 @@ PUT /rest/users/current/password
 |guid||false|string||
 |manager||false|boolean||
 |name||false|string||
-|spaces||false|Collection??Space??||
+|spaces||false|Collection«Space»||
 
 
 ### RegistrationModel
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |org||false|string||
+|orgGuid||false|string||
 |password||false|string||
+|userGuid||false|string||
 
 
 ### Space
@@ -951,5 +1053,3 @@ PUT /rest/users/current/password
 |Name|Description|Required|Schema|Default|
 |----|----|----|----|----|
 |roles||false|enum (managers, billing_managers, auditors, developers, users) array||
-
-
