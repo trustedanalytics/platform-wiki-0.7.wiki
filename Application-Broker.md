@@ -3,11 +3,11 @@
 
 1. From the Applications page, select the link on your application row **> See details>>** to access the applications overview page.
 
-![Adding an Application to Marketplace Step 1](platform-wiki/wikiImages/TAP_RegisterAppMktPlc_2.jpg)
+![Adding an Application to Marketplace Step 1](platform-wiki/wikiImages/TAP_RegisterAppMktplc_1.jpg)
 
 2. From the application overview page select the tab **> Register in marketplace**.
 
-![Adding an Application to Marketplace Step 2](platform-wiki/wikiImages/TAP_RegisterAppMktplc_1.jpg)
+![Adding an Application to Marketplace Step 2](platform-wiki/wikiImages/TAP_RegisterAppMktplc_2.jpg)
 
 3. Fill out the form provided and select **> Register**.
 
