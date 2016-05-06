@@ -12,7 +12,10 @@ Your new Jupyter instance will now be listed on the **>Data Science >Jupyter** p
 
 ## Working with the Analytics Toolkit from a Jupyter Notebook
 
-1.	Creating a Credentials file: The first time you attempt to use the Analytics Toolkit from a Jupyter Notebook you will need to create your user credentials file.  The following notebook is provided as an example notebook during the creation of your new instance:
-https://github.com/trustedanalytics/jupyter-default-notebooks/blob/master/notebooks/examples/atk/create-credentials.ipynb
-This will generate a file named `myuser-cred.creds`
-Use the credential file in subsequent scripts to connect to the Analytics Toolkit from Jupyter Notebooks.
+### Creating a Credentials file:  
+
+1. Create your user credentials file: [Creating a Credentials File Example Notebook](https://github.com/trustedanalytics/jupyter-default-notebooks/blob/master/notebooks/examples/atk/create-credentials.ipynb) _**This step only needs to be taken the first time you attempt to use the Analytics Toolkit.**_
+
+2. Creating credentials generates a file named `myuser-cred.creds`. This file is necessary when writing scripts to connect to the Analytics Toolkit from Jupyter Notebooks. 
+
+
