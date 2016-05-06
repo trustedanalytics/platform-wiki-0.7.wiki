@@ -3,10 +3,16 @@ To start using the TAP Analytics Toolkit (AT), you'll need to create a new Jupyt
 ## Creating a Jupyter Notebook Instance
 
 1. From the >Home page, select **>Data Science** from the main menu, then select **>Jupyter**.
+
+![](platform-wiki/wikiImages/CreateJupyterInstance_STEP1.jpg)
  
-2. Click inside form field labeled “Instance Name” and assign a name to your instance. 
+2. Click inside form field labeled _Instance Name_ and assign a name to your instance. 
+
+![](platform-wiki/wikiImages/CreateJupyterInstance_STEP2.jpg)
  
 3. Select the button **>Create new Jupyter instance** to create a new instance.  _The button is not available until a name has been provided in the available form field_. 
+
+platform-wiki/wikiImages/CreateJupyterInstance_STEP3.jpg
 
 Your new Jupyter instance will now be listed on the **>Data Science >Jupyter** page.
 
