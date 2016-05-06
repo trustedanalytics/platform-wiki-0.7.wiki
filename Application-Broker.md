@@ -1,4 +1,3 @@
-## **Register an Application in the Marketplace**
 ### From the Console User Interface
 
 * From the Applications page, select the link on your application row **> See details>>** to access the applications overview page.
