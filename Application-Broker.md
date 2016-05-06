@@ -6,7 +6,7 @@
 
 * From the application overview page select the tab **> Register in marketplace**.
 
-![Adding an Application to Marketplace Step 2](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/TAP_RegisterAppMktplc_2.jpg)
+![Adding an Application to Marketplace Step 2](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/TAP_RegisterAppMktPlc_2.jpg)
 
 * Fill out the form provided and select **> Register**.
 
