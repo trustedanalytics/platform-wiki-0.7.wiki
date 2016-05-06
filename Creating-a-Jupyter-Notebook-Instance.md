@@ -1,6 +1,6 @@
 ## Creating a Jupyter Notebook Instance
 
-1. From the >Home page, select **>Data Science** from the main menu, then select **>Jupyter**.
+1. From the **>Home** page, select **>Data Science** from the main menu, then select **>Jupyter**.
  
 2. Click inside form field labeled “Instance Name” and assign a name to your instance. 
  
