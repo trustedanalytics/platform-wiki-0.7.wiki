@@ -1,6 +1,6 @@
 ### From the Console User Interface
 
-* From the Applications page, select the link on your application row **> See details>>** to access the applications overview page.
+* From the Applications page, select the link **> See details>>** in your application row to access the applications overview page.
 
 ![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/TAP_RegisterAppMktplc_1.jpg)
 
