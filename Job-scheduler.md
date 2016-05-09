@@ -9,7 +9,7 @@ Select **>Job Scheduler** from the main menu then select **>Import data**. You w
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_job-name.png)
 
-* `JDBC Uri` - this value can be entered directly or you can fill fields above. Required schema of jdbc uri: 
+* `JDBC Uri` - this value can be entered directly or you can fill in the fields above to create the required schema of jdbc uri: 
 ```
 jdbc:driver://host:port/database_name
 ```
