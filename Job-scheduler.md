@@ -1,7 +1,7 @@
 Job scheduling service. The job scheduler allows users to import data from a SQL database into TAP's HDFS. The data can be imported in batch as well as scheduling periodic automatic updates.
 
 ### Import data from a SQL database
-Inside page `Job Scheduler` you can select `Import data` page to schedule a data import job. You will be prompt to enter some job parameters.
+Select **>Job Scheduler** from the main menu then select **>Import data**. You will be prompted to fill in a form describing the job you are scheduling.
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_navigation.png)
 
