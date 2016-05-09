@@ -37,7 +37,7 @@ jdbc:driver://host:port/database_name
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_set-job-schedule.png)
 ### Job browser
-Selecting **>Job browser** from the main menu will allow you to view scheduled jobs. There are two Tabs available from the **>Job browser** page: `Workflow jobs` and `Coordinator jobs`.
+Selecting **>Job browser** from the main menu will allow you to view scheduled jobs. There are two tabs available from the **>Job browser** page: `Workflow jobs` and `Coordinator jobs`.
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_workflow-jobs.png)
 * `Coordinator jobs` -  Coordinator jobs contain configuration and manage coordinator jobs. You can click on `See details` to get additional information.
