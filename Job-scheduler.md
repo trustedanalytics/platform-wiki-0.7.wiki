@@ -3,7 +3,7 @@ Job scheduling service. The job scheduler allows users to import data from a SQL
 ### Import data from a SQL database
 Select **>Job Scheduler** from the main menu then select **>Import data**. You will be prompted to fill in a form describing the job you are scheduling.
 
-![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_navigation.png)
+![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/DPNG-5860_DOC_JobScheduler_Step1.jpg)
 
 * `Name` - is a name of your job
 
