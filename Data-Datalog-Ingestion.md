@@ -12,6 +12,6 @@
 5.	Select a category to help others find your data easily.
 6.	Select the upload button.
 
-![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/DPNG-7044_DataIngest_Step7.jpg)
-
 Your data set will now be listed in the **>Data Catalog**.
+
+![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/DPNG-7044_DataIngest_Step7.jpg)
