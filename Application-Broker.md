@@ -15,4 +15,6 @@
 Your application will now be available in the **> Services > Marketplace** to others within your organization.
 
 
-### From a CLI
+### Using CLI
+
+TODO
