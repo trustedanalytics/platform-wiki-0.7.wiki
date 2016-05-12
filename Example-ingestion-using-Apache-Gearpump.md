@@ -1,4 +1,6 @@
-## How to deploy and use example Apache Gearpump application - ingestion-ws-kafka-gearpump-hbase
+## How to deploy and use example Apache Gearpump application - [ingestion-ws-kafka-gearpump-hbase](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase)
+
+[Apache Gearpump](http://gearpump.apache.org/) is an open source real-time big data streaming engine.
 
 > This example will use also: hbase-java-api-example and twitter-to-kafka applications.
 
