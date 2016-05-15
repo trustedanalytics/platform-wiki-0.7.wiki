@@ -26,3 +26,8 @@ Your application will now be available in the **> Services > Marketplace** to ot
 `    cf target -o orgContainingYourApp -s spaceContainingYourApp`
 
 * Execute ./register.sh using all hints served by help.
+![register.sh help](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_RegisterShHelp.png)
+
+* You are done :) Your application will be available as a service for all organization within your TAP installation.
+
+* To show it in more attractive way we've prepared demonstration video. It covers registration, provisioning new instance and deregistration.
