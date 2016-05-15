@@ -1,3 +1,6 @@
+## Registering application in catalog
+Application broker is a component that lets you transform your application into offering in marketplace. List of all such offerings is called **catalog**. To inform broker that it should be aware of your app you need to perform steps described below. You can do it either from user interface or command line.
+
 ### From the Console User Interface
 
 * From the Applications page, select the link **> See details>>** in your application row to access the applications overview page.
@@ -17,4 +20,9 @@ Your application will now be available in the **> Services > Marketplace** to ot
 
 ### Using CLI
 
-TODO
+* First of all, you will need to have [application-broker](https://github.com/trustedanalytics/application-broker) repository cloned. Repository's root directory contains register.sh script that you will have to use to register your application. If you are interested in technical details please skim through the code of this script. At a glance, it performs POST requests against broker API.
+* Before executing script, target to space containing your application. Use cf-cli to do so.
+
+`    cf target -o orgContainingYourApp -s spaceContainingYourApp`
+
+* Execute ./register.sh using all hints served by help.
