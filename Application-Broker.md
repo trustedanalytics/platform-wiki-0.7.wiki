@@ -30,4 +30,6 @@ Your application will now be available in the **> Services > Marketplace** to ot
 
 * You are done :) Your application will be available as a service for all organization within your TAP installation.
 
-* To show it in more attractive way we've prepared demonstration video. It covers registration, provisioning new instance and deregistration.
+:information_source: 
+**To show it in more attractive way we've prepared demonstration video.**
+[![Start demo](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_appBrokerDemo.png)](http://www.youtube.com/watch?v=DGD0Wpy0Dbk&t=3m15s)
