@@ -1,6 +1,23 @@
-> [Wiki home](https://github.com/trustedanalytics/platform-wiki/wiki) > [Apache Gearpump](https://github.com/trustedanalytics/platform-wiki/wiki/Apache-Gearpump)
+> [Wiki home](https://github.com/trustedanalytics/platform-wiki/wiki) > [Apache Gearpump](Apache-Gearpump)
 
-## How to deploy and use example Apache Gearpump application - [ingestion-ws-kafka-gearpump-hbase](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase)
+## Example ingestion
+
+ingestion-ws-kafka-gearpump-hbase is an Apache Gearpump application hosted in [TAP repository](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase)
+
+This approach is taken to emphasize that existing ingestions can be enhanced easily by dropping in Apache Gearpump computation DAG that could calculate, aggregate, filter data but also allow for parallel execution and stream forking.
+
+The key component of the pipeline is GearPump application (computation DAG) that:
+
+1. Reads from kafka topic
+2. Splits processing into two streams
+3. One stream just passes the messages to another kafka topic
+4. Second stream:
+  - Processes the message (in this example the processing is simple string reversal)
+  - Persists messages to HBase
+
+See the diagram and more useful information in [project's wiki](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase/wiki).
+
+## How to deploy and use ingestion-ws-kafka-gearpump-hbase
 
 > This example will use also: hbase-java-api-example and twitter-to-kafka applications.
 
