@@ -12,7 +12,10 @@
   - [[FAQs]]
   - [[Common problems and their resolutions]]
 * [Space Shuttle Demo Application](https://github.com/trustedanalytics/space-shuttle-demo)
-* [Example ingestion using Apache Gearpump](https://github.com/trustedanalytics/platform-wiki/wiki/Example-ingestion-using-Apache-Gearpump)
+* [Apache Gearpump](Apache-Gearpump)
+  - [Create Apache Gearpump instance on TAP](Create-Apache-Gearpump-instance-on-TAP)
+  - [Deploy application on Apache Gearpump](Deploy-application-on-Apache-Gearpump)
+  - [Example ingestion using Apache Gearpump](Example-ingestion-using-Apache-Gearpump)
 * [Trusted Analytics JIRA Project](https://trustedanalytics.atlassian.net/)
 * [Building TAP from sources] (Building-TAP-from-sources)
 * PaaS Architecture
