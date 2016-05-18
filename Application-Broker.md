@@ -33,3 +33,13 @@ Your application will now be available in the **> Services > Marketplace** to ot
 :information_source: 
 **To show it in more attractive way we've prepared demonstration video.**
 [![Start demo](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_appBrokerDemo.png)](http://www.youtube.com/watch?v=DGD0Wpy0Dbk&t=3m15s)
+
+
+## Deleting a registered application from the Services Marketplace
+
+1. Select **>Services >Marketplace** from the main menu.
+2. Search for your application in the Marketplace.
+3. Select the **name** of your application (in this example the name of the registered application is “Space-Shuttle-gateway”) to view the services details page.
+4. Select the **>Delete** button.
+5. Confirm your intentions to delete the application.
+Your application will now be removed from the Marketplace. 
