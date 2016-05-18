@@ -1,5 +1,5 @@
 ## Registering application in catalog
-Application broker is a component that lets you transform your application into offering in marketplace. List of all such offerings is called **catalog**. To inform broker that it should be aware of your app you need to perform steps described below. You can do it either from user interface or command line.
+Application broker is a component that lets you transform your application into offering in the TAP services marketplace. List of all such offerings is called **catalog**. To inform broker that it should be aware of your app you need to perform steps described below. You can do it either from user interface or command line.
 
 ### From the Console User Interface
 
