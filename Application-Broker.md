@@ -37,14 +37,14 @@ Your application will now be available in the **> Services > Marketplace** to ot
 
 ## Deleting a registered application from the Services Marketplace
 
-•  Select **>Services >Marketplace** from the main menu.
+* Select **>Services >Marketplace** from the main menu.
 
-•  Search for your application in the Marketplace.
+* Search for your application in the Marketplace.
 
-•  Select the **name** of your application (in this example the name of the registered application is “Space-Shuttle-gateway”) to view the services details page.
+* Select the **name** of your application (in this example the name of the registered application is “Space-Shuttle-gateway”) to view the services details page.
 
-•  Select the **>Delete** button.
+* Select the **>Delete** button.
 
-•  Confirm your intentions to delete the application.
+* Confirm your intentions to delete the application.
 
 Your application will now be removed from the Marketplace. 
