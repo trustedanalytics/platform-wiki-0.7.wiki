@@ -37,6 +37,8 @@ Your application will now be available in the **> Services > Marketplace** to ot
 
 ## Deleting a registered application from the Services Marketplace
 
+### From the Console User Interface
+
 * Select **>Services >Marketplace** from the main menu.
 
 * Search for your application in the Marketplace.
