@@ -21,6 +21,10 @@ See the diagram and more useful information in [project's wiki](https://github.c
 
 > This example will use also: hbase-java-api-example and twitter-to-kafka applications.
 
+This demo ingestion "extends" https://github.com/intel-data/ingestion-ws-kafka-hdfs example. The latter assumes that data are acquired through websockets and sent to kafka (https://github.com/intel-data/ingestion-ws-kafka-hdfs/tree/master/ws2kafka). Please refer to the project pages to see how to deploy and configure ws2kafka.
+
+The following instructions present a variation of the example that reads twitter messages and feeds them to kafka (twitter-to-kafka replaces ws2kafka).
+
 1. Create kafka instance on platform. In this example we will use twitter-to-kafka app, which needs instance named “kafka-twitter-instance”
     * In TAP console go to marketplace and choose “kafka”
     * Create new instance
