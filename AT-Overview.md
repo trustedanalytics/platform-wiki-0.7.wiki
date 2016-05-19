@@ -1,8 +1,8 @@
 > [Wiki Home](Home) ▸ **ATK Overview**
 
-# ATK Overview
+# AT Overview
 
-ATK provides an extensible API for ETL, feature engineering, graph building and query, ML analytics with deep programming language integration.
+AT provides an extensible API for ETL, feature engineering, graph building and query, ML analytics with deep programming language integration.
 
 * Python package for data scientists:
     - Makes Big Data easier to use.
@@ -24,7 +24,7 @@ ATK provides an extensible API for ETL, feature engineering, graph building and 
     - Query. 
     - Machine learning.
 
-[Read the ATK User Documentation](http://trustedanalytics.github.io/atk/) for the full API documentation.
+[Read the AT User Documentation](http://trustedanalytics.github.io/atk/) for the full API documentation.
 
 ## Client installation configuration and usage
 
