@@ -1,0 +1,15 @@
+Apache Spark is a general engine for cluster scale computing.  It provides API's for multiple
+languages including Python, Scala, and SQL.
+
+## Getting Started with Spark
+
+The easiest way to get started with Spark on TAP is within a Jupyter notebook.
+
+# First, [create a Jupyter notebook](Creating-a-Jupyter-Notebook-Instance).
+# Open Jupyter and navigate to **examples/spark/README.ipynb**
+
+The README notebook demonstrates how to create a SparkContext and some simple Spark code.
+The other example notebooks show how to use Spark dataframes, RDD's, streaming, SQL, and
+machine learning with KMeans and Linear Regression.
+
+More information about Spark is available on the [Spark website](http://spark.apache.org/)
