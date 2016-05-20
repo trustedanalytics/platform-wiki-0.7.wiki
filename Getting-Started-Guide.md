@@ -28,5 +28,5 @@ This is a user journey and guide for Getting Started with Trusted Analytics Plat
 
 ## TAP Analytics
 * [Creating a Jupyter Notebook Instance](Creating-a-Jupyter-Notebook-Instance)
-* [Getting Started with AT](Getting-Started-with-AT)
+* [Getting Started with the TAP Analytics Toolkit](Getting-Started-with-AT)
 * [Spark](Spark)
