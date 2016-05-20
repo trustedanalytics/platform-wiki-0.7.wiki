@@ -8,7 +8,7 @@
   - [Platform Administration](Getting-Started-Guide#platform-administration)
   - [Application Development, Deployment and Configuration](Getting-Started-Guide#application-development-deployment-and-configuration)
   - [Working with Data in TAP](Getting-Started-Guide#working-with-data-in-tap)
-  - [TAP Analytics Toolkit (ATK)](Getting-Started-Guide#tap-analytics-toolkit-atk)
+  - [TAP Analytics](Getting-Started-Guide#tap-analytics)
   - [[FAQs]]
   - [[Common problems and their resolutions]]
 * [Space Shuttle Demo Application](https://github.com/trustedanalytics/space-shuttle-demo)
