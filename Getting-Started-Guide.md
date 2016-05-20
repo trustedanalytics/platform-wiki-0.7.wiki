@@ -26,5 +26,7 @@ This is a user journey and guide for Getting Started with Trusted Analytics Plat
 * [A sample application for ingesting data through TAP and Kafka](https://github.com/trustedanalytics/ingestion-ws-kafka-hdfs)
 * [A sample application for reading a dataset from HDFS](https://github.com/trustedanalytics/dataset-reader-sample)
 
-## TAP Analytics Toolkit (ATK)
-* For a full description of the TAP analytics API review the [TAP ATK API Documentation](http://trustedanalytics.github.io/atk/)
+## TAP Analytics
+* [Creating a Jupyter Notebook Instance](Creating-a-Jupyter-Notebook-Instance)
+* [Getting Started with AT](Getting-Started-with-AT)
+* [Spark](Spark)
