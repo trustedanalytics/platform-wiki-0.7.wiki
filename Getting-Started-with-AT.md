@@ -24,4 +24,6 @@ Your new Jupyter instance will now be listed on the **>Data Science >Jupyter** p
 
 2. Creating credentials generates a file named `myuser-cred.creds`. This file is necessary when writing scripts to connect to the Analytics Toolkit from Jupyter Notebooks. 
 
+## API Documentation
 
+Please see [TAP ATK API Documentation](http://trustedanalytics.github.io/atk/)
