@@ -85,6 +85,19 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
     importedgraph.vertices['film'].inspect()
     importedgraph.edges['rating'].inspect()
 
+## USE ORIENTDB-DASHBOARD APPLICATION TO ACCESS ORIENTDB DATABASE
+### Opening OrientDB studio from TAP
+From the Console User Interface > select, the Applications page, search an application name “orientdb-dashboard” > select the URL in your application row to access OrientDB studio webpage.
+
+### Opening an existing OrientDB database
+
+-	From OrientDB studio webpage > select the database name from the drop-down menu > enter the user credentials. The default username is “admin” and password is “admin”, or the root user name and password predefined in the database configuration file. User credentials can be changed once you open the database.
+
+### Changing user credentials, creating users and roles for OrientDB from OrientDB studio
+
+OrientDB studio page > open the database with default credentials > select Security tap, then the default users roles and roles can be modified. New users and roles can be added.
+
+More details for OrientDB studio can be found in http://orientdb.com/docs/2.0/orientdb-studio.wiki/Home-page.html
 
 
 
