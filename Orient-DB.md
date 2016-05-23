@@ -8,7 +8,22 @@ From the Console User Interface:
 
 2. Bind your AnalyticsToolkit new instance with your OrientDB new instance.  See Binding services to discover how to bind two instances.  INSERT LINK TO BINDING INSTANCES HERE. 
 
-3. Use Python to export data from Analytics Toolkit to Orient DB.  See example below: 
+3. Use Python to export data from Analytics Toolkit to Orient DB. 
+
+### Export the graph to OrientDB database
+
+Export to OrientDB API creates OrientDB database with the provided name and exports the ATK graph to it. It returns statistics for the exported data. 
+
+    graph.export_to_orientdb(“DatabaseName”)
+
+### Import data form OrientDB database to ATK in parquet graph format
+
+    Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
+    inspect the imported graph data
+    Importedgraph.vertices['input'].inspect()
+    importedgraph.vertices['input'].inspect()
+    importedgraph.edges['input'].inspect() 
+
 
 ## Example: Export data from Analytics toolkit (ATK) in parquet graph format and import it back to ATK as a new parquet graph
 
@@ -42,4 +57,35 @@ From the Console User Interface:
     frame = ta.Frame(ta.UploadRows(data1, schema))
     frame2 = ta.Frame(ta.UploadRows(data2, schema))
 
+### Create Parquet graph using the given schema and datasets
+    graph = ta.Graph()
+    graph.define_vertex_type('viewer')
+    graph.define_vertex_type('film')
+    graph.define_edge_type('rating', 'viewer', 'film')
+    graph.vertices['viewer'].add_vertices(frame, 'viewer', ['profile'])
+    graph.vertices['film'].add_vertices(frame, 'movie')
+    graph.edges['rating'].add_edges(frame, 'viewer', 'movie', ['rating'])
 
+### Inspect the graph data 
+    graph.vertices['viewer'].inspect()
+    graph.vertices['film'].inspect()
+    graph.edges['rating'].inspect()
+
+### Export the graph to OrientDB database
+
+Export to OrientDB API creates OrientDB database with the provided name and exports the ATK graph to it. It returns statistics for the exported data. 
+
+    graph.export_to_orientdb(“DatabaseName”)
+
+### Import data form OrientDB database to ATK in parquet graph format
+
+    Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
+    inspect the imported graph data
+    Importedgraph.vertices['viewer'].inspect()
+    importedgraph.vertices['film'].inspect()
+    importedgraph.edges['rating'].inspect()
+
+
+
+
+    
