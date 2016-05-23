@@ -9,7 +9,7 @@ The easiest way to get started with Spark on TAP is within a Jupyter notebook.
 
 1. Open Jupyter and navigate to **examples/spark/README.ipynb**
 
-![Accessing Readme files](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen1.jpg)
+![Accessing Readme files](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen1.png)
 
 The README notebook demonstrates how to create a SparkContext and some simple Spark code.
 The other example notebooks show how to use Spark dataframes, RDD's, streaming, SQL, and
