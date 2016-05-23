@@ -16,7 +16,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
     graph.export_to_orientdb(“DatabaseName”)
 
-### Import data form OrientDB database to ATK in parquet graph format
+### Import data form OrientDB database to ATK
 
     Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
     inspect the imported graph data
