@@ -8,7 +8,7 @@ From the Console User Interface:
 
 2. Bind your AnalyticsToolkit new instance with your OrientDB new instance.  See Binding services to discover how to bind two instances.  INSERT LINK TO BINDING INSTANCES HERE. 
 
-3. Use Python to export data from Analytics Toolkit to Orient DB. 
+3. Use Jupyter notebook to export data from Analytics Toolkit to Orient DB.  See Creating a Jupyter Notebook INSERT LINK TO JUPYTER NOTEBOOK HERE. 
 
 ### Export the graph to OrientDB database
 
