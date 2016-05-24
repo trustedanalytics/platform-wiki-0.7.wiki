@@ -87,11 +87,12 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
 ## USE ORIENTDB-DASHBOARD APPLICATION TO ACCESS ORIENTDB DATABASE
 ### Opening OrientDB studio from TAP
-From the Console User Interface > select, the Applications page, search an application name “orientdb-dashboard” > select the URL in your application row to access OrientDB studio webpage.
+1. From the Console User Interface select **>Applications** from the main menu, search for an application named “orientdb-dashboard” 
+2. select the **URL** in your application row to access OrientDB studio webpage.
 
 ### Opening an existing OrientDB database
 
--	From OrientDB studio webpage > select the database name from the drop-down menu > enter the user credentials. The default username is “admin” and password is “admin”, or the root user name and password predefined in the database configuration file. User credentials can be changed once you open the database.
+- From OrientDB studio webpage > select the database name from the drop-down menu > enter the user credentials. The default username is “admin” and password is “admin”, or the root user name and password predefined in the database configuration file. User credentials can be changed once you open the database.
 
 ### Changing user credentials, creating users and roles for OrientDB from OrientDB studio
 
