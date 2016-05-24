@@ -44,8 +44,8 @@
   - [[System Logs]]
   - [[Components and Versions]]
 * [[Migration Instructions]]
+* [[Contributing to TAP]]
+* [FAQs](0.7-FAQs)
 * Release Notes
    - [[2015 09 Release Notes]]
    - [[2016 01 Release Notes]]
-* [[Contributing to TAP]]
-* [FAQs](0.7-FAQs)
