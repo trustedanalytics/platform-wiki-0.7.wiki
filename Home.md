@@ -38,7 +38,7 @@
   - [Deploy Application on Apache Gearpump](Deploy-Application-on-Apache-Gearpump)
   - [Example Ingestion Using Apache Gearpump](Example-Ingestion-Using-Apache-Gearpump)
 * Misc
-  - [[Orient DB]]
+  - [[OrientDB]]
   - [[REST APIs Documentation]]
   - [[Spark-in-TAP]]
   - [[System Logs]]
