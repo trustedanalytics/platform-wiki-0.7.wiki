@@ -31,7 +31,8 @@ AT provides an extensible API for ETL, feature engineering, graph building and q
 ### Creating a toolkit server instance
 
 You can create an Analytics Toolkit for Apache Hadoop* software server directly from Data Scientist View in the Console. Type the desired toolkit server instance name and click the _Create new instance_ button. 
-![Create ATK Server](CreateNewInstanceofAT.jpg)
+
+![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreateNewInstanceofAT.jpg)
 
 ### Installation on Windows*
 
