@@ -20,3 +20,5 @@ machine learning with KMeans and Linear Regression.
 More information about Spark is available on the [Spark website](http://spark.apache.org/)
 
 ###Accessing a Spark CLI from a Jupyter notebook
+1. From a Jupyter notebook select the button **>New** Located in the upper right of the notebook. 
+2. Select **>Terminal** from the sub menu to open a new CLI terminal within the Jupyter notebook. 
