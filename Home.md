@@ -42,10 +42,10 @@
   - [[REST APIs Documentation]]
   - [[Spark-in-TAP]]
   - [[System Logs]]
-  - [FAQs](0.7-FAQs)
   - [[Components and Versions]]
 * [[Migration Instructions]]
 * Release Notes
    - [[2015 09 Release Notes]]
    - [[2016 01 Release Notes]]
 * [[Contributing to TAP]]
+* [FAQs](0.7-FAQs)
