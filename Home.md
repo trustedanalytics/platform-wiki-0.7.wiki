@@ -2,45 +2,44 @@
 
 > See [TAP JIRA](https://trustedanalytics.atlassian.net) to report issue or submit a feature request.
 
-* [Overview of Trusted Analytics Platform](Overview of Trusted Analytics Platform)
-* [Getting Started Guide](Getting Started Guide)
-  - [Platform and Infrastructure Deployment](Getting-Started-Guide)
-  - [Platform Administration](Getting-Started-Guide#platform-administration)
-  - [Application Development, Deployment and Configuration](Getting-Started-Guide#application-development-deployment-and-configuration)
-  - [Working with Data in TAP](Getting-Started-Guide#working-with-data-in-tap)
-  - [TAP Analytics](Getting-Started-Guide#tap-analytics)
-  - [[FAQs]]
-  - [[Common problems and their resolutions]]
-* [Space Shuttle Demo Application](https://github.com/trustedanalytics/space-shuttle-demo)
-* [Apache Gearpump](Apache-Gearpump)
-  - [Create Apache Gearpump instance on TAP](Create-Apache-Gearpump-instance-on-TAP)
-  - [Deploy application on Apache Gearpump](Deploy-application-on-Apache-Gearpump)
-  - [Example ingestion using Apache Gearpump](Example-ingestion-using-Apache-Gearpump)
-* [Trusted Analytics JIRA Project](https://trustedanalytics.atlassian.net/)
-* [Building TAP from sources] (Building-TAP-from-sources)
-* PaaS Architecture
-  - [[System Access Overview]]
-  - [[Application Platform]]
-  - [[Data Platform]]
-  - [[Primitive Services]]
-  - [[ATK as a Service]]
-  - [[Platform User Interface]]
-  - [[REST API documentation]]
-* Use-cases
-  - [High Level Use Case](High Level Use Case)
-  - [Model Development for Data Scientists](Model Development for Data Scientists)
-* Platform Tips and Tricks
+* Trusted Analytics Platform (TAP)
+  - [Overview] (Overview of Trusted Analytics Platform)
+  - [[Platform Security Features]]
+* Getting Started Guide
+  - [Building TAP from sources](Building-TAP-from-sources)
+  - [[Platform Deployment]]
+  - [[Post Deployment Tests]]
+* Platform Administration
+  - [Creating a user account] (0.7-Creating-a-User-Account)
+  - [Inviting users to a TAP instance] (0.7-Inviting-Users)
+  - [Managing users and spaces] (0.7-managing-users-and-spaces)
+* Data Ingestion in TAP
+  - [Data Catalog Ingestion](Data-Catalog-Ingestion)
+  - [Data Import from SQL Sources](Job-scheduler)
+* TAP Analytics Toolkit (AT)
+   - [AT Overview](Analytics-Toolkit-Overview)
+   - [Getting Started with AT] (Getting-Started-with-AT)
+   - [AT API Documentation] (http://trustedanalytics.github.io/atk/)
+* Application Development and Deployment
+  - [Development environment setup](Development-environment-setup)
+  - [Development guidelines](Development-guidelines)
+  - [Deploying your first application](Deploying-your-First-Application)
   - [[Tips and Tricks for Java]]
-  - [[Accessing MySQL DB via PhpMyAdmin]]
-  - [[Using Data Catalog to download files from S3]]
-  - [[Docker Services]]
-  - [[Job submission using Hue]]
-* Platform Security Features
-   - [[Managing User Accounts in Kerberos]]
-* Platform Configurations
-   - [[Pricing Matrix for AWS Deployments]]
-   - [[Pricing Matrix for OpenStack Deployments]]
-* Release Notes
-   - [[2015 09 Release Notes]]
-   - [[2016 01 Release Notes]]
-* [[Contributing to TAP]]
+  - [[Application Broker]]
+* Sample Applications
+  - [Space Shuttle Demo Application](https://github.com/trustedanalytics/space-shuttle-demo)
+  - [Dataset Reader Example](https://github.com/trustedanalytics/dataset-reader-sample)
+  - [Data Ingestion through a Kafka queue] (https://github.com/trustedanalytics/ingestion-ws-kafka-hdfs)
+* [[EnableIoT and GearPump]]
+  - [Create Apache Gearpump Instance](Create-Apache-Gearpump-Instance-on-TAP)
+  - [Deploy Application on Apache Gearpump](Deploy-Application-on-Apache-Gearpump)
+  - [Example Ingestion Using Apache Gearpump](Example-Ingestion-Using-Apache-Gearpump)
+* Misc
+  - [[Orient DB]]
+  - [[REST APIs Documentation]]
+  - [[Spark-in-TAP]]
+  - [[System Logs]]
+  - [FAQs](0.7-FAQs)
+  - [[Components and Versions]]
+* [[Release Notes]]
+* [[Migration Instructions]]
