@@ -4,7 +4,7 @@
 
 From the Console User Interface:
 
-1. Create an instance of OrientDB and an instance of Analytics Toolkit from the **>Services >Marketplace**.  See [Creating a service instance]
+1. Create an instance of OrientDB and an instance of Analytics Toolkit from the **>Services >Marketplace**.  See [Creating a service instance](Creating-a-Service-Instance).
 
 2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services] to discover how to bind two instances.   
 
