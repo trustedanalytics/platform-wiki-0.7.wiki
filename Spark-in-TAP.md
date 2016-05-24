@@ -24,6 +24,6 @@ More information about Spark is available on the [Spark website](http://spark.ap
 
 ![Creating a CLI from a Jupyter Notebook](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen3.jpg) 
 
-- Select **>Terminal** from the sub menu to open a new CLI terminal within the Jupyter notebook. 
+- Select **>Terminal** from the sub menu to open a new terminal within the Jupyter notebook. 
 
 ![Jupyter Spark CLI](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen4.jpg) 
