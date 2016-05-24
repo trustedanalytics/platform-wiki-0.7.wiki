@@ -4,9 +4,9 @@
 
 1. Create an instance of OrientDB and an instance of Analytics Toolkit from the **>Services >Marketplace**.  See [Creating a service instance](Creating-a-Service-Instance).
 
-2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services] to discover how to bind two instances.   
+2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services](Binding-Services) to discover how to bind two instances.   
 
-3. Use Jupyter notebook to export data from Analytics Toolkit to Orient DB.  See [Creating a Jupyter Notebook].
+3. Use Jupyter notebook to export data from Analytics Toolkit to Orient DB.  See [Creating a Jupyter Notebook](Creating-a-jupyter-notebook).
 
 ### Export the graph to OrientDB database
 
