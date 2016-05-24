@@ -18,3 +18,5 @@ machine learning with KMeans and Linear Regression.
 ![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen2.png)
 
 More information about Spark is available on the [Spark website](http://spark.apache.org/)
+
+###Accessing a Spark CLI from a Jupyter notebook
