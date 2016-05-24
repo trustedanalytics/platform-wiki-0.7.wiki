@@ -1,3 +1,4 @@
+* [auth-gateway](auth-gateway-API-0.7)
 * [app-dependency-discoverer](app-dependency-discoverer-API-0.7)
 * [application-broker](application-broker-API-0.7)
 * [app-launcher-helper](app-launcher-helper-API-0.7)
