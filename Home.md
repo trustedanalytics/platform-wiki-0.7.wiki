@@ -45,5 +45,8 @@
   - [FAQs](0.7-FAQs)
   - [[Components and Versions]]
   - [0.7 Details](platform-wiki-0.7-details)
-* [[Release Notes]]
 * [[Migration Instructions]]
+* Release Notes
+   - [[2015 09 Release Notes]]
+   - [[2016 01 Release Notes]]
+* [[Contributing to TAP]]
