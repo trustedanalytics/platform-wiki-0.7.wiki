@@ -39,14 +39,14 @@ Your application will now be available in the **> Services > Marketplace** to ot
 
 ### From the Console User Interface
 
-* Select **>Services >Marketplace** from the main menu.
+1. Select **>Services >Marketplace** from the main menu.
 
-* Search for your application in the Marketplace.
+1. Search for your application in the Marketplace.
 
-* Select the **name** of your application (in this example the name of the registered application is “Space-Shuttle-gateway”) to view the services details page.
+1. Select the **name** of your application to view the services details page.
 
-* Select the **>Delete** button.
+1. Select the **>Delete** button located in the upper right.
 
-* Confirm your intentions to delete the application.
+1. Confirm your intentions to delete the application.
 
 Your application will now be removed from the Marketplace. 
