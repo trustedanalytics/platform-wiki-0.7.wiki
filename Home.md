@@ -41,5 +41,6 @@
   - [[System Logs]]
   - [FAQs](0.7-FAQs)
   - [[Components and Versions]]
+  - [0.7 Details](platform-wiki-0.7-details)
 * [[Release Notes]]
 * [[Migration Instructions]]
