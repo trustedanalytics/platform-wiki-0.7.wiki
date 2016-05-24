@@ -90,7 +90,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
 ### Opening an existing OrientDB database
 
-1. From OrientDB studio webpage > select the database name from the drop-down menu.
+1. From OrientDB studio webpage select the database name from the drop-down menu.
 1. Enter the user credentials. The default username is “admin” and password is “admin”, or the root user name and password are predefined in the database configuration file. User credentials can be changed once you open the database.
 
 ### Changing user credentials, creating users and roles for OrientDB from OrientDB studio
