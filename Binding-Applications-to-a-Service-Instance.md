@@ -1,0 +1,12 @@
+An instance of a service needs to be created in order to bind your application to that service. See [Creating a new Service Instance]. 
+
+1. From the console select >Applications from the main menu.
+
+ 
+1. Search for and select >See Details>> from the row of the application you wish to bind.
+
+
+1. From the application details page select the >Bindings tab to see the services already bound to the application, and a list of the available services to choose from to create new bindings.
+
+ 
+1. You have to restage the app after binding/unbinding a service.  Select the button “Restage” to restage the application.
