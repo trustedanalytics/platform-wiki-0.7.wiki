@@ -83,7 +83,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
     importedgraph.vertices['film'].inspect()
     importedgraph.edges['rating'].inspect()
 
-## Accessing the OrientDB Dashboard from TAP
+## Accessing the OrientDB Dashboard
 ### Opening OrientDB studio from TAP
 1. From the Console User Interface select **>Applications** from the main menu, search for an application named “orientdb-dashboard” 
 2. select the **URL** in your application row to access OrientDB studio webpage.
