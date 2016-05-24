@@ -85,17 +85,19 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
 ## Accessing the OrientDB Dashboard
 ### Opening OrientDB studio from TAP
-1. From the Console User Interface select **>Applications** from the main menu, search for an application named “orientdb-dashboard” 
+1. From the TAP Console User Interface select **>Applications** from the main menu, search for an application named “orientdb-dashboard.” 
 2. select the **URL** in your application row to access OrientDB studio webpage.
 
 ### Opening an existing OrientDB database
 
 1. From OrientDB studio webpage select the database name from the drop-down menu.
+![Opening OrientDB Dashboard](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/OrientDB_Screen1.jpg)
 1. Enter the user credentials. The default username is “admin” and password is “admin”, or the root user name and password are predefined in the database configuration file. User credentials can be changed once you open the database.
 
 ### Changing user credentials, creating users and roles for OrientDB from OrientDB studio
 
 From the OrientDB studio page, open the database with default credentials select **>Security** from the top menu, then the default users roles and roles can be modified. New users and roles can be added.
+![Opening OrientDB Dashboard](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/OrientDB_Screen2.jpg)
 
 More details for OrientDB studio can be found in http://orientdb.com/docs/2.0/orientdb-studio.wiki/Home-page.html
 
