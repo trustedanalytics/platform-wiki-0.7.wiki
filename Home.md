@@ -37,7 +37,7 @@
   - [Create Apache Gearpump Instance](Create-Apache-Gearpump-Instance-on-TAP)
   - [Deploy Application on Apache Gearpump](Deploy-Application-on-Apache-Gearpump)
   - [Example Ingestion Using Apache Gearpump](Example-Ingestion-Using-Apache-Gearpump)
-* Misc
+* Miscellaneous Topics
   - [[OrientDB]]
   - [[REST APIs Documentation]]
   - [[Spark-in-TAP]]
