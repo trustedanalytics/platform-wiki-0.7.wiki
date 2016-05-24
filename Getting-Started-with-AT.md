@@ -3,7 +3,7 @@ To start using the TAP Analytics Toolkit (AT), you'll need to create a new Jupyt
 
 ## Working with the Analytics Toolkit from a Jupyter Notebook
 
-1. Follow the steps to [Create a Jupyter notebook instance.](Creating-a-jupyter-notebook-instance) 
+1. Follow the steps to [create a Jupyter notebook instance.](Creating-a-jupyter-notebook-instance) 
 
 2. Create your user credentials file: [Creating a Credentials File Example Notebook](https://github.com/trustedanalytics/jupyter-default-notebooks/blob/master/notebooks/examples/atk/create-credentials.ipynb) _**This step only needs to be taken the first time you attempt to use the Analytics Toolkit or when switching to a new instance of Analytics Toolkit.**_
 
