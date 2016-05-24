@@ -2,7 +2,8 @@ An instance of a service needs to be created in order to bind your application t
 
 1. From the console select **>Applications** from the main menu.
 
- 
+
+
 1. Search for and select **>See Details>>** from the row of the application you wish to bind.
 
 
