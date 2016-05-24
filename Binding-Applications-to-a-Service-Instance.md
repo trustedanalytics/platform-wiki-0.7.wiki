@@ -1,4 +1,4 @@
-An instance of a service needs to be created in order to bind your application to that service. See [Creating a new Service Instance]. 
+An instance of a service needs to be created in order to bind your application to that service. See [Creating a new Service Instance](Creating-a-Service-Instance). 
 
 1. From the console select **>Applications** from the main menu.
 
