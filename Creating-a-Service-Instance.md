@@ -1,6 +1,5 @@
 1. From the console select **>Services** from the main menu.  Then select **>Marketplace** from the sub menu. 
 
-
 ![Creating A Service Instance from the Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_1.jpg)
  
 2. Search for and select the name of the service needed.  (Yarn has been chosen as the example, but these steps can be used for any service available in the Marketplace)
