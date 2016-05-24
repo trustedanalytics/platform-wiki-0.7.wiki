@@ -47,6 +47,7 @@ Your application will now be available in the **> Services > Marketplace** to ot
 1. Select the **name** of your application to view the services details page.
 
 1. Select the **>Delete** button located in the upper right.
+
 ![Creating A Service Instance from the Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/DeleteBTN.jpg)
 
 1. Confirm your intentions to delete the application.
