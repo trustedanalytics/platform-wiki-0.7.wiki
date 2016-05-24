@@ -19,11 +19,13 @@ machine learning with KMeans and Linear Regression.
 
 More information about Spark is available on the [Spark website](http://spark.apache.org/)
 
-###Accessing a Spark CLI from a Jupyter notebook
-- From a Jupyter notebook select the button **>New** Located in the upper right of the notebook.
+###Accessing a Terminal from Jupyter
+- From the Jupyter dashboard select the button **>New** Located in the upper right.
 
-![Creating a CLI from a Jupyter Notebook](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen3.jpg) 
+![Accessing a Terminal from Jupyter](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen3.jpg) 
 
-- Select **>Terminal** from the sub menu to open a new terminal within the Jupyter notebook. 
+- Select **>Terminal** from the sub menu to open a new terminal within Jupyter. 
 
-![Jupyter Spark CLI](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen4.jpg) 
+![Jupyter Terminal](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/SparkScreen4.jpg) 
+
+Within the terminal Spark commands are available, e.g. spark-shell, spark-submit.
