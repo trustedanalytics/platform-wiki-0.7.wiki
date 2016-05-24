@@ -13,6 +13,9 @@
   - [Creating a user account] (0.7-Creating-a-User-Account)
   - [Inviting users to a TAP instance] (0.7-Inviting-Users)
   - [Managing users and spaces] (0.7-managing-users-and-spaces)
+* Services Marketplace
+  - [[Creating a Service Instance]]
+  - [[Binding Services]]
 * Data Ingestion in TAP
   - [Data Catalog Ingestion](Data-Catalog-Ingestion)
   - [Data Import from SQL Sources](Job-scheduler)
