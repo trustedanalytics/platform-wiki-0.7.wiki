@@ -40,11 +40,9 @@ Your application will now be available in the **> Services > Marketplace** to ot
 ### From the Console User Interface
 
 1. Select **>Services >Marketplace** from the main menu.
-
-1. Search for the application in the Marketplace.
 ![Creating A Service Instance from the Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_1.jpg)
 
-1. Select the **name** of the application to view the services details page.
+1. Search for and select the **name** of the application to view the services details page.
 
 1. Select the **>Delete** button located in the upper right.
 
