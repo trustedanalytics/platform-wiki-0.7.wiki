@@ -6,4 +6,4 @@
 
 4. Select the button **>Create new instance** to begin the process for creating an instance of the service you selected and named. *the button will not be available until you input a name for your instance. 
 
-Your instance will be available in the table “Running Instances” when the install process is complete.  
+Your instance will be available in the table “Running Instances” located below the when the install process is complete.  
