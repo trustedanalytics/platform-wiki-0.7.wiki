@@ -25,7 +25,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
     importedgraph.edges['input'].inspect() 
 
 
-## Example: Export data from Analytics toolkit (ATK) in parquet graph format and import it back to ATK as a new parquet graph
+### Example: Export data from Analytics toolkit (ATK) in parquet graph format and import it back to ATK as a new parquet graph
 
 ### Import the analytics toolkit
     import trustedanalytics as ta
