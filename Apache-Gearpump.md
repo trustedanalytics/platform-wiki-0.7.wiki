@@ -1,4 +1,4 @@
-> [Wiki home](https://github.com/trustedanalytics/platform-wiki/wiki)
+> [Wiki home](wiki)
 
 ## Apache Gearpump
 
