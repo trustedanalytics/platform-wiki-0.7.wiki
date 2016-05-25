@@ -1,4 +1,4 @@
-> [Wiki home](https://github.com/trustedanalytics/platform-wiki/wiki) > [Apache Gearpump](Apache-Gearpump)
+> [Wiki home](https://github.com/trustedanalytics/platform-wiki/wiki) > [Apache Gearpump](EnableIoT-and-GearPump)
 
 ## Example ingestion
 
