@@ -6,7 +6,7 @@ Apache Gearpump can be used standalone, but it a great fit to Trusted Analytics 
 
 TAP console also includes Apache Gearpump section in Data Science tab. Users are able to list service instances there. They can also deploy Apache Gearpump apps directly from TAP console.
 
-* [Create Apache Gearpump instance on TAP](https://github.com/trustedanalytics/platform-wiki/wiki/Create-Apache-Gearpump-instance-on-TAP)
+* [Create Apache Gearpump instance on TAP](Create-Apache-Gearpump-instance-on-TAP)
 * [Deploy application on Apache Gearpump](https://github.com/trustedanalytics/platform-wiki/wiki/Deploy-application-on-Apache-Gearpump)
 * [Example ingestion using Apache Gearpump](https://github.com/trustedanalytics/platform-wiki/wiki/Example-ingestion-using-Apache-Gearpump)
 
