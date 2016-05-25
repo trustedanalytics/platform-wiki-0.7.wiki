@@ -1,4 +1,4 @@
-> [Wiki home](https://github.com/trustedanalytics/platform-wiki-0.7/wiki) > [Apache Gearpump](Apache-Gearpump)
+> [Wiki home](https://github.com/trustedanalytics/platform-wiki-0.7/wiki) > [Apache Gearpump](EnableIoT-and-GearPump)
 
 If you want to create new Apache Gearpump instance on TAP, go to **Services > Marketplace** tab and choose **Apache Gearpump** service:
 
