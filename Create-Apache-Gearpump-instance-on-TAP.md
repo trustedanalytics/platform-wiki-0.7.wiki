@@ -1,4 +1,4 @@
-> [Wiki home](https://github.com/trustedanalytics/platform-wiki/wiki) > [Apache Gearpump](https://github.com/trustedanalytics/platform-wiki/wiki/Apache-Gearpump)
+> [Wiki home](https://github.com/trustedanalytics/platform-wiki-0.7/wiki) > [Apache Gearpump](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Apache-Gearpump)
 
 If you want to create new Apache Gearpump instance on TAP, go to **Services > Marketplace** tab and choose **Apache Gearpump** service:
 
@@ -6,7 +6,7 @@ If you want to create new Apache Gearpump instance on TAP, go to **Services > Ma
 
 Choose, how many workers you want to use and add an instance name:
 
-![Create Apache Gearpump instance on TAP](https://github.com/trustedanalytics/platform-wiki/wiki/wikiImages/apache-gearpump-create-instance-2.png)
+![Create Apache Gearpump instance on TAP](wikiImages/apache-gearpump-create-instance-2.png)
 
 Click "Create new instance".
 > Please be patient - creating new instance can take a few minutes. Please refresh a page after this time and check the instances list.
