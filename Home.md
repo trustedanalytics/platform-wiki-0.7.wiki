@@ -37,6 +37,7 @@
   - [Create Apache Gearpump Instance](Create-Apache-Gearpump-Instance-on-TAP)
   - [Deploy Application on Apache Gearpump](Deploy-Application-on-Apache-Gearpump)
   - [Example Ingestion Using Apache Gearpump](Example-Ingestion-Using-Apache-Gearpump)
+  - [How EnableIoT uses Gearpump](https://github.com/enableiot/iotanalytics-gearpump-rule-engine/wiki)
 * Miscellaneous Topics
   - [[OrientDB]]
   - [[REST APIs Documentation]]
