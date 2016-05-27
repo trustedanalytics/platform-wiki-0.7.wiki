@@ -22,7 +22,9 @@ Your application will now be available in the **> Services > Marketplace** to ot
 
 `    cf target -o orgContainingYourApp -s spaceContainingYourApp`
 
-* Execute ./register.sh using all hints served by help.
+* Execute ./register.sh using all hints served by help. Keep in mind that you need to be targeted to space containing application being registered. Command may look like this:
+
+`./register.sh -b https://appliction-broker.address.com -u admin -p p4sswrd -a awsAccountCreator -n AWSservice -d "AWS account service"`
 ![register.sh help](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_RegisterShHelp.png)
 
 * Your application will now be available as a service for all organization within your TAP installation.
