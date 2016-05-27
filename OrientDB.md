@@ -86,11 +86,19 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 ## Accessing the OrientDB Dashboard
 ### Opening OrientDB studio from TAP
 #### How to deploy OrientDB-dashboard application manually on TAP
+
 1. Setup your environment to run Cloud Foundry commands (CF) on your machine:
 Install CloudFoundry Cli package from https://github.com/cloudfoundry/cli/releases however on RedHat/CentOS you can run these commands instead:
-    “ wget --content-disposition https://cli.run.pivotal.io/stable?release=redhat64 ”  ,this downloads the pre-packaged RPM to your local machine.
 
-Now run the command "sudo yum install <path to the cf_cli RPM>" to install this package.
+    wget --content-disposition https://cli.run.pivotal.io/stable?release=redhat64
+
+,this downloads the pre-packaged RPM to your local machine.
+
+Now run the command 
+
+    sudo yum install <path to the cf_cli RPM>
+
+to install this package.
 To test your "cf-cli" installation please run "cf" command and ensure the usage message is printed.
 
 
