@@ -85,6 +85,28 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
 ## Accessing the OrientDB Dashboard
 ### Opening OrientDB studio from TAP
+#### How to deploy OrientDB-dashboard application manually on TAP
+1. Setup your environment to run Cloud Foundry commands (CF) on your machine:
+Install CloudFoundry Cli package from https://github.com/cloudfoundry/cli/releases however on RedHat/CentOS you can run these commands instead:
+    “ wget --content-disposition https://cli.run.pivotal.io/stable?release=redhat64 ”  ,this downloads the pre-packaged RPM to your local machine.
+
+Now run the command "sudo yum install <path to the cf_cli RPM>" to install this package.
+To test your "cf-cli" installation please run "cf" command and ensure the usage message is printed.
+
+
+
+2.	Deploy OrientDB-dashboard application on TAP
+-	Create a new directory in your Linux machine
+-	Download the zip file of OrientDB-dashboard repository from  https://github.com/trustedanalytics/orientdb-dashboard  in the created directory
+
+-	Unzip it and delete the original zip file or move it to another location
+-	Edit the manifest file, where you can change “orientdb-dashboard” application name and edit the name of your previously created instance of OrientDB service.
+
+
+-	Push your app with the code from your branch “cf push -f <PATH_TO_MANIFEST_FILE>”
+-	To access your OrientDB-dashboard application:
+From the Console User Interface > select, the Applications page, search an application name “orientdb-dashboard” > select the URL in your application row to access OrientDB studio webpage.
+
 1. From the TAP Console User Interface select **>Applications** from the main menu, search for an application named “orientdb-dashboard.” 
 2. select the **URL** in your application row to access OrientDB studio webpage.
 
