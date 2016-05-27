@@ -31,7 +31,7 @@ Your application will now be available in the **> Services > Marketplace** to ot
 
 :information_source: 
 **To show it in more attractive way we've prepared demonstration video.**
-[![Start demo](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_appBrokerDemo.png)](http://www.youtube.com/watch?v=DGD0Wpy0Dbk&t=3m15s)
+[![Start demo](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_appBrokerDemo.png)](https://www.youtube.com/watch?v=HjfvURaNKFw)
 
 
 ## Deleting a registered application from the Services Marketplace
