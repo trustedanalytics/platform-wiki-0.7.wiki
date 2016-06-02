@@ -112,7 +112,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
     Push your app with the code from your branch 
         
-        `“cf push -f <PATH_TO_MANIFEST_FILE>”`
+        “cf push -f <PATH_TO_MANIFEST_FILE>”
 
 2. To access your OrientDB-dashboard application:
 
