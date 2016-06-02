@@ -29,7 +29,7 @@
   - [Deploying your first application](Deploying-your-First-Application)
   - [[Tips and Tricks for Java]]
   - [[Application Broker]]
-  - [Add new component to TAP deployment](https://github.com/trustedanalytics/apployer/#adding-new-appstack-elements-todo)
+  - [Adding new component to TAP deployment](https://github.com/trustedanalytics/apployer/tree/v0.7#adding-new-element-to-tap-deployment)
 * Sample Applications
   - [Space Shuttle Demo Application](https://github.com/trustedanalytics/space-shuttle-demo)
   - [Dataset Reader Example](https://github.com/trustedanalytics/dataset-reader-sample)
