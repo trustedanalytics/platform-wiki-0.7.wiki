@@ -7,7 +7,8 @@
   - [[Platform Security Features]]
 * Getting Started Guide
   - [Building TAP from sources](Building-TAP-from-sources)
-  - [[Platform Deployment]]
+  - [Platform deployment on AWS](0.7-AWS-Platform-Deployment)
+  - [Platform deployment on Openstack](0.7-Openstack-Platform-Deployment)
   - [[Post Deployment Tests]]
 * Platform Administration
   - [Creating a user account] (0.7-Creating-a-User-Account)
@@ -44,6 +45,7 @@
   - [[REST APIs Documentation]]
   - [[Spark-in-TAP]]
   - [[System Logs]]
+  - [Platform deployment architecture](0.7-Platform-Deployment-Architecture)
   - [[Components and Versions]]
 * [[Migration Instructions]]
 * [[Contributing to TAP]]
