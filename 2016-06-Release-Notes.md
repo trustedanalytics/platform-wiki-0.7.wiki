@@ -26,9 +26,9 @@ Users can schedule a data import from a PostgreSql database. The scheduler enabl
 ## Apache Gearpump
 Apache Gearpump is a lightweight real-time big data streaming engine. Apache Gearpump is inspired by recent advances in the Akka framework and a desire to improve on existing streaming frameworks. Gearpump is now integrated with TAP so that users can deploy Apache Gearpump applications directly from TAP console.
 
-This real-time big data streaming engine gets improved integration with TAP 0.7:
-* thanks to SSO, the user can seamlessly move between TAP Console and GearPump Dashboard,
-* one-step DAG deployment from TAP Console enables users to upload jars, configuration files, collect TAP’s services metadata, enter user defined parameters and push apps to Gearpump cluster.
+This real-time big data streaming engine has a better integration with TAP 0.7:
+* SSO is implemented so that a user can seamlessly move between TAP Console and GearPump Dashboard without requiring a second login,
+* One-step DAG deployment from TAP Console enables users to upload jars, configuration files, collect TAP’s services metadata, enter user defined parameters and push applications to Gearpump cluster.
 
 The latest version of Gearpump was used (0.8.0) which allowed for improving YARN deployment immunity to timeouts and lack of resources. 
 
@@ -44,11 +44,10 @@ New Rule Engine has been created which is running on Gearpump to collect and ana
 ## Application Broker
 A new UI option is now provided to make applications available in the marketplace. After pushing an applications to TAP and making it available in the Applications menu, a user can select an application and choose to publish it as a marketplace item as well. This enables users to share and reuse applications within an organization.
 
-Additionally, user is now able to configure any internal component of group being provisioned. Before,  root application was configurable, only. From now, by passing JSON object and providing proper namespaces all dependencies can be populated with their configuration values.
+Additionally, the user is now able to configure any internal component of group being provisioned. Before, root application was configurable, only. From now, by passing JSON object and providing proper namespaces all dependencies can be populated with their configuration values.
 
 ## Version Tracking
 TAP Console exposes versions of core platform components (CDH, CF and core TAP artifacts).
-
 
 Moreover, there there is an option for administrator to access snapshots (performed on a schedule) of all artifacts used in TAP. Snapshots include information regarding running applications, services in marketplace and services in CDH.
 
@@ -86,13 +85,13 @@ HDFS broker was extended to provide two additional plans (create-user-directory,
 
 To further automate this process application broker supports passing parameters to service instances that it creates. In other words we can specify that scoring engine should be started with instance of get-user-directory and as a argument pass path to HDFS directory. During instantiation of scoring engine it will be injected with credentials of technical user that can access particular HDFS directory.
 
-
 Key features provided:
 * data isolation at organization level (see TAP Security Model)
 * seamless integration of artifact/model access between AT and Scoring Engine deployed in the same organization
 * user authenticated submission of Yarn jobs 
 
-## UI Changes
+## UI/UX Changes
+Many changes have been introduced, including:
 * auto logout from WebUI after long inactivity period,
 * new icons in marketplace (Yarn, Jupyter, Cassandra),
 * provide status of asynchronously created services in Console,
