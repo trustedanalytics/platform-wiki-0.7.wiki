@@ -41,17 +41,6 @@ EnableIoT is now ready for new TAP and Gearpump 0.8.0. Code is now open sourced 
 
 New Rule Engine has been created which is running on Gearpump to collect and analyze time series data used in EnableIoT.
 
-## Clustered offerings - K8S on TAP
-Existing service offerings will be extended with clustered & persistent offerings that will be hosted on kubernetes (K8S) cluster.
-
-One has to decide if TAP shall be installed with kubernetes-based offerings - it is an additional step (or upgrade) during installation. Please be aware that such clusters require additional storage and computing resources.
-
-K8S cluster is created when the first clustered service is instantiated. One has to wait some time before using cluster. If the last clustered service is removed also the hosting cluster itself is deleted.
-
-Clustered & persistent services that will be offered are created from custom docker images: ELK, MongoDB, MySQL, PostgreSQL. Those will be provided and enabled in TAP marketplace. Custom images will be stored on private quay repository but can be also built by users as there will be a Dockerfile made available.
-
-Each TAP instance can have up to 10 kubernetes clusters, one cluster per organisation.
-
 ## Application Broker
 A new UI option is now provided to make applications available in the marketplace. After pushing an applications to TAP and making it available in the Applications menu, a user can select an application and choose to publish it as a marketplace item as well. This enables users to share and reuse applications within an organization.
 
