@@ -123,8 +123,5 @@ The following web browsers are compatible with TAP 0.7 release:
 1. TRACS-82: Transfer submission fails with 500 Internal Server Error right after deployment
 
 # Known Defects
-
-1. DPNG-7744: Missing authentication mechanism for kubernetes cassandra service
 1. DPNG-7821: TAP administrator has no permission to submit transfer
-1. DPNG-6147: Cassandra service nodes cannot form a cluster without certificate-based authentication on kubernetes
 1. DPNG-7581: Logsearch fails to deploy in AWS due to MTU problems
