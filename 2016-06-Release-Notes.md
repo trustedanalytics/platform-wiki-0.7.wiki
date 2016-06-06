@@ -124,6 +124,11 @@ CDH has been upgraded to version 5.5.1.
 ## Cloud Foundry Upgrade
 CF has been upgraded to version 222. See Cloud Foundry release notes for more information.
 
+## Browser compatibility
+The following web browsers are compatible with TAP 0.7 release:
+* Google Chrome
+* Firefox
+
 # Fixed Problems & Issues
 1. TRACS-83: Problem in CloudFoundry: provisioning frequently fails during buildpack_php compilation
 1. TRACS-82: Transfer submission fails with 500 Internal Server Error right after deployment
