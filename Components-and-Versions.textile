@@ -1,5 +1,5 @@
 |Core component | Version|
-|CDH |	5.5.1 |
+|CDH |	5.5.1 "CDH Components versions":http://www.cloudera.com/documentation/enterprise/release-notes/topics/cdh_vd_cdh_package_tarball_55.html#concept_x5y_yrd_vl|
 |Cloud Foundry |	2.41.0 |
 
 | Application | Version |
@@ -45,38 +45,28 @@
 
 | Services | Version |
 |arangodb22| 2.2 |
-|atk||
+|atk|20160531|
 |cassandra| 2.2 |
-|cdh||
 |consul| 0.3.1 |
 |couchdb16| 1.6 |
 |elasticsearch13| 1.3 |
 |etcd| 0.4.6 |
-|gateway| |
-|gearpump-dashboard||
-|gearpump||
-|hbase||
-|hdfs||
-|hive||
+|gateway| 0.4.7 |
+|gearpump-dashboard| 0.6.6 |
+|gearpump| 0.6.15|
 |influxdb088| 0.8.8 |
-|jupyter||
-|kafka||
-|kerberos||
+|jupyter|latest|
 |logstash14| 1.4 |
 |memcached14| 1.4 |
 |mongodb26| 2.6 |
 |mongodb30| 3.0 |
 |mosquitto14| 1.4 |
 |mysql56| 5.6 |
-|nats||
 |neo4j21| 2.1 |
 |orientdb| latest|
 |postgresql93| 9.3 |
 |postgresql94| 9.4 |
 |rabbitmq33| 3.3 |
 |redis28| 2.8 |
-|scoring-engine||
-|smtp||
-|yarn||
-|zookeeper-wssb||
-|zookeeper||
+|scoring-engine|20160531|
+|smtp|0.4.1|
