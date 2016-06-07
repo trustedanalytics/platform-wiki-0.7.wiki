@@ -3,82 +3,81 @@
 |Cloud Foundry |	2.41.0 |
 
 | Application | Version |
-|auth-proxy     |0.4.7|
-|auth-gateway   |0.7.8|
-|application-broker     |0.6.3|
-|platform-tests |0.5.53|
-|platform-context       |0.4.25|
 |app-dependency-discoverer      |0.1.2|
-|latest-events-service  |0.4.12|
-|gearpump-dashboard     |0.6.6|
-|service-exposer        |0.2.19|
-|smtp-broker    |0.4.1|
-|service-catalog        |0.4.37|
-|kafka-broker   |0.4.1|
-|zookeeper-wssb-broker  |0.4.1|
-|cdh-broker     |0.4.1|
-|kerberos-broker        |0.4.1|
-|router-metrics-provider        |0.4.11|
-|model-catalog  |0.0.10|
-|user-management        |0.5.45|
-|gateway        |0.4.7|
-|zookeeper-broker       |0.7.6|
 |app-launcher-helper    |0.4.22|
-|platform-snapshot      |0.4.18|
-|hdfs-broker    |0.10.7|
-|hive-broker    |0.4.0|
-|yarn-broker    |0.8.6|
-|hbase-broker   |0.8.6|
-|platform-operations    |0.0.16|
-|scoring-engine |20160531|
-|hdfs-downloader        |0.6.11|
+|application-broker     |0.6.3|
 |atk    |20160531|
-|workflow-scheduler     |0.4.11|
-|dataset-publisher      |0.4.24|
+|auth-gateway   |0.7.8|
+|auth-proxy     |0.4.7|
+|cdh-broker     |0.4.1|
+|console        |0.4.211|
+|das    |0.5.10|
 |data-catalog   |0.4.29|
+|dataset-publisher      |0.4.24|
+|gateway        |0.4.7|
+|gearpump-broker        |0.6.15|
+|gearpump-dashboard     |0.6.6|
+|hbase-broker   |0.8.6|
+|hdfs-broker    |0.10.7|
+|hdfs-downloader        |0.6.11|
+|hdfs-uploader  |0.5.15|
+|hive-broker    |0.4.0|
+|kafka-broker   |0.4.1|
+|kerberos-broker        |0.4.1|
+|latest-events-service  |0.4.12|
 |metadataparser |0.5.15|
 |metrics-provider       |0.4.19|
-|das    |0.5.10|
-|hdfs-uploader  |0.5.15|
-|console        |0.4.211|
-|gearpump-broker        |0.6.15|
+|model-catalog  |0.0.10|
+|platform-context       |0.4.25|
+|platform-operations    |0.0.16|
+|platform-snapshot      |0.4.18|
+|platform-tests |0.5.53|
+|router-metrics-provider        |0.4.11|
+|scoring-engine |20160531|
+|service-catalog        |0.4.37|
+|service-exposer        |0.2.19|
+|smtp-broker    |0.4.1|
+|user-management        |0.5.45|
+|workflow-scheduler     |0.4.11|
+|yarn-broker    |0.8.6|
+|zookeeper-broker       |0.7.6|
+|zookeeper-wssb-broker  |0.4.1|
 
 | Services |
-|postgresql93|
-|mysql56|
-|redis28|
-|mongodb26|
-|couchdb16|
-|neo4j21|
 |arangodb22|
-|rabbitmq33|
-|memcached14|
-|elasticsearch13|
-|logstash14|
-|nats|
-|etcd|
-|consul|
-|rethinkdb|
-|influxdb088|
-|mosquitto14|
-|jupyter|
-|rstudio|
-|postgresql94|
-|mongodb30|
+|atk|
 |cassandra|
-|orientdb|
-|gearpump-dashboard|
-|smtp|
-|kafka|
-|zookeeper-wssb|
 |cdh|
-|kerberos|
+|consul|
+|couchdb16|
+|elasticsearch13|
+|etcd|
 |gateway|
-|zookeeper|
+|gearpump-dashboard|
+|gearpump|
+|hbase|
 |hdfs|
 |hive|
-|yarn|
-|hbase|
+|influxdb088|
+|jupyter|
+|kafka|
+|kerberos|
+|logstash14|
+|memcached14|
+|mongodb26|
+|mongodb30|
+|mosquitto14|
+|mysql56|
+|nats|
+|neo4j21|
+|orientdb|
+|postgresql93|
+|postgresql94|
+|rabbitmq33|
+|redis28|
+|rethinkdb|
 |scoring-engine|
-|atk|
-|gearpump|
+|smtp|
+|yarn|
+|zookeeper-wssb|
+|zookeeper|
