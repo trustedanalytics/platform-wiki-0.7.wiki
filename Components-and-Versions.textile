@@ -43,7 +43,7 @@
 |zookeeper-broker       |0.7.6|
 |zookeeper-wssb-broker  |0.4.1|
 
-| Services | Version |
+| Service | Version |
 |arangodb22| 2.2 |
 |atk|20160531|
 |cassandra| 2.2 |
