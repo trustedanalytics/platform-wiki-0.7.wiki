@@ -118,9 +118,10 @@ The following web browsers are compatible with TAP 0.7 release:
 * Firefox
 
 # Fixed Problems & Issues
-1. TRACS-83: Problem in CloudFoundry: provisioning frequently fails during buildpack_php compilation
-1. TRACS-82: Transfer submission fails with 500 Internal Server Error right after deployment
+1. [TRACS-83](https://trustedanalytics.atlassian.net/browse/TRACS-83): Problem in CloudFoundry: provisioning frequently fails during buildpack_php compilation
+1. [TRACS-82](https://trustedanalytics.atlassian.net/browse/TRACS-82): Transfer submission fails with 500 Internal Server Error right after deployment
 
 # Known Defects
-1. DPNG-7821: TAP administrator has no permission to submit transfer
-1. DPNG-7581: Logsearch fails to deploy in AWS due to MTU problems
+1. [TRACS-137](https://trustedanalytics.atlassian.net/browse/TRACS-137): Shell script to finish the installation doesn't work
+1. [TRACS-138](https://trustedanalytics.atlassian.net/browse/TRACS-138): cdh step failed due to arcadia issue with retrieving package
+1. [TRACS-139](https://trustedanalytics.atlassian.net/browse/TRACS-139): CDH ansible on new deployment occasionally fails on SSH errors
