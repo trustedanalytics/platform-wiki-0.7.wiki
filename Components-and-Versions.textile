@@ -43,41 +43,40 @@
 |zookeeper-broker       |0.7.6|
 |zookeeper-wssb-broker  |0.4.1|
 
-| Services |
-|arangodb22|
-|atk|
-|cassandra|
-|cdh|
-|consul|
-|couchdb16|
-|elasticsearch13|
-|etcd|
-|gateway|
-|gearpump-dashboard|
-|gearpump|
-|hbase|
-|hdfs|
-|hive|
-|influxdb088|
-|jupyter|
-|kafka|
-|kerberos|
-|logstash14|
-|memcached14|
-|mongodb26|
-|mongodb30|
-|mosquitto14|
-|mysql56|
-|nats|
-|neo4j21|
-|orientdb|
-|postgresql93|
-|postgresql94|
-|rabbitmq33|
-|redis28|
-|rethinkdb|
-|scoring-engine|
-|smtp|
-|yarn|
-|zookeeper-wssb|
-|zookeeper|
+| Services | Version |
+|arangodb22| 2.2 |
+|atk||
+|cassandra| 2.2 |
+|cdh||
+|consul| 0.3.1 |
+|couchdb16| 1.6 |
+|elasticsearch13| 1.3 |
+|etcd| 0.4.6 |
+|gateway| |
+|gearpump-dashboard||
+|gearpump||
+|hbase||
+|hdfs||
+|hive||
+|influxdb088| 0.8.8 |
+|jupyter||
+|kafka||
+|kerberos||
+|logstash14| 1.4 |
+|memcached14| 1.4 |
+|mongodb26| 2.6 |
+|mongodb30| 3.0 |
+|mosquitto14| 1.4 |
+|mysql56| 5.6 |
+|nats||
+|neo4j21| 2.1 |
+|orientdb| latest|
+|postgresql93| 9.3 |
+|postgresql94| 9.4 |
+|rabbitmq33| 3.3 |
+|redis28| 2.8 |
+|scoring-engine||
+|smtp||
+|yarn||
+|zookeeper-wssb||
+|zookeeper||
