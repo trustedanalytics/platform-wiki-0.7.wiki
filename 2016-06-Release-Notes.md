@@ -125,3 +125,5 @@ The following web browsers are compatible with TAP 0.7 release:
 1. [TRACS-137](https://trustedanalytics.atlassian.net/browse/TRACS-137): Shell script to finish the installation doesn't work
 1. [TRACS-138](https://trustedanalytics.atlassian.net/browse/TRACS-138): cdh step failed due to arcadia issue with retrieving package
 1. [TRACS-139](https://trustedanalytics.atlassian.net/browse/TRACS-139): CDH ansible on new deployment occasionally fails on SSH errors
+1. [TRACS-140](https://trustedanalytics.atlassian.net/browse/TRACS-140): Cannot push kafka2hdfs on environments with kerberos
+1. [TRACS-141](https://trustedanalytics.atlassian.net/browse/TRACS-141): Creating certain kubernetes instances fails
