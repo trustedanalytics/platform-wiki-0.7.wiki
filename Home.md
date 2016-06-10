@@ -6,7 +6,7 @@
   - [Overview] (Overview of Trusted Analytics Platform)
   - [[Platform Security Features]]
 * Getting Started Guide
-  - [Access to TAP Sources and Binaries]
+  - [[Access to TAP Sources and Binaries]]
   - [Building TAP from sources](Building-TAP-from-sources)
   - [Platform deployment on AWS](0.7-AWS-Platform-Deployment)
   - [Platform deployment on Openstack](0.7-Openstack-Platform-Deployment)
