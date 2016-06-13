@@ -98,26 +98,17 @@ sudo pip install tox
 
 ### Go
 
-1. Install Bison:
+9. Install Go version 1.6 and use it by default:
 
     ```
-    sudo apt-get install bison
+    wget https://storage.googleapis.com/golang/go1.6.linux-amd64.tar.gz
+    mv go/* ~/go1.6
+    rm -Rf go
+    export GOROOT=`echo ~/go1.6`
+    export PATH=$GOROOT/bin:$PATH
     ```
-
-9. Install GVM (Go Version Manager):
-
-    ```
-    bash < <(curl -s -S -L https://raw.githubusercontent.com/moovweb/gvm/master/binscripts/gvm-installer)
-    ```
-
-     If you are using zsh, replace _bash_ with _zsh_.
-
-9. Install Go version 1.4.2 and use it by default:
-
-    ```
-    gvm install go1.4.2
-    gvm use go1.4.2
-    ```
+    
+    Add the those exports to your ~/.bashrc file if you would like to have these variables exported permanently.
 
 9. If you encounter a compilation error, you should update your git client to the latest version.
 
