@@ -7,9 +7,11 @@
   - [[Platform Security Features]]
 * Getting Started Guide
   - [[Access to TAP Sources and Binaries]]
-  - [Building TAP from sources](Building-TAP-from-sources)
-  - [Platform deployment on AWS](0.7-AWS-Platform-Deployment)
-  - [Platform deployment on Openstack](0.7-Openstack-Platform-Deployment)
+  - 0.7-Platform deployment
+    - Dedicated 0.7-artifacts
+      - [Platform deployment on AWS](0.7-AWS-Platform-Deployment)
+      - [Platform deployment on Openstack](0.7-Openstack-Platform-Deployment)
+    - [Building TAP artifacts from sources](Building-TAP-from-sources)
   - [[Post Deployment Tests]]
 * Platform Administration
   - [Creating a user account] (0.7-Creating-a-User-Account)
