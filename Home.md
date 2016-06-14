@@ -11,7 +11,7 @@
     - Dedicated 0.7-artifacts
       - [Platform deployment on AWS](0.7-AWS-Platform-Deployment)
       - [Platform deployment on Openstack](0.7-Openstack-Platform-Deployment)
-    - [Building TAP artifacts from sources](Building-TAP-from-sources)
+    - [Building TAP artifacts from sources (optional)](Building-TAP-from-sources)
   - [[Post Deployment Tests]]
 * Platform Administration
   - [Creating a user account] (0.7-Creating-a-User-Account)
