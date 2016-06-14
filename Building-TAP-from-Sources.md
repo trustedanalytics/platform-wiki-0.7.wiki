@@ -1,27 +1,25 @@
 > [Wiki Home](Home) ▸ **Building TAP from Sources**
 
-> Before you start, make sure that you have the required [ tools ] (Development Environment Setup) installed. You should have completed previous step for infrastructure building ([AWS](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-AWS-Platform-Deployment) or [Openstack](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-Openstack-Platform-Deployment)).
+> Before you start, make sure that you have the required [ tools ] (Development Environment Setup) installed. You should have completed previous step for infrastructure building ([AWS](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-AWS-Platform-Deployment) or [Openstack](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-Openstack-Platform-Deployment)).   
 
 # Building Trusted Analytics Platform artifacts from sources
+### Overview
+Instructions included in [AWS](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-AWS-Platform-Deployment) and [Openstack](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-Openstack-Platform-Deployment) allow to create platform infrastructure with default application layer dedicated for 0.7 release. 
+After edition apps sources or TAP configuration settings application layer on existing TAP environment should be redeployed. [Platform parent](https://github.com/trustedanalytics/platform-parent) is a tool, which builds sources and creates deployable artifacts from TAP applications sources. Having rebuilt artifacts they can be deployed using [apployer](https://github.com/trustedanalytics/apployer/tree/v0.7#Apployer) tool. Apployer component is also responsible for TAP configuration settings, so it has to be used after configurations settings changes.
 
+### Rebuilding TAP artifacts
 1.    Clone [platform-parent](https://github.com/trustedanalytics/platform-parent.git) repository.
-
-1.    Set platform-parent version using command ```git checkout v0.7```
-
+1.    Set platform-parent version using command `git checkout v0.7`
 1.    Create a new directory where prepared artifacts will be stored:
-
       ```
       mkdir <ARTIFACTS_OUTPUT_PATH>
       ```
-
-1.    Enter ```platform-parent/docker``` directory.
-
-1.    Run following command to create docker image: ```./build_tap.sh build```.
-
-1.    Run docker container by executing: ```./build_tap.sh run PLATFORM_PARENT_PATH ARTIFACTS_OUTPUT_PATH --release-tag=v0.7``` where 
+1.    Enter `platform-parent/docker` directory.
+1.    Run following command to create docker image: `./build_tap.sh build`.
+1.    Run docker container by executing: `./build_tap.sh run PLATFORM_PARENT_PATH ARTIFACTS_OUTPUT_PATH --release-tag=v0.7` where: 
 ```
-PLATFORM_PARENT_PATH = path to cloned platform-parent repository
-ARTIFACTS_OUTPUT_PATH = path to directory created in point 3
+PLATFORM_PARENT_PATH - path to cloned platform-parent repository
+ARTIFACTS_OUTPUT_PATH - path to directory created in point 3
 ```
 
 Artifacts should be created and ready to deploy.
