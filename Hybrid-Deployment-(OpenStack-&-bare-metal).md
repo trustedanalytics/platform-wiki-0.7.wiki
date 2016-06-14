@@ -10,7 +10,7 @@ This wiki page describes necessary steps to deploy TAP in a hybrid configuration
 
 ### Preparations specific for bare-metal hosts
 
- * Install latest **CentOS 6.5** x86_64 on 6 hosts (default layout: 3 workers + 3 masters)
+ * Install **CentOS 6.7** x86_64 on 6 hosts (default layout: 3 workers + 3 masters)
  * Make sure you have sufficient amount of memory and disk space:
   * hdd: 100GB root, 2x >=70GB for data (depends on specific usage)
   * ram: >=16GB 
