@@ -1,6 +1,6 @@
 ## Working with data using OrientDB a graph database
 
-### Export data from analytics toolKit (ATK) to OrientDB database
+### Export data from analytics toolKit (AT) to OrientDB database
 
 1. Create an instance of OrientDB and an instance of Analytics Toolkit from the **>Services >Marketplace**.  See [Creating a service instance](Creating-a-Service-Instance).
 
