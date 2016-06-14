@@ -1,6 +1,6 @@
 > [Wiki Home](Home) ▸ **Building TAP from Sources**
 
-> Before you start, make sure that you have the required [ tools ] (Development Environment Setup) installed. You should have completed previous step for infrastructure building ([AWS](https://github.com/ajoskowski/platform-wiki-0.7/wiki/0.7-AWS-Platform-Deployment) or [Openstack](https://github.com/ajoskowski/platform-wiki-0.7/wiki/0.7-Openstack-Platform-Deployment)).
+> Before you start, make sure that you have the required [ tools ] (Development Environment Setup) installed. You should have completed previous step for infrastructure building ([AWS](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-AWS-Platform-Deployment) or [Openstack](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-Openstack-Platform-Deployment)).
 
 # Building Trusted Analytics Platform artifacts from sources
 
