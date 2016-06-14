@@ -14,7 +14,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
     graph.export_to_orientdb(“DatabaseName”)
 
-### Import data form OrientDB database to ATK
+### Import data form OrientDB database to AT
 
     Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
     inspect the imported graph data
@@ -23,7 +23,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
     importedgraph.edges['input'].inspect() 
 
 
-### Example: Export data from Analytics toolkit (ATK) in parquet graph format and import it back to ATK as a new parquet graph
+### Example: Export data from Analytics toolkit (AT) in parquet graph format and import it back to ATK as a new parquet graph
 
 ### Import the analytics toolkit
     import trustedanalytics as ta
@@ -75,7 +75,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
     graph.export_to_orientdb(“DatabaseName”)
 
-### Import data form OrientDB database to ATK in parquet graph format
+### Import data form OrientDB database to AT in parquet graph format
 
     Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
     inspect the imported graph data
