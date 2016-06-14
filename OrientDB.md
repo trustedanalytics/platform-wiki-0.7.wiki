@@ -1,6 +1,6 @@
 ## Working with data using OrientDB a graph database
 
-### Export data from analytics toolKit (AT) to OrientDB database
+### Export data from Analytics ToolKit (AT) to OrientDB database
 
 1. Create an instance of OrientDB and an instance of Analytics Toolkit from the **>Services >Marketplace**.  See [Creating a service instance](Creating-a-Service-Instance).
 
@@ -10,11 +10,11 @@
 
 ### Export the graph to OrientDB database
 
-Export to OrientDB API creates OrientDB database with the provided name and exports the ATK graph to it. It returns statistics for the exported data. 
+Export to OrientDB API creates OrientDB database with the provided name and exports the AT graph to it. It returns statistics for the exported data. 
 
     graph.export_to_orientdb(“DatabaseName”)
 
-### Import data form OrientDB database to AT
+### Import data from OrientDB database to AT
 
     Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
     inspect the imported graph data
@@ -23,7 +23,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
     importedgraph.edges['input'].inspect() 
 
 
-### Example: Export data from Analytics toolkit (AT) in parquet graph format and import it back to ATK as a new parquet graph
+### Example: Export data from AT in parquet graph format and import it back to AT as a new parquet graph
 
 ### Import the analytics toolkit
     import trustedanalytics as ta
@@ -71,7 +71,7 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
 ### Export the graph to OrientDB database
 
-Export to OrientDB API creates OrientDB database with the provided name and exports the ATK graph to it. It returns statistics for the exported data. 
+Export to OrientDB API creates OrientDB database with the provided name and exports the AT graph to it. It returns statistics for the exported data. 
 
     graph.export_to_orientdb(“DatabaseName”)
 
