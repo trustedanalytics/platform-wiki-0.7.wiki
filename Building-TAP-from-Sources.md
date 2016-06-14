@@ -2,7 +2,7 @@
 
 > Before you start, make sure that you have the required [ tools ] (Development Environment Setup) installed. You should have completed previous step for infrastructure building ([AWS](https://github.com/ajoskowski/platform-wiki-0.7/wiki/0.7-AWS-Platform-Deployment) or [Openstack](https://github.com/ajoskowski/platform-wiki-0.7/wiki/0.7-Openstack-Platform-Deployment)).
 
-# Building Trusted Analytics Platform artifacts from sources:
+# Building Trusted Analytics Platform artifacts from sources
 
 1.    Clone [platform-parent](https://github.com/trustedanalytics/platform-parent.git) repository.
 
@@ -26,7 +26,8 @@ ARTIFACTS_OUTPUT_PATH = path to directory created in point 3
 
 Artifacts should be created and ready to deploy.
 
-### Artifacts deployment:
+### Artifacts deployment
+At this stage [apployer](https://github.com/trustedanalytics/apployer/tree/v0.7#Apployer) tool will be used:
 * Enter ```<PLATFORM_PARENT_PATH>/apployer``` directory.
 
 * Follow [setup](https://github.com/trustedanalytics/apployer/tree/v0.7#setup) instructions
