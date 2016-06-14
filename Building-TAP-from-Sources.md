@@ -8,27 +8,31 @@
 
 1.    Set platform-parent version using command ```git checkout v0.7```
 
-1.    Create a new directory where you will keep the prepared artifacts:
+1.    Create a new directory where prepared artifacts will be stored:
 
       ```
-      mkdir <path>
+      mkdir <ARTIFACTS_OUTPUT_PATH>
       ```
 
 1.    Enter ```platform-parent/docker``` directory.
 
 1.    Run following command to create docker image: ```./build_tap.sh build```.
 
-1.    Run docker container by executing: ```./build_tap.sh run PLATFORM_PARENT_PATH ARTIFACTS_OUTPUT_PATH --release-tag=v0.7```. Artifacts will be stored in /artifacts directory on Docker container and in ARTIFACTS_OUTPUT_PATH directory on host machine.
+1.    Run docker container by executing: ```./build_tap.sh run PLATFORM_PARENT_PATH ARTIFACTS_OUTPUT_PATH --release-tag=v0.7``` where 
+```
+PLATFORM_PARENT_PATH = path to cloned platform-parent repository
+ARTIFACTS_OUTPUT_PATH = path to directory created in point 3
+```
 
 Artifacts should be created and ready to deploy.
 
 ### Artifacts deployment:
-* Enter ```platform-parent/apployer``` directory.
+* Enter ```<PLATFORM_PARENT_PATH>/apployer``` directory.
 
-* Follow instructions included in "Setup" paragraph on this site [here](https://github.com/trustedanalytics/apployer/tree/v0.7#setup)
+* Follow [setup](https://github.com/trustedanalytics/apployer/tree/v0.7#setup) instructions
 
 * Fill the fetcher_config.yml file with values corresponding to your TAP instance.
 
-* If you want to, change values in VARIABLES FOR MANUAL CHANGE section of templates/template_variables.yml.
+* If needed change values in VARIABLES FOR MANUAL CHANGE section of templates/template_variables.yml.
 
-* Run apployer deploy command like here: ```apployer deploy -p CF_PASSWORD -o CF_ORG_NAME -s CF_SPACE_NAME PLATFORM_PARENT_ARTIFACTS_OUTPUT_PATH/apps/ https://cf-api.{{ CF_DOMAIN }}```
+* Run apployer deploy command. Example: ```apployer deploy -p CF_PASSWORD -o CF_ORG_NAME -s CF_SPACE_NAME PLATFORM_PARENT_ARTIFACTS_OUTPUT_PATH/apps/ https://cf-api.{{ CF_DOMAIN }}```
