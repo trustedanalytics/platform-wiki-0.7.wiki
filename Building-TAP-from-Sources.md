@@ -5,7 +5,7 @@
 # Building Trusted Analytics Platform artifacts from sources
 ### Overview
 Instructions included in [AWS](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-AWS-Platform-Deployment) and [Openstack](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7-Openstack-Platform-Deployment) allow to create platform infrastructure with default application layer dedicated for 0.7 release. 
-After edition apps sources or TAP configuration settings application layer on existing TAP environment should be redeployed. [Platform parent](https://github.com/trustedanalytics/platform-parent) is a tool, which builds sources and creates deployable artifacts from TAP applications sources. Having rebuilt artifacts they can be deployed using [apployer](https://github.com/trustedanalytics/apployer/tree/v0.7#Apployer) tool. Apployer component is also responsible for TAP configuration settings, so it has to be used after configurations settings changes.
+After edition apps sources or TAP configuration settings application layer on existing TAP environment should be redeployed. [Platform parent](https://github.com/trustedanalytics/platform-parent) is a tool, which builds sources and creates deployable artifacts from TAP applications sources. Rebuilt artifacts can be deployed using [apployer](https://github.com/trustedanalytics/apployer/tree/v0.7#Apployer) tool. Apployer is also responsible for TAP configuration settings (e.g. passwords, services ports etc.), so it has to be run after configuration settings changes.
 
 ### Rebuilding TAP artifacts
 1.    Clone [platform-parent](https://github.com/trustedanalytics/platform-parent.git) repository.
