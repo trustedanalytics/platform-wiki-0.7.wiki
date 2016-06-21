@@ -63,7 +63,7 @@ KrbLoginManager loginManager = KrbLoginManagerFactory.getInstance()
                 .getKrbLoginManagerInstance(kdc, realm);
 ```
 
-Recomended method for authetnication with Kerberos on TAP. Using token, your application will actions as your Cloud Foundry user in Haddop.
+Recomended method for authetnication with Kerberos on TAP. Using token, your application will act as your Cloud Foundry user in Haddop.
 * JWT Token: loginWithKeyTab(String user, String path)
 ```
 String user = krbConf.getProperty(Property.USER).get();
