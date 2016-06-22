@@ -18,7 +18,7 @@ SMTP server configuration occurs in one of following steps.
 If you do not have your own SMTP server you may want to use [AWS Simple Email Service](https://aws.amazon.com/ses/). Please make sure that you have set SES properly according to [AWS SES docs](http://docs.aws.amazon.com/ses/latest/DeveloperGuide/setting-up-ses.html). In this case allowing connections to port 25 (TCP) outside your OpenStack environment will be required.
 
 * Supported OpenStack versions
-    * Mirantis 6.0: ships with Openstack Juno v. 2014.2.1, which requires [workarounds](https://github.com/trustedanalytics/platform-wiki/wiki/Mirantis-OpenStack-Deployment#manual-steps)
+    * Mirantis 6.0: ships with Openstack Juno v. 2014.2.1, which requires [workarounds](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Mirantis-OpenStack-Deployment#manual-steps)
     * RedHat Openstack distribution based on Kilo v. 2015.1.1 
 * Tenant with at least: 128 vCPU, 256GB RAM, 2TB for Root, 2TB for Volumes
 * Networking (neutron) configured with dedicated 4 floating IPs (not limited to random DHCP)
