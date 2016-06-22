@@ -53,7 +53,7 @@ If you do not have your own SMTP server you may want to use [AWS Simple Email Se
 ```
 ## Deploying Openstack
 
-The detailed installation procedure for Mirantis OpenStack, along with possible problem resolutions can be found [here](https://github.com/trustedanalytics/platform-wiki/wiki/Mirantis-OpenStack-Deployment).
+The detailed installation procedure for Mirantis OpenStack, along with possible problem resolutions can be found [here](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Mirantis-OpenStack-Deployment).
 
 ## Configuration steps for new deployment
 > The purpose of this step is to prepare OpenStack tenant for TAP installation. It should take no longer than 20 minutes.
@@ -98,7 +98,7 @@ http://10.91.120.12:5000/v2.0
 ## Local setup
 > The purpose of this step is to verify that your workstation have all necessary tools installed. It should take no longer than 10 minutes.
 
-When logging in for the first time, please follow instructions at: https://github.com/trustedanalytics/platform-wiki/wiki/Platform-Deployment-Procedure-local-setup
+When logging in for the first time, please follow instructions at: https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Platform-Deployment-Procedure-local-setup
 
 
 ## Clone the repo
@@ -161,7 +161,7 @@ Since OpenStack resources aren’t always available when requested, don’t pani
 ## Set up bosh deployment
 > The purpose of this step is to deploy application platform and TAP applications to your environment. It can take up to 2-4 hours, depending on you hardware and network connection.
 
-Follow the instructions from this document: https://github.com/trustedanalytics/platform-wiki/wiki/Platform-Deployment-Procedure:-bosh-deployment
+Follow the instructions from this document: https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Platform-Deployment-Procedure:-bosh-deployment
 
 
 ## Congratulations
