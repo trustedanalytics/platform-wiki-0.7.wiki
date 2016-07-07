@@ -12,14 +12,14 @@ After edition apps sources or TAP configuration settings application layer on ex
 
 ### Rebuilding TAP artifacts
 1.    Clone [platform-parent](https://github.com/trustedanalytics/platform-parent.git) repository.
-1.    Set platform-parent version using command `git checkout v0.7`
+1.    Set platform-parent version using command `git checkout v0.7.1`
 1.    Create a new directory where prepared artifacts will be stored:
       ```
       mkdir <ARTIFACTS_OUTPUT_PATH>
       ```
 1.    Enter `platform-parent/docker` directory.
 1.    Run following command to create docker image: `./build_tap.sh build`.
-1.    Run docker container by executing: `./build_tap.sh run PLATFORM_PARENT_PATH ARTIFACTS_OUTPUT_PATH --release-tag=v0.7` where: 
+1.    Run docker container by executing: `./build_tap.sh run PLATFORM_PARENT_PATH ARTIFACTS_OUTPUT_PATH --release-tag=v0.7.1` where: 
 ```
 PLATFORM_PARENT_PATH - path to cloned platform-parent repository
 ARTIFACTS_OUTPUT_PATH - path to directory created in point 3
