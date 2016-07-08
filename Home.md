@@ -9,8 +9,8 @@
   - [[Access to TAP Sources and Binaries]]
   - Platform deployment
     - [Platform deployment procedure](0.7-Platform-Deployment-Procedure)
-    - [- Platform deployment on AWS](0.7-AWS-Platform-Deployment)
-    - [- Platform deployment on Openstack](0.7-Openstack-Platform-Deployment)
+    -- [Platform deployment on AWS](0.7-AWS-Platform-Deployment)
+    -- [- Platform deployment on Openstack](0.7-Openstack-Platform-Deployment)
     - [Building TAP artifacts from sources (optional)](Building-TAP-from-sources)
   - [[Post Deployment Tests]]
 * Platform Administration
