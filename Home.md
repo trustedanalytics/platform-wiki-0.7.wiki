@@ -58,4 +58,4 @@
    - [[2015 09 Release Notes]]
    - [[2016 01 Release Notes]]
    - [[2016 06 Release Notes]]
-   - [0.7.1 Release Notes](2016 0.7.1 Release Notes)
+   - [2016 0.7.1 Release Notes](0.7.1 Release Notes)
