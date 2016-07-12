@@ -25,10 +25,16 @@ Installing MySQL, Oracle and Teradata requires execution of manual procedure.
  * `$ cf env auth-gateway|grep HDFS_KEYTAB| awk '{print }' > |base64 --decode > authgateway.keytab`
 4. Upload your driver and keytab files to cdh-master-2
 5. Ssh into cdh-master-2
-6. `kinit -kt authgateway.keytab authgateway/sys`
+6. Obtain hdfs superuser identity
+
+  `$ kinit -kt authgateway.keytab authgateway/sys`
+
 7. Put drivers on hdfs directory /user/oozie/share/lib/ using command 
-`hadoop fs -put *.jar /user/oozie/share/lib`
+
+  `$ hadoop fs -put *.jar /user/oozie/share/lib`
+
 8. Restart Oozie in Cloudera Manager
+
 9. Enable database in workflow-scheduler app
 
   `$ cf set-env workflow-scheduler SQOOP_DATABASE_MYSQL true`
