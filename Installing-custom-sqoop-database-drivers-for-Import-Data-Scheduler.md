@@ -17,9 +17,9 @@ Installing MySQL, Oracle and Teradata requires execution of manual procedure.
   `SQOOP_DATABASE_TERADATA: false`
 
 2. Download drivers - please refer to following list of databases with required files
- *  Oracle: ojdbc6.jar
- *  Teradata: terajdbc4.jar, tdgssconfig.jar
- *  Mysql: mysql-connector-java-5.1.6.jar
+ *  Oracle: ojdbc6.jar  [Oracle website](http://www.oracle.com/technetwork/apps-tech/jdbc-112010-090769.html)
+ *  Teradata: terajdbc4.jar, tdgssconfig.jar [Teradata website](https://downloads.teradata.com/download/connectivity/jdbc-driver)
+ *  Mysql: mysql-connector-java-5.1.6.jar [Mysql website](https://dev.mysql.com/downloads/connector/j/)
 3. Get the hdfs superuser keytab (can be obtained from env of auth-gateway or hdfs-broker - it's base64 encoded)
  * `$ cf target -o trustedanalytics -s platform`
  * `$ cf env auth-gateway|grep HDFS_KEYTAB| awk '{print }' > |base64 --decode > authgateway.keytab`
