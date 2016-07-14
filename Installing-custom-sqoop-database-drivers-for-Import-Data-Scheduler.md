@@ -22,7 +22,7 @@ Installing MySQL, Oracle and Teradata requires execution of manual procedure.
  *  Mysql: mysql-connector-java-5.1.6.jar [Mysql website](https://dev.mysql.com/downloads/connector/j/)
 3. Get the hdfs superuser keytab (can be obtained from env of auth-gateway or hdfs-broker - it's base64 encoded)
  * `$ cf target -o trustedanalytics -s platform`
- * `$ cf env auth-gateway|grep HDFS_KEYTAB| awk '{print }' > |base64 --decode > authgateway.keytab`
+ * `$ cf env auth-gateway|grep HDFS_KEYTAB| awk '{print $2}' |base64 --decode > authgateway.keytab`
 4. Upload your driver and keytab files to cdh-master-2
 5. Ssh into cdh-master-2
 6. Obtain hdfs superuser identity
