@@ -43,9 +43,20 @@ Simply select interesting field on the left column, choose value to add to filte
   
 ![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-discover-filters.png)
   
-   
-  
-  
+### Sample investigation
+To show how Kibana may be used in practice lets tackle real-world problem you may stumble upon in TAP. Sometimes you may be too late with using cf-cli log command and all things you wanted to see rolled up. This is due that --recent flag shows just snippet of most recent events. Fortunately all records can be easily seen thanks to Kibana search.
+
+As an example lets consider starting service instance managed by application-broker. Sometimes new service instance (with application underneath) may crash. In this situation Cloud Foundry deletes failed instance automatically. To get information why, we will need kibana instance.
+
+1. Find out what was name for application that failed (in application-broker logs)
+![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-broker-log.jpg)
+2. Set time to look at to recent one (eg. last hour).
+3. Filter by name of crashed application.
+4. Choose fields to display.
+![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-example-search.jpg)
+5. Scroll through the page to locate exception.
+![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-exception-found.jpg)
+
 ## CDH logs
 
 All logs from Cloudera Cluster can be viewed through Cloudera Manager WebGUI.  
