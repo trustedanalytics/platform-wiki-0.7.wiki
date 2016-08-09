@@ -48,7 +48,7 @@ To show how Kibana may be used in practice lets tackle real-world problem you ma
 
 As an example let's consider starting service instance managed by application-broker. Sometimes new service instance (with application underneath) may crash. In this situation Cloud Foundry deletes failed instance automatically. To get information why, we will need Kibana instance.
 
-1. Find out what was the name of the application that failed (in application-broker logs)
+1. Find out what was the name of the application that failed (in application-broker logs). You can use both CF command line interface or Kibana search tool.
 ![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-broker-log.jpg)
 2. Set time to look at to recent one (eg. last hour).
 3. Filter by name of crashed application.
