@@ -44,11 +44,11 @@ Simply select interesting field on the left column, choose value to add to filte
 ![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-discover-filters.png)
   
 ### Sample investigation
-To show how Kibana may be used in practice lets tackle real-world problem you may stumble upon in TAP. Sometimes you may be too late with using cf-cli log command and all things you wanted to see rolled up. This is due that --recent flag shows just snippet of most recent events. Fortunately all records can be easily seen thanks to Kibana search.
+To show how Kibana may be used in practice lets tackle real-world problem you may stumble upon in TAP. Sometimes you may be too late with using Cloud Foundry Command Line Interface (CF CLI) log command and all things you wanted to see rolled up. Logs may not available anymore also, eg. because the crashed instance has been already removed. This is due that --recent flag shows just snippet of most recent events. In case when application does not exist anymore, the “cf logs” command is not available for that application. Fortunately all records can be easily seen thanks to Kibana search.
 
-As an example lets consider starting service instance managed by application-broker. Sometimes new service instance (with application underneath) may crash. In this situation Cloud Foundry deletes failed instance automatically. To get information why, we will need kibana instance.
+As an example let's consider starting service instance managed by application-broker. Sometimes new service instance (with application underneath) may crash. In this situation Cloud Foundry deletes failed instance automatically. To get information why, we will need Kibana instance.
 
-1. Find out what was name for application that failed (in application-broker logs)
+1. Find out what was the name of the application that failed (in application-broker logs)
 ![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-broker-log.jpg)
 2. Set time to look at to recent one (eg. last hour).
 3. Filter by name of crashed application.
