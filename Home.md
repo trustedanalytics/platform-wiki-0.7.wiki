@@ -55,7 +55,6 @@
 * [[Contributing to TAP]]
 * [FAQs](0.7-FAQs)
 * Release Notes
-   - [[0.5.0 Release Notes]]
    - [[0.6.0 Release Notes]]
    - [[0.7.0 Release Notes]]
    - [[0.7.1 Release Notes]]
