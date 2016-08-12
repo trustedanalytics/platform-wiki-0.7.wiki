@@ -6,7 +6,7 @@
 
 ![](img/trustedanalytics-components.png)
 
-# Latest
+# TAP Delivers
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP-platform-purpose.png)
 
