@@ -1,25 +1,25 @@
 > [Wiki Home](Home) ▸ **Data Platform**
 
-> In addition to the managed data services in [[Application Platform]], Trusted Analytics platform includes also a core data hub built on top of Cloudera's distribution of Hadoop (CDH). 
+> In addition to the managed data services in the [[Application Platform]], TAP includes a core data hub built on top of Cloudera's distribution of Hadoop (CDH). 
 
 ## CDH
 
-This Analytics PaaS includes a scalable [Cloudera Enterprise Data Hub](https://s3.amazonaws.com/quickstart-reference/cloudera/hadoop/latest/doc/Cloudera_EDH_on_AWS.pdf). The main components of this PaaS are: 
+This Analytics PaaS includes a scalable [Cloudera Enterprise Data Hub](https://s3.amazonaws.com/quickstart-reference/cloudera/hadoop/latest/doc/Cloudera_EDH_on_AWS.pdf). The main components of CDH are: 
 
 * HBase
 * HDFS 
-* [Kafka](Kafka Cluster)
+* Kafka
 * Spark
 * YARN
 * Zookeeper
 
 ## Cloudera Director
 
-In addition to core CDH components, Trusted Analytics platform also includes recently released [Cloudera Director](http://www.cloudera.com/content/cloudera/en/products-and-services/director.html). The core objective for deploying Director within Trusted Analytics platform is to enable operations and provide:
+In addition to core CDH components, TAP includes recently released the [Cloudera Director](http://www.cloudera.com/content/cloudera/en/products-and-services/director.html). The main objective for deploying Director within TAP is to enable operations and provide:
 
 * Self-service cluster spinup/teardown capability
 * Dynamic scaling for unpredictable workloads
 
-> Cloudera Director is not exposed to end-users; only Trusted Analytics platform Operators have access to it.
+> Cloudera Director is not exposed to end-users; only TAP Operators have access to it.
 
 
