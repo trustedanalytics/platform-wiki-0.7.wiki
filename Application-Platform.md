@@ -1,9 +1,8 @@
 > [Wiki Home](Home) ▸ **Application Platform**
 
-
 ### Cloud Foundry
 
-The core application platform capabilities in this Analytics PaaS is delivered through custom deployment of [Cloud Foundry (CF)](http://docs.cloudfoundry.org/concepts/architecture/) and is composed of the following components:
+The core application platform capabilities in the TAP Analytics PaaS is delivered through custom deployment of [Cloud Foundry (CF)](http://docs.cloudfoundry.org/concepts/architecture/), which is composed of the following components:
 
 * Director
 * Blob store
@@ -17,13 +16,13 @@ The core application platform capabilities in this Analytics PaaS is delivered t
 
 ### CLI
 
-This Analytics PaaS is API-compatible with the open source release of CF and supports the [Command Line Interface (CLI) client for Cloud Foundry](https://github.com/cloudfoundry/cli) (also OSS).
+The TAP Analytics PaaS is API-compatible with the open source release of CF and supports the [Command Line Interface (CLI) client for Cloud Foundry](https://github.com/cloudfoundry/cli) (also OSS).
 
-You can find further documentation CLI [here](http://docs.cloudfoundry.org/devguide/#cf). There is also help available in the CLI client itself. Type `cf help` for more information. Each command also has help output available via `cf [command] --help` or `cf [command] -h`.
+You can find further documentation on CLI [here](http://docs.cloudfoundry.org/devguide/#cf). There is also help available in the CLI client itself. Type `cf help` for more information. Each command also has help output available via `cf [command] --help` or `cf [command] -h`.
   
 ### Managed Services 
 
-In addition to the core platform capabilities offered by CF, the platform also includes a growing set of managed services. These are added as needed: 
+In addition to the core platform capabilities offered by CF, TAP includes a growing set of managed services. Services currently available include: 
 
 * Key/value stores
   - Consul
@@ -54,16 +53,16 @@ These services are managed by the platform and are dedicated in most cases. They
  
 ### Shared Services 
 
-In addition to managed services outlined above, the platform also delivers a set of shared services on top of [[Data Platform]] in a multinode architecture:
+In addition to managed services outlined above, TAP delivers a set of shared services on top of the [[Data Platform]] in a multinode architecture:
 
 * HBase
 * HDFS 
 * Zookeeper
 * YARN
 * Spark
-* [Kafka](Kafka Cluster)
+* Kafka
 
-These multitenant and scalable services are provisioned by the individual service brokers and expose a "slice" of the shared resource pool in the [[Data Platform]] during binding process. 
+These multitenant and scalable services are provisioned by the individual service brokers and expose a "slice" of the shared resource pool in the [[Data Platform]] during the binding process. 
 
 
 
