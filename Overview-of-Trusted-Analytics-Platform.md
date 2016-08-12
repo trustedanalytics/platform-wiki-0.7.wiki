@@ -3,7 +3,7 @@
 > The Trusted Analytics Platform (TAP) is a Platform-as-a-Service cloud stack for data scientists and application developers to build and operate domain-specific applications driven by data analysis at scale.
 
 # Overview 
-
+<!-- for 0.8 we should add some text and an updated diagram -->
 ![](img/trustedanalytics-components.png)
 
 # TAP Delivers
