@@ -12,7 +12,7 @@ The core application platform capabilities in the TAP Analytics PaaS is delivere
 * Agents
 * Cloud platform integration
   - AWS
-  - OpenStack (not validated)
+  - OpenStack (_not_ validated)
 
 ### CLI
 
