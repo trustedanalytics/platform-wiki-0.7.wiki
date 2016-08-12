@@ -4,7 +4,7 @@
 
 1. Download your certificates. Put them in one file in path ``` /etc/nginx/cert.crt ```
 
-9. Be sure that in ``` /etc/nginx/nginx.conf ``` you have those 2 lines:
+9. Be sure that in ``` /etc/nginx/nginx.conf ``` you have those two lines:
 ```
     ssl_certificate /etc/nginx/cert.crt;
     ssl_certificate_key /etc/nginx/cert.key;
