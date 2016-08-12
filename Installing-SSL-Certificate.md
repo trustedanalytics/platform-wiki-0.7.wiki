@@ -4,15 +4,16 @@
 
 1. Download your certificates. Put them in one file in path ``` /etc/nginx/cert.crt ```
 
-9. Be sure that in ``` /etc/nginx/nginx.conf ``` you have those two lines:
+2. Be sure that in ``` /etc/nginx/nginx.conf ``` you have those two lines:
+
 ```
     ssl_certificate /etc/nginx/cert.crt;
     ssl_certificate_key /etc/nginx/cert.key;
 ```
 
-9. Reload nginx ``` service nginx reload ```
+3. Reload nginx ``` service nginx reload ```
 
-9. Verify that a correct certificate is presented: 
+4. Verify that a correct certificate is presented: 
 
     ``
     echo | openssl s_client -connect api.your-instance.com:443 2>/dev/null | openssl x509 -noout -text
