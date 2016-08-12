@@ -16,7 +16,7 @@ The core application platform capabilities in the TAP Analytics PaaS is delivere
 
 ### CLI
 
-The TAP Analytics PaaS is API-compatible with the open source release of CF and supports the [Command Line Interface (CLI) client for Cloud Foundry](https://github.com/cloudfoundry/cli) (also OSS).
+The TAP Analytics PaaS is API-compatible with the open-source release of CF and supports the [Command Line Interface (CLI) client for Cloud Foundry](https://github.com/cloudfoundry/cli) (also OSS).
 
 You can find further documentation on CLI [here](http://docs.cloudfoundry.org/devguide/#cf). There is also help available in the CLI client itself. Type `cf help` for more information. Each command also has help output available via `cf [command] --help` or `cf [command] -h`.
   
@@ -49,7 +49,7 @@ In addition to the core platform capabilities offered by CF, TAP includes a grow
   - SMTP (email sending)
   - ArangoDB (multipurpose NoSQL memory DB)
 
-These services are managed by the platform and are dedicated in most cases. They support a set of predefined plans (for example, small, medium, and large) which can be customized for each deployment.
+These services are managed by the platform and are dedicated in most cases. They support a set of predefined plans (for example, small, medium, and large), which can be customized for each deployment.
  
 ### Shared Services 
 
