@@ -20,6 +20,6 @@ In addition to core CDH components, TAP includes recently released the [Cloudera
 * Self-service cluster spinup/teardown capability
 * Dynamic scaling for unpredictable workloads
 
-> Cloudera Director is _not_ exposed to end-users; only TAP Operators have access to it.
+> Cloudera Director is _not_ exposed to end-users; only TAP system admins have access to it.
 
 
