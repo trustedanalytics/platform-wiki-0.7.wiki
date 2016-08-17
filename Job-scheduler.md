@@ -52,4 +52,7 @@ Selecting **>Job browser** from the main menu will allow you to view scheduled j
   * `Details` - Additional information about workflow job
   * `See logs` - Here you can see logs related to workflow job
 
+## See also
+[FAQ](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Job-scheduler-faq)
 
+[Installing custom database drivers](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Installing-custom-sqoop-database-drivers-for-Import-Data-Scheduler)
