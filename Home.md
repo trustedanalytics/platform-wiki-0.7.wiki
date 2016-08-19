@@ -16,7 +16,7 @@
 * Platform Administration
   - [Inviting users to a TAP instance] (0.7-Inviting-users-to-TAP)
   - [Accessing your user account] (0.7-Accessing-your-user-account)
-  - [Managing organizations, spaces, and users] (0.7-managing-organizations-spaces-and-users)
+  - [Managing organizations, spaces, and users] (0.7-Managing-organizations-spaces-and-users)
 * Services Marketplace
   - [[Creating a Service Instance]]
   - [[Binding Applications to a Service Instance]]
