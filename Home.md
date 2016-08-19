@@ -14,9 +14,9 @@
     - [Building TAP artifacts from sources (optional)](Building-TAP-from-sources)
   - [[Post Deployment Tests]]
 * Platform Administration
-  - [Accessing your user account] (0.7-Accessing-Your-User-Account)
-  - [Inviting users to a TAP instance] (0.7-Inviting-Users)
-  - [Managing users and spaces] (0.7-managing-users-and-spaces)
+  - [Inviting users to a TAP instance] (0.7-Inviting-users-to-TAP)
+  - [Accessing your user account] (0.7-Accessing-your-user-account)
+  - [Managing organizations, spaces, and users] (0.7-managing-orangizations-spaces-and-users)
 * Services Marketplace
   - [[Creating a Service Instance]]
   - [[Binding Applications to a Service Instance]]
