@@ -14,7 +14,7 @@
     - [Building TAP artifacts from sources (optional)](Building-TAP-from-sources)
   - [[Post Deployment Tests]]
 * Platform Administration
-  - [Creating a user account] (0.7-Creating-a-User-Account)
+  - [Accessing your user account] (0.7-Accessing-Your-User-Account)
   - [Inviting users to a TAP instance] (0.7-Inviting-Users)
   - [Managing users and spaces] (0.7-managing-users-and-spaces)
 * Services Marketplace
