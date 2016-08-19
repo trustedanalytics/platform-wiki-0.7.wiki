@@ -7,12 +7,17 @@ The mechanisms of trust embodied in TAP are based on principles of layered defen
 
 TAP architecture centers around two core components – Cloudera Hadoop (CDH) and Cloud Foundry (CF). TAP integrates these two components in a seamless manner. Remaining TAP elements build upon these core components or provide services for them, as follows:
 
- **Amazon Web Services (AWS) or OpenStack** – an Infrastructure as a Service (IaaS) layer needed to operate CDH and CF. It provides APIs for VM creation, storage, and network machinery. 
- **Deployment Automation** – a set of tools and configuration scripts that help deploy the whole system, including end-user applications, in a target environment.
- **Cloudera Distribution of Hadoop (CDH)** – a Big Data software stack.
- **Cloud Foundry (CF)** – platform for developing and hosting cloud applications.
- **TAP Integrated and Custom-Built Services** – This layer is comprised of different types of services for users to create applications. These services include a myriad of component types including primitive open-source services, like MySQL or Redis, as well as in-house developed components, like Data Catalog.
- **End-User Applications** – This layer enables application developers to build custom application on top of the TAP stack by leveraging the platform services.
+**Amazon Web Services (AWS) or OpenStack** – an Infrastructure as a Service (IaaS) layer needed to operate CDH and CF. It provides APIs for VM creation, storage, and network machinery. 
+
+**Deployment Automation** – a set of tools and configuration scripts that help deploy the whole system, including end-user applications, in a target environment.
+
+**Cloudera Distribution of Hadoop (CDH)** – a Big Data software stack.
+
+**Cloud Foundry (CF)** – platform for developing and hosting cloud applications.
+
+**TAP Integrated and Custom-Built Services** – This layer is comprised of different types of services for users to create applications. These services include a myriad of component types including primitive open-source services, like MySQL or Redis, as well as in-house developed components, like Data Catalog.
+
+**End-User Applications** – This layer enables application developers to build custom application on top of the TAP stack by leveraging the platform services.
 
 ## Security Mechanisms
 Platform security includes several well-defined mechanisms to protect applications as well as data:    
