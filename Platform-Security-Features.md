@@ -43,14 +43,6 @@ The organization-level roles include the Org Manager, Org Auditor, and Billing M
 To register a new user, a system administrator sends an email with an invitation to create a user account and a new organization. The registration process starts by generating a Security Code and storing it in a Security Codes Database (a Redis database). Then the [User Management service] (https://github.com/trustedanalytics/user-management) sends the invitation email with a URL with the Security Code using an external SMTP Service. Invited users use the provided URL to access the registration form.
 
 ## Audits and Logs
-The TAP platform provides auditing capabilities on multiple levels.
-
-### Cloud level
-The underlying TAP IaaS providers, such as AWS and OpenStack, support auditing and logging capabilities. They allow logging each change in the underlying infrastructure. More details can be found on their respective sites:
-- [AWS auditing] (https://aws.amazon.com/cloudtrail/)
-- [OpenStack auditing] (https://www.openstack.org/summit/openstack-summit-atlanta-2014/session-videos/presentation/an-overview-of-cloud-auditing-support-for-openstack)
-
-## Audits and Logs
 The TAP platform provides auditing capabilities on multiple levels, as follows:
 
 ### Cloud level
