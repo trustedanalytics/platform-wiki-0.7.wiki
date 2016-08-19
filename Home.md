@@ -19,7 +19,7 @@
   - [Managing organizations, spaces, and users] (0.7-Managing-organizations-spaces-and-users)
 * Services Marketplace
   - [[Creating a service instance]]
-  - [[Binding Applications to a Service Instance]]
+  - [[Binding applications to a service instance]]
 * Data Ingestion in TAP
   - [Data Catalog Ingestion](Data-Catalog-Ingestion)
   - [Data Import from SQL Sources](Job-scheduler)
