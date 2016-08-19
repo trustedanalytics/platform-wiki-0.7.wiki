@@ -18,7 +18,7 @@
   - [Accessing your user account] (0.7-Accessing-your-user-account)
   - [Managing organizations, spaces, and users] (0.7-Managing-organizations-spaces-and-users)
 * Services Marketplace
-  - [[Creating a Service Instance]]
+  - [[Creating a service instance]]
   - [[Binding Applications to a Service Instance]]
 * Data Ingestion in TAP
   - [Data Catalog Ingestion](Data-Catalog-Ingestion)
