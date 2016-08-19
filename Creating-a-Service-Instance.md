@@ -1,9 +1,11 @@
-1. From the console select **>Services** from the main menu.  Then select **>Marketplace** from the sub menu. 
+1. From the TAP console, navigate to **Services** and**Marketplace**, as shown below. 
 ![Creating A Service Instance from the Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_1.jpg)
-1. Search for and select the name of the service needed.  (Yarn has been chosen as the example, but these steps can be used for any service available in the Marketplace)
+1. Search for and select the service you want. (Yarn has been chosen for this example, but these steps apply to any service available in the Marketplace).
 ![Creating A Service Instance from the Marketplace Step 2](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_2.jpg)
-1. From the service details page choose the plan needed, then input a name for your new service instance in the field labeled “Instance Name.”
+1. From the service details page, choose the plan needed, then enter a name for your new service instance in the **Instance Name** field.
 ![Creating A Service Instance from the Marketplace Step 3](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_3.jpg)
-1. Select the button **>Create new instance** to begin the process for creating an instance of the service you selected and named. *the button will not be available until you input a name for your instance. 
+    1. If a key-value pair is needed as a parameter for the service, click the **+ Add an extra parameter link** to show the  fields for one Key-Value pair. Enter the key and value. (You can click the link again to add another key-value pair. You can also remove a key-value pair by clicking the **x** symbol after a pair.)
+1. Click the **Create new instance** button to begin the process for creating an instance of the service you selected and named. (The button is *not* available until you input a name for your instance.) 
 
-Your instance will be available in the table “Running Instances” located below the when the install process is complete.  
+When the install process completes, your instance will be included in the “Running instances ” table at the bottom of the service details page.  
+
