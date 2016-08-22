@@ -1,11 +1,13 @@
-1. From the TAP console, navigate to **Services** and **Marketplace**, as shown below. 
-![Creating A Service Instance from the Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_1.jpg)
-1. Search for and select the service you want. (Yarn has been chosen for this example, but these steps apply to any service available in the Marketplace).
-![Creating A Service Instance from the Marketplace Step 2](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_2.jpg)
-1. From the service details page, choose the plan needed, then enter a name for your new service instance in the field to the left of the **Create new instance** button.
-![Creating A Service Instance from the Marketplace Step 3](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreatingAServiceInstance_3.jpg)
-    1. If a key-value pair is needed as a parameter for the service, click on **+ Add an extra parameter** to show the  fields for one Key-Value pair. Enter the key and value. (You can click the link again to add another key-value pair. You can also remove a key-value pair by clicking the **x** symbol after a pair.)
-1. Click the **Create new instance** button to begin the process for creating an instance of the service you selected and named. (The button is *not* available until you input a name for your instance.) 
-
-When the install process completes, your instance will be included in the “Running instances ” table at the bottom of the service details page.  
+1. From the TAP console main page, select **>Data catalog**, as shown below.
+![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/DPNG-7044_DataIngest_Step1.jpg)
+2. Select the **Submit transfer** tab.
+3. Choose **Link** to input a URL to a data set _or_ **Local path** to activate a **Choose File** file browser button. (_The upload button is *not* active until URL has been provided or a file has been chosen._)
+    1. For a Link, paste the URL to the data set.
+    1. For a local file, use your browser to navigate to the data set file and select it.
+![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/DPNG-7044_DataIngest_Step6.jpg)
+4. Enter a name in the **Title** field to describe the data set.
+5. Select a category to help others find your data easily.
+6. Click the **Upload** button.
+Your data set will now be listed in the **Data Catalog**.
+![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/DPNG-7044_DataIngest_Step7.jpg)
 
