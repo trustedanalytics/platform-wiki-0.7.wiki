@@ -38,7 +38,7 @@
 * Sample Applications
   - [Space Shuttle Demo Application](https://github.com/trustedanalytics/space-shuttle-demo)
   - [Dataset Reader Example](https://github.com/trustedanalytics/dataset-reader-sample)
-  - [Data Ingestion through a Kafka queue] (https://github.com/trustedanalytics/ingestion-ws-kafka-hdfs)
+  - [Data ingestion through a Kafka queue] (https://github.com/trustedanalytics/ingestion-ws-kafka-hdfs)
 * [[EnableIoT and GearPump]]
   - [Create Apache Gearpump Instance](Create-Apache-Gearpump-Instance-on-TAP)
   - [Deploy Application on Apache Gearpump](Deploy-Application-on-Apache-Gearpump)
