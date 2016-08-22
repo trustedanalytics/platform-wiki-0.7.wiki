@@ -8,6 +8,6 @@
 4. Enter a name in the **Title** field to describe the data set.
 5. Select a category to help others find your data easily.
 6. Click the **Upload** button.
-Your data set will now be listed in the **Data Catalog**.
+Your data set will now be listed in the **Data sets** tab of the **Data Catalog**.
 ![Adding an Application to Marketplace Step 1](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/DPNG-7044_DataIngest_Step7.jpg)
 
