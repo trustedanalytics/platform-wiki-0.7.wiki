@@ -21,8 +21,8 @@
   - [[Creating a service instance]]
   - [[Binding applications to a service instance]]
 * Data Ingestion in TAP
-  - [Data Catalog Ingestion](Data-Catalog-Ingestion)
-  - [Data Import from SQL Sources](Job-scheduler)
+  - [Data catalog ingestion](Data-catalog-ingestion)
+  - [Data import from SQL sources](Job-scheduler)
 * TAP Analytics Toolkit (AT)
    - [AT Overview](Analytics-Toolkit-Overview)
    - [Getting Started with AT] (Getting-Started-with-AT)
