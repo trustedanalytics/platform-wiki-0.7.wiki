@@ -65,11 +65,11 @@ Installing additional supported drivers, including MySQL, Oracle, and Teradata, 
 
   `$ cf set-env workflow-scheduler SQOOP_DATABASE_MYSQL true`
 
-Setting env variable 'SQOOP_DATABASE_MYSQL' to 'true' for the workflow-scheduler in org trustedanalytics / space platform as system admin...
+    Setting env variable 'SQOOP_DATABASE_MYSQL' to 'true' for the workflow-scheduler in org trustedanalytics / space platform as system admin...
 
-OK
+    OK
 
->TIP: Use 'cf restage' to ensure your env variable changes take effect, as follows:
-  `$ cf restage workflow-scheduler`
+    **Tip:** Use 'cf restage' to ensure your env variable changes take effect, as follows:
+    `$ cf restage workflow-scheduler`
  
 Once the workflow-scheduler has been restaged, you can import data using the TAP Import Job Scheduler using the newly installed drivers.
