@@ -12,4 +12,4 @@ In particular, job configuration files and imported files are kept in an organiz
 Jobs are scheduled in a yarn queue dedicated for a particular organization on behalf of the user that submitted them. The Oozie server has *no* concept of multitenancy; therefore TAP maintains a list of jobs submitted for a particular organization to be able to display them in the UI. We will look at a higher level of integration to enable the resource manager to retrieve this information in the future.
 
 ## **Q: Does the Job Scheduler provide  an alert mechanism for job incompletions or failures?**
-Currently there are no alerts. The scheduler retrieves statuses of submitted jobs and displays them in the UI. Adding alerts for error handling may be possible in the future.
+Currently there are *no* alerts. The scheduler retrieves statuses of submitted jobs and displays them in the UI. Adding alerts for error handling may be possible in the future.
