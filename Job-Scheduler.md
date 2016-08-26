@@ -1,41 +1,46 @@
-Job scheduling service. The job scheduler allows users to import data from a SQL database into TAP's HDFS. The data can be imported in batch as well as scheduling periodic automatic updates.
+The Job Scheduler allows you to import data from a SQL database into HDFS connected to TAP. Data can be imported in batch mode or by scheduling periodic, automatic updates.
 
 ### Import data from a SQL database
-Select **>Job Scheduler** from the main menu then select **>Import data**. You will be prompted to fill in a form describing the job you are scheduling.
+From the TAP console main menu, navigate to **Job Scheduler** and then  **Import data**.
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/DPNG-5860_DOC_JobScheduler_Step1.jpg)
 
-* `Name` - is a name of your job
+TAP displays a form for you to fill out, starting with a job name, as shown below. Pick a unique name for your job.
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_job-name.png)
 
-* `JDBC Uri` - this value can be entered directly or you can fill in the fields above to create the required schema of jdbc uri: 
+* `JDBC URI` - You can enter the URI directly, or you can fill in the fields above the URI field to create the required schema for the jdbc uri: 
 ```
 jdbc:driver://host:port/database_name
 ```
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_jdbc-uri.png) 
 
-* `Username` and `Password` - these are the credentials to connect to the data source
+* `Username` and `Password` - These are the credentials to connect to the data source
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_username-password.png)
-* `Table` - This is the name of the database table that will be imported into HDFS 
+
+* `Table` - This is the name of the database table to be imported into HDFS. 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_table.png)
-* `Destination dir` - This is the directory where you will import data
-* `Choose import mode` - there are 3 possible modes: `Append`, `Overwrite` and `Incremental`
-  * `Append` - each import will fetch whole table into separate file. Results of previous imports will not be overwritten. Files on hdfs will have names: part-m-00000, part-m-00001 and so on.
-  * `Overwrite` - each import will fetch whole table and overwrite results of previous import.
-  * `Incremental` - import will fetch records starting from `Value` from specified `Column name`. Each next import will fetch records with `Value` higher then last fetched `Value` from specified `Column name`. We recommend using column which is auto-incremented.  
-    * `Column name` - it's column from database, from which `Value` will be checked
-    * `Value` - it's value from which you want import database
+
+* `Destination dir` - This is the directory in the target HDFS where you will store the imported data. **Note:** Make sure you have write access rights to this directory.
+
+* `Choose import mode` - There are 3 import modes available: `Append`, `Overwrite`, and `Incremental`
+  * `Append` - Each import will fetch the whole table into a separate file. Results of previous imports will *not* be overwritten. Files on HDFS will have names in the pattern: `part-m-00000`, `part-m-00001`, and so on.
+  * `Overwrite` - Each import will fetch the entire source table and overwrite results of the previous import, using part-m-00000 for the filename each time.
+  * `Incremental` - The import will fetch records having, in a column identified by `Column name` parameter, values *not* lower than the value provided by the `Value` parameter. Each subsequent import will fetch records with values in the aforementioned column higher than the previously fetched values. For this purpose (identifying ) we recommend using a numeric column, which is auto-incremented.  
+    * `Column name` - The column from the database (unique numeric format), against which `Value` will be checked; used for unique identification of data to be imported.
+    * `Value` - A reference value used to filter out records from the source database - only records with values (in a column identified by ‘Column name’) not smaller than this reference ‘Value’ will be imported.
  
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_import-mode-incremental.png)
-* `Start time` - The start time of your job
-  * Be aware that when you enter `Start time` from the past Oozie will try to catch up execution of jobs from the past.
+
+* `Start time` - The start time of your job.
+  * **Note:** When you enter a `Start time` prior to the current time,, Oozie will try to “catch up” by executing jobs from the past.
 * `End time` - The end time of your job. 
-  * `End time` should be always after `Start time`
-* `Frequency` - The frequency with which your job will be submitted
-* `Timezone` - The id of the time zone of the entered start and end time
+  * `End time` should always be later than `Start time`.
+* `Frequency` - The frequency with which your job will be submitted.
+* `Timezone` - The id of the time zone for the entered start and end time.
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_set-job-schedule.png)
+
 ### Job browser
 Selecting **>Job browser** from the main menu will allow you to view scheduled jobs. There are two tabs available from the **>Job browser** page: `Workflow jobs` and `Coordinator jobs`.
 
