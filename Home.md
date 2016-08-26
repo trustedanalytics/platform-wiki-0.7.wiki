@@ -58,3 +58,4 @@
    - [[0.6.0 Release Notes]]
    - [[0.7.0 Release Notes]]
    - [[0.7.1 Release Notes]]
+   - [[0.7.2 Release Notes]]
