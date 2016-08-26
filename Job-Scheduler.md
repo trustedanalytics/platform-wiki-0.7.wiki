@@ -42,20 +42,22 @@ jdbc:driver://host:port/database_name
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_set-job-schedule.png)
 
 ### Job browser
-Selecting **>Job browser** from the main menu will allow you to view scheduled jobs. There are two tabs available from the **>Job browser** page: `Workflow jobs` and `Coordinator jobs`.
+Selecting **Job Scheduler** then **Job browser** from the TAP main menu allows you to view scheduled jobs. There are two tabs on the **Job browser** page: `Workflow jobs` and `Coordinator jobs`.
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_workflow-jobs.png)
-* `Coordinator jobs` -  Coordinator jobs contain configuration and manage workflow jobs. You can click on `See details` to get additional information.
-  * `Details` - Additional information about coordinator job
 
+* `Workflow jobs` - On this tab, you can see a list of workflow jobs. Workflow jobs represent imports from databases to HDFS. Click on `See details` to the right of a job name for additional information (example shown below).
+![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_details.png)
+  * `Details` - This section provides additional information about the specified workflow job.
+  * `See logs` - This section provides logs related to the specified workflow job.
+You can kill the job by clicking on the **Kill** button.
+
+* `Coordinator jobs` -  This tab contains configuration information and manages workflow jobs. Click on `See details`to the right of a job for additional information (example shown below).
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_coordinator-jobs_details.png)
-  * `Started workflow jobs` - List of workflow jobs spawned by coordinator job. Each workflow job on the list have `See details` field, whcich will redirect you to selected workflow job details.
+  * `Details` - Additional information about the coordinator job.
+  * `Started workflow jobs` - List of workflow jobs spawned by the coordinator job. Each workflow job on the list has a `See details` link, which will redirect you to the selected workflow job details.
 
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_coordinator-started-workflows.png)
-* `Workflow jobs` - In this page you can see list of workflow jobs. Workflow job represent import from database to hdfs.  You can click on `See details` to get additional information:
-![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_details.png)
-  * `Details` - Additional information about workflow job
-  * `See logs` - Here you can see logs related to workflow job
 
 ## See also
 [Job Scheduler FAQ](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Job-scheduler-faq)
