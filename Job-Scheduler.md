@@ -26,14 +26,14 @@ jdbc:driver://host:port/database_name
 * `Choose import mode` - There are 3 import modes available: `Append`, `Overwrite`, and `Incremental`
   * `Append` - Each import will fetch the whole table into a separate file. Results of previous imports will *not* be overwritten. Files on HDFS will have names in the pattern: `part-m-00000`, `part-m-00001`, and so on.
   * `Overwrite` - Each import will fetch the entire source table and overwrite results of the previous import, using part-m-00000 for the filename.
-  * `Incremental` - The import will fetch records having, in a column identified by `Column name` parameter, values *not* lower than the value provided by the `Value` parameter. Each subsequent import will fetch records with values in the aforementioned column higher than the previously fetched values. For this purpose (identifying ) we recommend using a numeric column, which is auto-incremented.  
+  * `Incremental` - The import will fetch records having, in a column identified by `Column name` parameter, values *not* lower than the value provided by the `Value` parameter. Each subsequent import will fetch records with values in the aforementioned column higher than the previously fetched values. For this purpose (identifying), we recommend using a numeric column, which is auto-incremented.  
     * `Column name` - The column from the database (unique numeric format), against which `Value` will be checked; used for unique identification of data to be imported.
     * `Value` - A reference value used to filter out records from the source database - only records with values (in a column identified by ‘Column name’) not smaller than this reference ‘Value’ will be imported.
  
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_import-mode-incremental.png)
 
 * `Start time` - The start time of your job.
-  * **Note:** When you enter a `Start time` prior to the current time,, Oozie will try to “catch up” by executing jobs from the past.
+  * **Note:** When you enter a `Start time` prior to the current time, Oozie will try to “catch up” by executing jobs from the past.
 * `End time` - The end time of your job. 
   * `End time` should always be later than `Start time`.
 * `Frequency` - The frequency with which your job will be submitted.
