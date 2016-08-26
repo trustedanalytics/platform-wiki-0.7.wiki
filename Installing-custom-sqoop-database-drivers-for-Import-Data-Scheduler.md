@@ -67,8 +67,6 @@ Installing additional supported drivers, including MySQL, Oracle, and Teradata, 
 
     Setting env variable 'SQOOP_DATABASE_MYSQL' to 'true' for the workflow-scheduler in org trustedanalytics / space platform as system admin...
 
-    OK
-
     **Tip:** Use 'cf restage' to ensure your env variable changes take effect, as follows:
     `$ cf restage workflow-scheduler`
  
