@@ -13,10 +13,12 @@ TAP displays a form for you to fill out, starting with a job name, as shown belo
 ```
 jdbc:driver://host:port/database_name
 ```
-Choose optional extra JDBC URI parameters, for example, to turn on SSL for postresql connection:
+You can add optional JDBC URI parameters, for example, to turn on SSL for postresql connection:
 ```
 jdbc:postgresql://host:port/database_name?ssl=true&sslfactory=org.postgresql.ssl.NonValidatingFactory
 ```
+(Please note that parameters are driver-specific, check database driver documentation for details)
+
 ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/TAP_job-scheduler_jdbc-uri.png) 
 
 * `Username` and `Password` - These are the credentials to connect to the data source
