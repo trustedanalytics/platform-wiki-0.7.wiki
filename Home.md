@@ -4,6 +4,7 @@
 
 * Trusted Analytics Platform (TAP)
   - [Overview] (Overview of Trusted Analytics Platform)
+  - [Walking Through the TAP Console](Walking Through the TAP Console)
   - [[Platform Security Features]]
 * Getting Started Guide
   - [[Access to TAP Sources and Binaries]]
