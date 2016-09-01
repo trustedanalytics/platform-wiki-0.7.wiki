@@ -20,7 +20,7 @@ You can also add some extra parameters for your application, like a Kafka topic 
 
 Check the resultant arguments, and when you are satisfied they are correct, click the **Deploy** button to complete deployment.
 
-> IIn general, deployment time depends on your environment and jar size. Deployment can range from less than a minute up to several minutes. For this example, it will typically take less than a minute.
+> In general, deployment time depends on your environment and jar size. For most examples, it will typically take less than a minute.
 
 When deployment successfully completes, you are returned to the Apache Gearpump screen. Select **Go to dashboard**.
 
