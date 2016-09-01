@@ -15,7 +15,7 @@ The key component of the pipeline is the Gearpump application (computation DAG),
   - Processes the message (in this example, the processing is simple string reversal)
   - Persists messages to HBase
 
-See the diagram and description in [project's wiki](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase/wiki).
+See the diagram and description in the [project's wiki](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase/wiki).
 
 ## How to deploy and use ingestion-ws-kafka-gearpump-hbase
 
