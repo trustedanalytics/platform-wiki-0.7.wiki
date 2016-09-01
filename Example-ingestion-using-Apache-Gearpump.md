@@ -56,7 +56,7 @@ The following instructions present a variation of the example that reads Twitter
 1. Create a GearPump instance or deploy an existing one:
     * In the TAP console, select **Data Science > GearPump**,
     * (If you do not have an instance, create one now),
-    * Click the **Deploy App** link to the right of the chosen instance name,
+    * Click the **Deploy application** link to the right of the chosen instance name,
     * Choose the Gearpump application jar (from ingestion-ws-kafka-gearpump-hbase/gearpump),
     * Add extra parameters:
         * inputTopic – topicIn
