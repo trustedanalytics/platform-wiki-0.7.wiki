@@ -2,7 +2,7 @@
 
 ## Example ingestion
 
-ingestion-ws-kafka-gearpump-hbase is an Apache Gearpump application hosted in [TAP repository](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase). It extends another example, [ingestion-ws-kafka-hdfs](https://github.com/trustedanalytics/ingestion-ws-kafka-hdfs).
+ingestion-ws-kafka-gearpump-hbase is an Apache Gearpump application hosted in the [TAP repository](https://github.com/trustedanalytics/ingestion-ws-kafka-gearpump-hbase). It extends another example, [ingestion-ws-kafka-hdfs](https://github.com/trustedanalytics/ingestion-ws-kafka-hdfs).
 
 This example shows that existing ingestions can be enhanced easily by dropping in an Apache Gearpump computation DAG that could calculate, aggregate, and filter data, while also allowing for parallel execution and stream forking.
 
