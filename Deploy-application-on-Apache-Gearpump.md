@@ -1,6 +1,6 @@
 > [Wiki home](https://github.com/trustedanalytics/platform-wiki/wiki) > [Apache Gearpump](EnableIoT-and-GearPump)
 
-To deploy an application on Apache Gearpump, you must first [create an instance of this service](Create-Apache-Gearpump-instance-on-TAP). Once you have one, navigate to the **Data Science > Apache Gearpump** tab. Then choose "Deploy application" next to your instance.
+To deploy an application on Apache Gearpump, you must first [create an instance of this service](Create-Apache-Gearpump-instance-on-TAP). Once you have one, navigate to the **Data Science > Apache Gearpump** tab. Then click **Deploy application** next to your instance.
 
 ![Create Apache Gearpump instance on TAP](wikiImages/apache-gearpump-deploy-app-1.png)
 
