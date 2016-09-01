@@ -14,7 +14,7 @@ In the next section, there is a Resultant Arguments field for services data that
 
 ![Create Apache Gearpump instance on TAP](wikiImages/apache-gearpump-deploy-app-3.png)
 
-You can also add some extra parameters for your application, like a Kafka topic name, using key-value pairs. Fields for the first pair are displayed by default. Click on **+Add an extra parameter** for each key-value pair you wish to provide, then enter the information for that pair.
+You can also add some extra parameters for your application, like a Kafka topic name, using key-value pairs. Fields for the first pair are displayed by default. Click on **+Add an extra parameter** for each key-value pair you want to provide, then enter the information for that pair.
 
 ![Create Apache Gearpump instance on TAP](wikiImages/apache-gearpump-deploy-app-4.png)
 
