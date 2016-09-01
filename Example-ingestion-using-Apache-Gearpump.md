@@ -8,13 +8,9 @@ This example shows that existing ingestions can be enhanced easily by dropping i
 
 The key component of the pipeline is the Gearpump application (computation DAG), which:
 
-
 1. Reads from a Kafka topic
-
 2. Splits processing into two streams
-
 3. One stream simply passes the messages to another Kafka topic
-
 4. The second stream:
   - Processes the message (in this example, the processing is simple string reversal)
   - Persists messages to HBase
