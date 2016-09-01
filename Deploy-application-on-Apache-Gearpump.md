@@ -26,7 +26,7 @@ When deployment successfully completes, you are returned to the Apache Gearpump 
 
 ![Create Apache Gearpump instance on TAP](wikiImages/apache-gearpump-deploy-app-5.png)
 
-When the Dashboard is displayed, navigate to the "Applications" tab. You will see your application on the list.
+When the Dashboard is displayed, navigate to the **Applications** tab. You will see your application on the list.
 
 ![Create Apache Gearpump instance on TAP](wikiImages/apache-gearpump-deploy-app-6.png)
 
