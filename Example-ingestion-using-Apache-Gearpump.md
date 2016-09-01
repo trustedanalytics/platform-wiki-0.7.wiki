@@ -26,19 +26,19 @@ This ingestion demo extends the https://github.com/intel-data/ingestion-ws-kafka
 The following instructions present a variation of the example that reads Twitter messages and feeds them to Kafka (twitter-to-kafka replaces ws2kafka).
 
 1. Create a Kafka instance on the platform. In this example, we are using the twitter-to-kafka app, which needs its instance named “kafka-twitter-instance”
-   * In the TAP console, navigate to **Services** and **Marketplace**  and choose “kafka”.
-   * Create a new instance.
+   * In the TAP console, navigate to **Services > Marketplace**  and choose “kafka”.
+   * Click **Create a new instance**.
 1. Create an HBase instance on the platform. In this example, we are using the hbase-java-api-example, which needs an instance named “hbase1”
-   * In the TAP console, navigate to **Services** and **Marketplace** and choose “hbase”.
-   * Choose the Shared** tab.
-   * Create a new instance.
+   * In the TAP console, navigate to **Services > Marketplace** and choose “hbase”.
+   * Choose the **Shared** tab.
+   * Click **Create a new instance**.
 1. Deploy both applications, twitter-to-kafka and hbase-java-api-example, (see the documentation for these components) on TAP.
     * As a KAFKA_TOPIC in the twitter-to-kafka environment variable set, for example “topicIn”
 1. Get the zookeeper uri:
     * In the TAP console, select **Services > Instances**,
     * Create a key for “hbase1”,
     * Click ”Export Keys” in the upper right corner,
-    * Near the key that was just created, click “+ Add to exports”,
+    * Near the key that was just created, click **+ Add to exports**,
     * At the bottom of the screen, find the “exported Keys” section, then your instance, credentials, and the zookeeperUri. Copy this uri:
         * ``"credentials":{ ... "zookeeperUri": "<<COPY THIS VALUE, example value: cdh-master-0.node.domain.consul:2181,cdh-master-5.node.domain.consul:2181,cdh-master-2.node.domain.consul:2181/kafka>>"}``
 1. Now generate the output topic table for the ingestion-ws-kafka-gearpump-hbase example:
@@ -56,7 +56,7 @@ The following instructions present a variation of the example that reads Twitter
 1. Create a GearPump instance or deploy an existing one:
     * In the TAP console, select **Data Science > GearPump**,
     * (If you do not have an instance, create one now),
-    * Click the “Deploy App” link to the right of the chosen instance name,
+    * Click the **Deploy App** link to the right of the chosen instance name,
     * Choose the Gearpump application jar (from ingestion-ws-kafka-gearpump-hbase/gearpump),
     * Add extra parameters:
         * inputTopic – topicIn
