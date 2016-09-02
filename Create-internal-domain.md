@@ -5,11 +5,17 @@
 1. Choose your internal domain name
 1. Change **Type** to **Private Hosted Zone for Amazon VPC**
 1. Select **VPC ID** where you want to have internal domain
+
+  ![](wikiImages/create-hosted-zone.png)
+
 1. Click **Create** - It will automatically open details for newly created hosted zone
 1. Click **Create Record Set**
 1. Type `*` in **Name** field
 1. Set **Type** to **A - IPv4 address**
 1. Enter NGINX EIP address to **Value** field
+
+  ![](wikiImages/create-record-set.png)
+
 1. Click **Create**
 
 # Create config for internal domain in NGINX
