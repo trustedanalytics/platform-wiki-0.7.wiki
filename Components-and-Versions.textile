@@ -1,3 +1,5 @@
+This page lists the versions for TAP 0.7 components. If you have updated to a later release, the Release Notes for your update will list the updated component versions.
+
 |Core component | Version|
 |CDH |	5.5.1 "CDH Components versions":http://www.cloudera.com/documentation/enterprise/release-notes/topics/cdh_vd_cdh_package_tarball_55.html#concept_x5y_yrd_vl|
 |Cloud Foundry |	2.41.0 |
