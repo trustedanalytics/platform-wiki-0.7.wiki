@@ -17,7 +17,7 @@ The README notebook demonstrates how to create a SparkContext and some simple Sp
 
 The other example notebooks show how to use Spark dataframes, RDDs, streaming, SQL, and machine learning with K-Means and Linear Regression.
 
-![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/Spark_Screen_V7_New1.png)
+![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/Spark_Screen_7_New1.png)
 
 More information about Spark is available on the [Spark website](http://spark.apache.org/)
 
