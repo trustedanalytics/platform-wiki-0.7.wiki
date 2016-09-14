@@ -1,20 +1,20 @@
-## Working with data using OrientDB a graph database
+## Working with data using OrientDB graph database
 
-### Export data from Analytics ToolKit (AT) to OrientDB database
+### Export data from Analytics Toolkit to OrientDB database
 
-1. Create an instance of OrientDB and an instance of Analytics Toolkit from the **>Services >Marketplace**.  See [Creating a service instance](Creating-a-Service-Instance).
+1. Create an instance of OrientDB and an instance of the Analytics Toolkit from TAP **Services >Marketplace**.  See [Creating a service instance](Creating-a-Service-Instance).
 
-2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services](Binding-Services) to discover how to bind two instances.   
+2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services](Binding-Services) to learn how to bind two instances.   
 
-3. Use Jupyter notebook to export data from Analytics Toolkit to Orient DB.  See [Creating a Jupyter Notebook](Creating-a-jupyter-notebook).
+3. Use Jupyter notebook to export data from the Analytics Toolkit to OrientDB.  See [Creating a Jupyter Notebook](Creating-a-jupyter-notebook).
 
-### Export the graph to OrientDB database
+### Export a graph to OrientDB database
 
-Export to OrientDB API creates OrientDB database with the provided name and exports the AT graph to it. It returns statistics for the exported data. 
+The export to OrientDB API creates an OrientDB database with the specified name and exports the Analytics Toolkit graph to the database. The API returns summary statistics for the exported data. 
 
     graph.export_to_orientdb(“DatabaseName”)
 
-### Import data from OrientDB database to AT
+### Import data from OrientDB database to Analytics Toolkit
 
     Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
     inspect the imported graph data
@@ -23,9 +23,9 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
     importedgraph.edges['input'].inspect() 
 
 
-### Example: Export data from AT in parquet graph format and import it back to AT as a new parquet graph
+### Example: Export data from the Analytics Toolkit in Parquet graph format to OrientDB database and import it back as a new Parquet graph
 
-### Import the analytics toolkit
+### Import the Analytics Toolkit
     import trustedanalytics as ta
     ta.connect(“atk_credentials_file”)
 
@@ -71,11 +71,9 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
 ### Export the graph to OrientDB database
 
-Export to OrientDB API creates OrientDB database with the provided name and exports the AT graph to it. It returns statistics for the exported data. 
-
     graph.export_to_orientdb(“DatabaseName”)
 
-### Import data form OrientDB database to AT in parquet graph format
+### Import data from OrientDB database to Analytics Toolkit in Parquet graph format
 
     Importedgraph = ta.Graph(ta.OrientDBGraph(“DatabaseName”)
     inspect the imported graph data
@@ -85,56 +83,52 @@ Export to OrientDB API creates OrientDB database with the provided name and expo
 
 ## Accessing the OrientDB Dashboard
 ### Opening OrientDB studio from TAP
-#### How to deploy OrientDB-dashboard application manually on TAP
+#### How to deploy the OrientDB-dashboard application manually on TAP
 
 1. Setup your environment to run Cloud Foundry commands (CF) on your machine:
-    Install CloudFoundry Cli package from https://github.com/cloudfoundry/cli/releases however on RedHat/CentOS you can run these commands instead:
+Install the CloudFoundry CLI package from https://github.com/cloudfoundry/cli/releases. On RedHat/CentOS, however, run these commands instead:
 
-        wget --content-disposition https://cli.run.pivotal.io/stable?release=redhat64
+        ‘wget --content-disposition https://cli.run.pivotal.io/stable?release=redhat64’
 
     This downloads the pre-packaged RPM to your local machine.
 
-    Now run the command to install this package.
+Now run the command to install this package:
 
-        sudo yum install <path to the cf_cli RPM>
+        ‘sudo yum install <path to the cf_cli RPM>’
 
-    To test your "cf-cli" installation please run "cf" command and ensure the usage message is printed.
+To test your ‘cf-cli’ installation, run the ‘cf’ command and verify that the usage message is displayed.
 
-2. Deploy OrientDB-dashboard application on TAP
+2. Deploy the OrientDB-dashboard application on TAP
 
-    Create a new directory in your Linux machine
+Create a new directory in your Linux machine.
 
-    Download the zip file of OrientDB-dashboard repository from  https://github.com/trustedanalytics/orientdb-dashboard  in the created directory
+Download the zip file of OrientDB-dashboard repository from  https://github.com/trustedanalytics/orientdb-dashboard  in the created directory
 
-    Unzip it and delete the original zip file or move it to another location
+Unzip it and delete the original zip file or move it to another location.
 
-    Edit the manifest file, where you can change “orientdb-dashboard” application name and edit the name of your previously created instance of OrientDB service.
+Edit the manifest file, changing the “orientdb-dashboard” application name to  the name of your previously created instance of the OrientDB service.
 
-    Push your app with the code from your branch 
+Push your app with the code from your branch. 
         
-        “cf push -f <PATH_TO_MANIFEST_FILE>”
+       ‘cf push -f <PATH_TO_MANIFEST_FILE>’
 
 2. To access your OrientDB-dashboard application:
 
-    From the Console User Interface > select, the Applications page, search an application name “orientdb-dashboard” > select the URL in your application row to access OrientDB studio webpage.
+From the TAP console,  navigate to **Applications** and search for an application name “orientdb-dashboard”.
 
-    From the TAP Console User Interface select **>Applications** from the main menu, search for an application named “orientdb-dashboard.” 
+Click on the URL in your application row to access the OrientDB studio webpage.
 
-    Select the **URL** in your application row to access OrientDB studio webpage.
+
 
 ### Opening an existing OrientDB database
 
-1. From OrientDB studio webpage select the database name from the drop-down menu.
+1. From the OrientDB studio webpage, select the database name from the drop-down menu, as shown below.
 ![Opening OrientDB Dashboard](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/OrientDB_Screen1.png)
-1. Enter the user credentials. The default username is “admin” and password is “admin”, or the root user name and password are predefined in the database configuration file. User credentials can be changed once you open the database.
+1. Enter the user credentials. The default username is “admin” and password is “admin”, or the root user name and password are predefined in the database configuration file. (You can change user credentials once you open the database.)
 
 ### Changing user credentials, creating users and roles for OrientDB from OrientDB studio
 
-From the OrientDB studio page, open the database with default credentials select **>Security** from the top menu, then the default users roles and roles can be modified. New users and roles can be added.
+From the OrientDB studio page, open the database with default credentials and select **>Security** from the top-level menu. You can then select the default users roles or modify them. New users and roles can be added.
 ![Opening OrientDB Dashboard](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/OrientDB_Screen2.png)
 
-More details for OrientDB studio can be found in http://orientdb.com/docs/2.0/orientdb-studio.wiki/Home-page.html
-
-
-
-    
+More information for OrientDB studio can be found at http://orientdb.com/docs/2.0/orientdb-studio.wiki/Home-page.html
