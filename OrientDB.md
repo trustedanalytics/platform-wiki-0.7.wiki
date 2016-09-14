@@ -4,7 +4,7 @@
 
 1. Create an instance of OrientDB and an instance of the Analytics Toolkit from TAP **Services >Marketplace**.  See [Creating a service instance](Creating-a-Service-Instance).
 
-2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services](Binding-Services) to learn how to bind two instances.   
+2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Binding-applications-to-a-service-instance) to learn how to bind two instances.   
 
 3. Use Jupyter notebook to export data from the Analytics Toolkit to OrientDB.  See [Creating a Jupyter Notebook](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Creating-a-Jupyter-Notebook-Instance).
 
