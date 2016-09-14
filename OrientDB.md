@@ -6,7 +6,7 @@
 
 2. Bind your Analytics Toolkit instance with your OrientDB instance.  See [Binding Services](Binding-Services) to learn how to bind two instances.   
 
-3. Use Jupyter notebook to export data from the Analytics Toolkit to OrientDB.  See [Creating a Jupyter Notebook](Creating-a-jupyter-notebook).
+3. Use Jupyter notebook to export data from the Analytics Toolkit to OrientDB.  See [Creating a Jupyter Notebook](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Creating-a-Jupyter-Notebook-Instance).
 
 ### Export a graph to OrientDB database
 
