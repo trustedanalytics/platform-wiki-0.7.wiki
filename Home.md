@@ -52,7 +52,6 @@
   - [[System Logs]]
   - [Platform deployment architecture](0.7-Platform-Deployment-Architecture)
   - [[Components and Versions]]
-* [[Migration Instructions]]
 * [[Contributing to TAP]]
 * [FAQs](0.7-FAQs)
 * Release Notes
