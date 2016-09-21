@@ -13,7 +13,7 @@ TAP displays a form for you to fill out, starting with a job name, as shown belo
 ```
 jdbc:driver://host:port/database_name
 ```
-You can add optional JDBC URI parameters, for example, to turn on SSL for postresql connection:
+You can add optional JDBC URI parameters, for example, to turn on SSL for postgresql connection:
 ```
 jdbc:postgresql://host:port/database_name?ssl=true&sslfactory=org.postgresql.ssl.NonValidatingFactory
 ```
