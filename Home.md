@@ -50,7 +50,6 @@
   - [[REST APIs Documentation]]
   - [[Spark-in-TAP]]
   - [[System Logs]]
-  - [Platform deployment architecture](0.7-Platform-Deployment-Architecture)
   - [[Components and Versions]]
 * [[Contributing to TAP]]
 * [FAQs](0.7-FAQs)
