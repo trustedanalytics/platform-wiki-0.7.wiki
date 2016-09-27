@@ -90,8 +90,8 @@ Now you can check your log file.
 **Note:** Log files can also be checked on cdh-masters or cdh-workers, as follows:
     If you are using the CDH WebUI, click a component you are interested in. This will show you that the service is working (e.g., datanode - cdh-worker-0). Or you can use the following commands:
 
-    ```
-    $ go to JUMPhost machine
+
+    ```$ go to JUMPhost machine
     $ sudo -i
     $ ssh ec2-user@cdh-worker-0
     $ sudo -i
