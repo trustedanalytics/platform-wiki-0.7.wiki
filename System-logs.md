@@ -91,12 +91,12 @@ Now you can check your log file.
     If you are using the CDH WebUI, click a component you are interested in. This will show you that the service is working (e.g., datanode - cdh-worker-0). Or you can use the following commands:
 
 
-    ```$ go to JUMPhost machine
-    $ sudo -i
-    $ ssh ec2-user@cdh-worker-0
-    $ sudo -i
-    $ cd /var/log/hadoop-hdfs
-    ```
+    `$ go to JUMPhost machine`
+    `$ sudo -i`
+    `$ ssh ec2-user@cdh-worker-0`
+   ` $ sudo -i`
+    `$ cd /var/log/hadoop-hdfs`
 
 
-    This will show you status for all the data nodes.
+    This sequence will show you status for all the data nodes.
+
