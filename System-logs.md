@@ -52,19 +52,21 @@ All logs from Cloudera Cluster can be viewed through Cloudera Manager WebGUI. Th
 
 All applications running on a YARN/SPARK cluster write their logs to HDFS. Here are the steps to examine these logs:
 
-1. Check YARN logs through an ssh tunnel:  
+1. Check YARN logs through an ssh tunnel:
+  
     ‘’’
-    > ssh -i keyToEnv ubuntu@JUMPhostIP -D {Port}
+    ssh -i keyToEnv ubuntu@JUMPhostIP -D {Port}
     ‘’’
 
     (keyToEnv - you need to have an ssh key to login to the jump node.
     Use the same {Port} number you enter here in Step 4 below.)  
   
 2. Go to your browser network settings (in this example:Mozilla Firefox) - options -> advanced -> network -> settings.
-3. In the settings tab, select *Manual proxy configuration*.
+3. In the settings tab, select **Manual proxy configuration**.
 4. Fill **SOCKS Host** with ‘localhost’, port ‘{Port}’, and check the checkboxes for **remote DNS** and to use **SOCKS v5**.
 5. In your web browser, navigate to the url: ‘http://cdh-master-2.node.envname.consul:7180/’.
     **Note:** ‘envname’ is the default TAP environment name. However, systems admins can change it at deployment time. So you should check it using your jump host, as follows:
+
     ‘’’
     1/ on JUMPhost:
     $ sudo -i
@@ -85,6 +87,7 @@ Now you can check your log file.
 
 **Note:** Log files can also be checked on cdh-masters or cdh-workers, as follows:
     If you are using the CDH WebUI, click a component you are interested in. This will show you that the service is working (e.g., datanode - cdh-worker-0). Or you can use the following commands:
+
     ‘’’
     $ go to JUMPhost machine
     $ sudo -i
