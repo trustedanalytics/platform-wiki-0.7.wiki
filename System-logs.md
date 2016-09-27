@@ -13,15 +13,12 @@ Follow the Kibana wizard, and set **Index name or pattern** to `logstash-*` and 
 Documentation about Kibana, its query language, and features can be found here: [https://www.elastic.co/products/kibana](https://www.elastic.co/products/kibana)  
 
 ## Kibana
-Kibana has an intuitive interface with 4 main tabs, a search box, and a timeline switch.  
-On each tab, you can save your current settings/filters/layout under a custom name, as well as can load your previously saved configurations.  
+Kibana has an intuitive interface with 4 main tabs, a search box, and a timeline switch. On each tab, you can save your current settings/filters/layout under a custom name, as well as load your previously saved configurations.  
   
 From the timeline box, you can set the time range and refresh interval for the current view.   
 ![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-timeline.png)  
   
-TAP provides some predefined searches/visualisations/dashboards to make it easy to get started.  
-  
-For example, the 'CF Apps' dashboard  provides some activity charts and direct log entries aggregated from all running apps.  
+TAP provides some predefined searches/visualisations/dashboards to make it easy to get started. For example, the 'CF Apps' dashboard  provides some activity charts and direct log entries aggregated from all running apps.  
   
 ![](https://raw.githubusercontent.com/trustedanalytics/platform-wiki/master/wikiImages/ELK-dash-cf-apps.png)
  
