@@ -54,9 +54,9 @@ All applications running on a YARN/SPARK cluster write their logs to HDFS. Here 
 
 1. Check YARN logs through an ssh tunnel:
   
-    ‘’’
+```
     ssh -i keyToEnv ubuntu@JUMPhostIP -D {Port}
-    ‘’’
+```
 
     (keyToEnv - you need to have an ssh key to login to the jump node.
     Use the same {Port} number you enter here in Step 4 below.)  
@@ -67,13 +67,13 @@ All applications running on a YARN/SPARK cluster write their logs to HDFS. Here 
 5. In your web browser, navigate to the url: ‘http://cdh-master-2.node.envname.consul:7180/’.
     **Note:** ‘envname’ is the default TAP environment name. However, systems admins can change it at deployment time. So you should check it using your jump host, as follows:
 
-    ```
+```
     1/ on JUMPhost:
     $ sudo -i
     $ ssh ec2-user@cdh-master-2
     2/ on cdh-master-2
     $ hostname
-    ```
+```
     This sequence will return the URL to use in your web browser.
 
 
@@ -88,11 +88,11 @@ Now you can check your log file.
 **Note:** Log files can also be checked on cdh-masters or cdh-workers, as follows:
     If you are using the CDH WebUI, click a component you are interested in. This will show you that the service is working (e.g., datanode - cdh-worker-0). Or you can use the following commands:
 
-    ```
+```
     $ go to JUMPhost machine
     $ sudo -i
     $ ssh ec2-user@cdh-worker-0
     $ sudo -i
     $ cd /var/log/hadoop-hdfs
-    ```
+```
     This will show you status for all the data nodes.
