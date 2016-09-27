@@ -75,6 +75,7 @@ All applications running on a YARN/SPARK cluster write their logs to HDFS. Here 
     $ hostname
     ```
 
+
     This sequence will return the URL to use in your web browser.
 
 
@@ -96,5 +97,6 @@ Now you can check your log file.
     $ sudo -i
     $ cd /var/log/hadoop-hdfs
     ```
+
 
     This will show you status for all the data nodes.
