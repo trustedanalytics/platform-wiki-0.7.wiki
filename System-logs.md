@@ -48,7 +48,7 @@ As an example, let's consider starting a service instance managed by application
 
 ## CDH logs
 
-All logs from Cloudera Cluster can be viewed through Cloudera Manager WebGUI. There are many separate logs for each service, role, etc.  
+All logs from Cloudera Cluster can be viewed through the Cloudera Manager WebGUI. There are many separate logs for each service, role, etc.  
 
 All applications running on a YARN/SPARK cluster write their logs to HDFS. Here are the steps to examine these logs:
 
@@ -88,14 +88,16 @@ All applications running on a YARN/SPARK cluster write their logs to HDFS. Here 
 Now you can check your log file.
 
 **Note:** Log files can also be checked on cdh-masters or cdh-workers, as follows:
-    If you are using the CDH WebUI, click a component you are interested in. This will show you that the service is working (e.g., datanode - cdh-worker-0). Or you can use the following commands:
+
+* If you are using the CDH WebUI, click a component you are interested in. This will show you that the service is working (e.g., datanode - cdh-worker-0).
+* Or you can use the following commands:
 
 
-    `$ go to JUMPhost machine`
-    `$ sudo -i`
-    `$ ssh ec2-user@cdh-worker-0`
-   ` $ sudo -i`
-    `$ cd /var/log/hadoop-hdfs`
+    $ go to JUMPhost machine
+    $ sudo -i
+    $ ssh ec2-user@cdh-worker-0
+    $ sudo -i
+    $ cd /var/log/hadoop-hdfs
 
 
     This sequence will show you status for all the data nodes.
