@@ -52,13 +52,13 @@ All logs from Cloudera Cluster can be viewed through Cloudera Manager WebGUI. Th
 
 All applications running on a YARN/SPARK cluster write their logs to HDFS. Here are the steps to examine these logs:
 
-Check YARN logs through an ssh tunnel:  
-‘’’
-> ssh -i keyToEnv ubuntu@JUMPhostIP -D {Port}
-‘’’
+1. Check YARN logs through an ssh tunnel:  
+    ‘’’
+    > ssh -i keyToEnv ubuntu@JUMPhostIP -D {Port}
+    ‘’’
 
-(keyToEnv - you need to have an ssh key to login to the jump node.
-Use the same {Port} number you enter here in Step 4 below.)  
+    (keyToEnv - you need to have an ssh key to login to the jump node.
+    Use the same {Port} number you enter here in Step 4 below.)  
   
 2. Go to your browser network settings (in this example:Mozilla Firefox) - options -> advanced -> network -> settings.
 3. In the settings tab, select *Manual proxy configuration*.
