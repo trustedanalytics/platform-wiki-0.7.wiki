@@ -48,7 +48,7 @@ As an example, let's consider starting a service instance managed by application
 
 ## CDH logs
 
-All logs from Cloudera Cluster can be viewed through Cloudera Manager WebGUI. There is many separate logs for each service, role, etc.  
+All logs from Cloudera Cluster can be viewed through Cloudera Manager WebGUI. There are many separate logs for each service, role, etc.  
 
 All applications running on a YARN/SPARK cluster write their logs to HDFS. Here are the steps to examine these logs:
 
