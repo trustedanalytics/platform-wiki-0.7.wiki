@@ -10,6 +10,6 @@ TAP console also includes Apache Gearpump section in Data Science tab. Users are
 
 * [Create Apache Gearpump instance on TAP](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Create-Apache-Gearpump-instance-on-TAP)
 * [Deploy application on Apache Gearpump](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Deploy-application-on-Apache-Gearpump)
-* [Example ingestion using Apache Gearpump](https://github.com/trustedanalytics/platform-wiki/wiki/Example-ingestion-using-Apache-Gearpump)
+* [Example ingestion using Apache Gearpump](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Example-ingestion-using-Apache-Gearpump)
 
 > see documentation on [http://gearpump.apache.org](http://gearpump.apache.org/releases/latest/index.html)
