@@ -9,7 +9,6 @@ An instance of a service must be created in order to bind your application to th
 1. The application must be restaged after binding to a service. Select the **Restage>>** button to restage the application.
 
 ##Accessing a Service from an Application
-<a name="accessing"></a>
 Once your application is bound to the service, and your application is pushed (or restarted), credentials for the service instance will be delivered to the application runtime in an environment variable named VCAP_SERVICES. VCAP_SERVICES returns a JSON document containing objects that allow your application to access the service. 
 You can access the environment variables of an application by invoking:
 
