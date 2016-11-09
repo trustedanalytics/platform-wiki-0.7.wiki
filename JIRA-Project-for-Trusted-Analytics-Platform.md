@@ -1,19 +1,19 @@
 # JIRA Project
-For better and easier development there has been created JIRA project devoted to Trusted Analyticks Platform.  
+To ease TAP development and use, a JIRA project for TAP has been created.  
 
-> See https://trustedanalytics.atlassian.net
+> See https://trustedanalytics.atlassian.net to submit issues/requests now.
 
-This is the place where you can do the following:
-* enter defects for platform components
-* see all open & resolved defects for the project
-* see the list of all open change/feature requests
-* create change/feature requests
+This JIRA project allows you to:
+* Enter defects for platform components
+* See all open and resolved defects for the project
+* See the list of all open change/feature requests
+* Create change/feature requests
 
-In the future, JIRA project will also contain information about nearest releases planned for the platform.
+In the future, the JIRA project will also contain information about upcoming releases.
 
-You can see the entries as anonymous user (you don't need to register as a legitimate users in project JIRA).
+You can see the entries as an anonymous user (you don't need to register as a user in the project JIRA).
 
-To be able to create items (defects, change requests, etc.) you will need to register as a user in project JIRA.
+However, to create items (defects, change requests, etc.) you will need to register as a user in the project JIRA.
 
 #Contribution to the project
 If you want to contribute to project to see all defects and features to be done and enter new issues you can simply sign up.  
