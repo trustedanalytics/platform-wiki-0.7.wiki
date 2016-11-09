@@ -16,27 +16,27 @@ You can view JIRA entries as an anonymous user (you don't need to register as a 
 However, to create JIRA items (defects, change requests, etc.) you will need to register as a user in the project JIRA.
 
 #Contribution to the project
-If you want to contribute to project to see all defects and features, and to enter new issues, register as follows:
+If you want to contribute to project, to see all defects and features, and/or to enter new issues, register as follows:
 
 1. Visit https://trustedanalytics.atlassian.net
-1. Click the 'Log in' button in upper right corner.
-1. Click on the 'Create an account' link.
+1. Click the **Log in** button in upper right corner.
+1. Click on the **Create an account** link.
 1. Follow the instructions on the page to establish your credentials.  
  
 Once you log in using your new credentials, you can see all issues and create new ones.
 
 ##Entering new defect on JIRA project
-Entering a new defect to Trusted Analytics means you will create a issue in JIRA project that describes that issue. This is easily done using the **Create** button on the main menu bar at the top of the page.
+Entering a new defect to Trusted Analytics means you create an issue in JIRA project that describes that issue. This is easily done using the **Create** button on the main menu bar at the top of the page.
 
 To enter a new defect, follow these steps:
 
 1. Click the **Create**button at the top of the page. JIRA opens a **Create issue** form.
-1. Set the **project** field to **TrustedAnalytics(TRACS)** and the **issue type** to **bug**.
-1. Enter a summary of the issue in the **Summary** field and more descriptive explanation of the defect in the **Description** field.
-1. You can attach additional files for better understanding of issue.
-1. If you are more common with JIRA you can fill other fields as well. Otherewise leave them as they are.
-1. Click 'Create' button.
+1. Set the **Project** dropdown menu to **TrustedAnalytics(TRACS)** and the **Issue Type** dropdown menu to **bug**.
+1. Enter a summary of the issue in the **Summary** field and more descriptive explanation of the defect in the **Bug Description** field.
+1. You can also attach files to help describe the issue.
+1. If you are familiar with JIRA, you can fill other fields as well. Otherwise, leave them as they are.
+1. Click the **Create** button.
 
-Congratulations! You just created your new defect in JIRA project and became contributor of Trusted Analytics Platform.
+Congratulations! You just created a new defect in JIRA project and became a contributor to the Trusted Analytics Platform.
 
 
