@@ -30,12 +30,12 @@ Entering a new defect to Trusted Analytics means you create an issue in JIRA pro
 
 To enter a new defect, follow these steps:
 
-1. Click the **Create**button at the top of the page. JIRA opens a **Create issue** form.
+1. Click the **Create** button at the top of the page. JIRA opens a **Create issue** form.
 1. Set the **Project** dropdown menu to **TrustedAnalytics(TRACS)** and the **Issue Type** dropdown menu to **bug**.
 1. Enter a summary of the issue in the **Summary** field and more descriptive explanation of the defect in the **Bug Description** field.
 1. You can also attach files to help describe the issue.
 1. If you are familiar with JIRA, you can fill other fields as well. Otherwise, leave them as they are.
-1. Click the **Create** button.
+1. Click the **Create** button at the bottom of the **Create issue** form.
 
 Congratulations! You just created a new defect in JIRA project and became a contributor to the Trusted Analytics Platform.
 
