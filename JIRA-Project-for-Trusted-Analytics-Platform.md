@@ -11,20 +11,19 @@ This JIRA project allows you to:
 
 In the future, the JIRA project will also contain information about upcoming releases.
 
-You can see the entries as an anonymous user (you don't need to register as a user in the project JIRA).
+You can view JIRA entries as an anonymous user (you don't need to register as a user in the project JIRA for this).
 
-However, to create items (defects, change requests, etc.) you will need to register as a user in the project JIRA.
+However, to create JIRA items (defects, change requests, etc.) you will need to register as a user in the project JIRA.
 
 #Contribution to the project
-If you want to contribute to project to see all defects and features to be done and enter new issues you can simply sign up.  
-To do so follow these steps:  
+If you want to contribute to project to see all defects and features to be done and enter new issues, sign up as follows:
 
 1. Visit https://trustedanalytics.atlassian.net
-1. Click 'Log in' button in upper right corner.
-1. Click on 'Create an account' link.
-1. Follow instructions on the page.  
+1. Click the 'Log in' button in upper right corner.
+1. Click on the 'Create an account' link.
+1. Follow the instructions on the page to establish your credentials.  
  
-Once you log in you should be able to see all issues and create new ones.
+Once you log in using your credentials, you should be able to see all issues and create new ones.
 
 ##Entering new defect on JIRA project
 Entering new defect to Trusted Analytics means you need to create specific issue on JIRA project.  
