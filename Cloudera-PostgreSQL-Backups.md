@@ -21,7 +21,7 @@ To restore PostgreSQL databases or tables, you will need access to the AWS S3 *b
 1. Download the tar.xz file (ENV_PSQL_YY-MM-DDUhh_mm_ss.tar.xz) containing PostgreSQL all dump (PSQL.all.out) from AWS S3, with the following command:<br\>
    `aws s3 cp s3://backups/[file] . `<br\>
 
-   To list all files in bucket use:<br\>
+   To list all files in the bucket use:<br\>
    `aws s3 ls s3://backups`
 
 2. Unpack the tar:<br\>
