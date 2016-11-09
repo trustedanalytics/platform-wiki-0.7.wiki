@@ -1,6 +1,6 @@
 ## Wiki for Trusted Analytics Platform  
 
-> See [TAP JIRA](https://trustedanalytics.atlassian.net) to report issue or submit a feature request.
+> See [TAP JIRA Guidelines](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/JIRA-Project-for-Trusted-Analytics-Platform) for information on submitting an issue or feature request for TAP.
 
 * Trusted Analytics Platform (TAP)
   - [Overview] (Overview of Trusted Analytics Platform)
