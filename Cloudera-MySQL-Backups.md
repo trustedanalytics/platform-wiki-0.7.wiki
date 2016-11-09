@@ -5,7 +5,7 @@
 * The MySQL login and password are stored in the Ansible* vault.
 
 * The backup script is scheduled to run automatically; log information is stored in syslog, located in the _/var/log/messages_ file. <br\>
-* It is also possible to perform run the backup script manually by executing the script as root user:
+* It is also possible to run the backup script manually by executing the script as root user:
 
     ```
     sudo su -
