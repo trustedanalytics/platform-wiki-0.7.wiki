@@ -1,10 +1,10 @@
 
 ## Backing up MySQL
 
-* The MySQL instance used by Cloudera is located on the _cdh-manager_ host.
+* The MySQL instance used by Cloudera is located on the `cdh-manager` host.
 * The MySQL login and password are stored in the Ansible* vault.
 
-* The backup script is scheduled to run automatically; log information is stored in syslog, located in the _/var/log/messages_ file. <br\>
+* The backup script is scheduled to run automatically; log information is stored in syslog, located in the `/var/log/messages` file. <br\>
 * It is also possible to run the backup script manually by executing the script as root user:
 
     ```
@@ -17,7 +17,7 @@
 
 ## Restoring MySQL
 
-To restore MySQL databases or tables, you will need access to the AWS S3 <i>backups</i> bucket.
+To restore MySQL databases or tables, you will need access to the AWS S3 *backups* bucket.
 
 1. Download the tar.gz file containing MySQL database dumps ([environment_name]_mysql_backup_YYYY-MM-DD-hh-mm.tar.xz) from AWS S3:<br\>
    `aws s3 cp s3://backups/[tar_file] . ` <br\>
