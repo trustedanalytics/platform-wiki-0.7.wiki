@@ -8,8 +8,8 @@ Click inside the form field labeled **Instance name** and assign a name to your 
 
 ![Creating a Jupyter Instance Step 2](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreateJupyterInstance_STEP2.jpg)
  
-Select the button **Create new Jupyter instance** to create a new instance.  *The button is not available until a name has been provided in the  Instance name field*. After 30-60 seconds, refresh the screen.
+Select the button **Create new Jupyter instance** to create a new instance.  *The button is not available until a name has been provided in the  Instance name field*.
 
-Your new Jupyter instance will now be listed on the **Data Science >Jupyter** page.
+After 30-60 seconds, refresh your browser screen. Your new Jupyter instance will be listed on the **Data Science >Jupyter** page.
 
 ![Creating a Jupyter Instance Step 3](https://github.com/trustedanalytics/platform-wiki/raw/master/wikiImages/CreateJupyterInstance_STEP3.jpg)
