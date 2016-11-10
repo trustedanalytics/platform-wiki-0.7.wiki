@@ -1,20 +1,20 @@
 > [Wiki Home](Home) ▸ **Accessing MySQL DB via PhPMyAdmin**
 
-Apply the following steps:
+Proceed as follows:
 
-9. Get the PhpMyAdmin tool:
+1. Clode the PhpMyAdmin tool:
 
       `git clone https://github.com/cloudfoundry-community/phpmyadmin-cf`
 
-9. Log on to a platform with your cf client. (Choose an appropriate org and space.)
+9. Log onto a platform with your cf client. (Choose an appropriate org and space.)
 
 9. Go to the phpmyadmin folder and push the downloaded application to the target org and space. 
 
-9. Log on to the platform using your user/password credentials and choose the target org and space.
+9. Log onto the TAP platform using your TAP user/password credentials and choose the target org and space.
 
-9. Go to *Marketplace* and spin up a new instance of MySQL database. 
+9. Go to **Marketplace>Services** and create a new instance of MySQL database. 
 
-9. Go to *Applications* and find your instance of PhpMyAdmin app.
+9. Go to **Applications** and locate your instance of PhpMyAdmin app.
 
 9. Bind your instance of MySQL DB to your instance of PhpMyAdmin. 
 
@@ -28,7 +28,7 @@ Apply the following steps:
 
 9. Return to your browser and follow the URL that is exposed by your instance of PhpMyAdmin tool.
 
-9. You should be presented with the PhpMyAdmin login page. Once you enter credentials to your instance of MySQL DB, you will get access to your MySQL DB. 
+9. You should be presented with the PhpMyAdmin login page. Once you enter credentials to your instance of MySQL DB, you will have access to your MySQL DB. 
 
 
 
