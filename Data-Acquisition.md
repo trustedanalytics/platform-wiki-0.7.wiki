@@ -11,7 +11,7 @@ At its basic implementation, the DAS process can be divided into four independen
 
 This is an outline of the data acquisition functionality. The DAS repository can be found at [https://github.com/trustedanalytics/data-acquisition](https://github.com/trustedanalytics/data-acquisition).
 
-![](DAS/Das.png)
+![DAS Flow](DAS/Das.png)
 
 ## Kafka
 All internal communications in DAS uses Kafka. If you are not familiar with Kafka, check the Kafka [website](http://kafka.apache.org/).
@@ -37,5 +37,5 @@ Kafka is a distributed, partitioned, replicated commit log service. It provides 
 uServices should be atomic and idempotent. As a result, they can be invoked as many times as needed to obtain the desired results. 
 
 #### Request’s status lifecycle
-Status should have some kind of lifecycle. It can be implemented as FSM.  
+Status should have some kind of lifecycle. It can be implemented as an FSM.  
 ![Status Lifecycle FSM](DAS/status_fsm.png)
