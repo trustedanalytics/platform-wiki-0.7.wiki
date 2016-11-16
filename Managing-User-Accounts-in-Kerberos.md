@@ -4,7 +4,7 @@ To manage user accounts in Kerberos, you will need access to the _kadmin.local_ 
 
 ## The kadmin.local tool
 
-To use the _kadmin.local_ tool, you must either log on to the manager server as root or use _sudo kadmin.local_.
+To use the _kadmin.local_ tool, you must either log onto the manager server as root or use _sudo kadmin.local_.
 ```
 [ec2-user@ip-10-10-10-105 ~]$ sudo kadmin.local
 Authenticating as principal cf/admin@CLOUDERA with password.
@@ -40,7 +40,7 @@ Valid starting     Expires            Service principal
 
 # Managing accounts in Kerberos
   
-The question mark command (?) will show you a list of all commands available. 
+The question mark command (?) shows you a list of all commands available. 
 
 ## Principal privileges
 
