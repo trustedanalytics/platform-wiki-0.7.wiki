@@ -25,12 +25,12 @@ Kafka is a distributed, partitioned, replicated commit log service. It provides 
 
 
 #### Messages flow
-![](DAS/downloader.png)
+![DAS Downloader](DAS/downloader.png)
 
 **Description**
 * **Kafka client:** Communication API with Kafka. Consuming messages – looks like high level consumer will do: https://cwiki.apache.org/confluence/display/KAFKA/Consumer+Group+Example. Due to idempotent services and Status manager, we do not need to handle request retransmissions/request loss.
 * **Downloader client:** REST client for Downloader uService.
-* **Status manager:** Status updates will be pulled from a specific Kafka topic and updated in the Request Store. Note: If that topic has more than one partition, status updates may be reordered. A mechanism that will prevent this is needed (i.e., Request lifecycle that prevents progress moving backwards, timestamps, or our own partitioner in Kafka producer).
+* **Status manager:** Status updates will be pulled from a specific Kafka topic and updated in the Request Store. Note: If that topic has more than one partition, status updates may be reordered. A mechanism to prevent this is needed (i.e., Request lifecycle that prevents progress moving backwards, timestamps, or our own partitioner in Kafka producer).
 * **Stale/missing requests manager:** All requests in the Request Store will have a timestamp of the last status change. Long-running operations will send heartbeats. For example, Downloader may piggyback download progress information over heartbeats. As a result, you can find out about stale/missing requests and reschedule them. Note: There may be more than one active instance at a time. RequestStore should provide locking functionality. 
 
 #### Idempotence and atomicity of uServices 
@@ -38,4 +38,4 @@ uServices should be atomic and idempotent. As a result, they can be invoked as m
 
 #### Request’s status lifecycle
 Status should have some kind of lifecycle. It can be implemented as FSM.  
-![](DAS/status_fsm.png)
+![Status Lifecycle FSM](DAS/status_fsm.png)
