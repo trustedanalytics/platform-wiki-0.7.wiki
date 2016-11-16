@@ -2,7 +2,7 @@ The Ansible scripts that DP2 uses to boostrap Kerberos on the CDH cluster we are
 - The official documentation on [Cloudera Kerberos manual](http://www.cloudera.com/content/cloudera/en/documentation/core/latest/topics/cm_sg_intro_kerb.html)
 - An open-source script for bootstraping the CDH cluster found [here](https://github.com/gdgt/cmapi/blob/master/cmxDeploy.py#L879-L928)
 
-They are divided into three main steps:
+There are three main steps:
 
 ### Setting up the server 
 The Ansible file can be found [here](https://github.com/trustedanalytics/platform-ansible/blob/master/roles/kerberos_base_server/tasks/main.yml).
