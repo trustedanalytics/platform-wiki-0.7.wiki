@@ -20,7 +20,7 @@ The following prerequisites are needed to successfully complete this example:
 - An IDE environment such as IntelliJ IDE Community Edition (or Eclipse)
 - Oracle JDK  1.8
 - Apache maven
-- Cloud Foundry CLI
+- Cloud Foundry CLI  
 See the [*Sample environment variables for Windows*](#environment_windows) information at the end of this page when using Windows.
 
 # Step 1: Clone or Download GitHub repository  
@@ -29,34 +29,34 @@ Clone/download [this GitHub repository][https://github.com/trustedanalytics/spac
 
 
 # Step 2: Uploading training data set to HDFS  
-1. Login to the TAP console and select the organization and space to work in from the drop-down menus in the upper right of the TAP console. (You will return here later.) 
-9. Navigate to **Data catalog > Submit Transfer**.
-9. Select the input type: Local path.
-9. Select the sample training data file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/train-data.csv`
-9. Enter a data set title in the **Title** field.
-9. Choose a **Category** if you want to help you keep things organized going forward. (**Other** is the default.)
-9. Click the **Upload** button.
-9. When the upload is completed, click **OK** in the dialog box. Then click the **Data catalog > Data sets** tab. Your dataset is listed.
-9. Click on the name of the dataset to see detailed information.  
+A. Login to the TAP console and select the organization and space to work in from the drop-down menus in the upper right of the TAP console. 
+B. Navigate to **Data catalog > Submit Transfer**.
+C. Select the input type: Local path.
+D. Select the sample training data file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/train-data.csv`
+E. Enter a data set title in the **Title** field.
+F. Choose a **Category** if you want to help you keep things organized going forward. (**Other** is the default.)
+G. Click the **Upload** button.
+H. When the upload is completed, click **OK** in the dialog box. Then click the **Data catalog > Data sets** tab. Your dataset is listed.
+I. Click on the name of the dataset to see detailed information.  
 
 
 # Step 3: Creating Analytics Toolkit instance  
-1. In the TAP console, navigate to **Data Science > TAP Analytics Toolkit**.
-9. If there is an instance of TAP Analytics Toolkit already installed, you will see it in an instances list; in this case, *no* further action is needed. You can skip to Step 4.
-9. But if there are *no* instances, you will be asked if you want to create one. Enter a toolkit Name and select **Yes** on dialog box.
-9. Wait until the application is created (this can take a minute or two). The application will appear in the TAP Analytics Toolkit Installed Instances list after creation.
+A. In the TAP console, navigate to **Data Science > TAP Analytics Toolkit**.
+B. If there is an instance of TAP Analytics Toolkit already installed, you will see it in an instances list; in this case, *no* further action is needed. You can skip to Step 4.
+C. But if there are *no* instances, you will be asked if you want to create one. Enter a toolkit Name and select **Yes** on dialog box.
+D. Wait until the application is created (this can take a minute or two). The application will appear in the TAP Analytics Toolkit Installed Instances list after creation.
 >You can watch progress of the instance creation by clicking the **Log Event dashboard** link.
 
 
 # Step 4: Creating Jupyter instance and uploading Space Shuttle notebook  
-In the TAP console, navigate to **Data Science > Jupyter**.
-If a Jupyter notebook already exists, skip this step.
-If no Jupyter notebook exists, then enter a notebook Instance Name and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
+A.In the TAP console, navigate to **Data Science > Jupyter**.
+B. If a Jupyter notebook already exists, skip this step.
+C. If no Jupyter notebook exists, then enter a notebook Instance Name and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
 For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
-Click the App Url link to login to Jupyter, using the password you just copied.
-In Jupyter, click the (white) **Upload** button, then navigate to the Space Shuttle notebook file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/Space_Shuttle_SVM.ipynb`
-Select the file and click the second (blue) **Upload** button.
-In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
+D. Click the App Url link to login to Jupyter, using the password you just copied.
+E. In Jupyter, click the (white) **Upload** button, then navigate to the Space Shuttle notebook file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/Space_Shuttle_SVM.ipynb`
+F. Select the file and click the second (blue) **Upload** button.
+G. In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
 
 
 # Step 5: Connecting to TAP Analytics Toolkit server and generating the model  
