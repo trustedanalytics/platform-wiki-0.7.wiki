@@ -115,7 +115,7 @@ H. In Jupyter, select the first cell, then on the Jupyter menu, select **Cell > 
 Your TAP password. Type your password and press **Enter**.
 - To connect to the Analytics Toolkit server. Enter **Y** and press **Enter**.
 
-I. When execution of the first cell is finished, the asterisk in the `In [*]’ text on the right side of the cell is replaced by the cell number. Work through the remaining cells, one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
+I. When execution of the first cell is finished, the asterisk in the `In [*]` text on the right side of the cell is replaced by the cell number. Work through the remaining cells, one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
 
 J. When finished, the URI for the created model in HDFS is displayed in the Output for Cell 7. Copy the URI for use in the Step 6.
 
@@ -123,12 +123,13 @@ J. When finished, the URI for the created model in HDFS is displayed in the Outp
 # Step 6: Create the scoring model  
 To create the Scoring Engine service instance:
 
-A. From the TAP console, navigate to **Services > Marketplace**. Select the “TAP Scoring Engine” service.
+A. From the TAP console, navigate to **Services > Marketplace**. Select the "TAP Scoring Engine” service.
 
 B. Type the name ‘space-shuttle-scoring-engine’
 
-C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair :
-‘key: uri value: hdfs://path_to_your_model_here'.
+C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair:
+
+    ‘key: uri value: hdfs://path_to_your_model_here'.
 
 D. Click the **Create new instance** button.
     >This may take a minute.
