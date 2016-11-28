@@ -12,8 +12,8 @@ This is a user journey and guide for Getting Started with Trusted Analytics Plat
 * [MySQL cluster (Percona-XtraDB) (Optional)](Mysql-cluster-(Percona-XtraDB))
 
 ## Platform Administration
-* [Creating a user account](Creating-a-user-account)
 * [Inviting users to a TAP instance](0.7-Inviting-users-to-TAP)
+* [Accessing your user account](Creating-a-user-account)
 * [Managing users, organizations, and spaces](0.7-Managing-organizations-spaces-and-users)
 
 ## Application Development, Deployment and Configuration
