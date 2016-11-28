@@ -148,8 +148,10 @@ The application will connect to these service instances using Spring Cloud Conne
 
 >Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are not covered here.
 
-# Step 8: Building and uploading central app 
+# Step 8: Building and uploading central app
+
 A. Open a command line window and change directory to the location where you cloned your GitHub repository.  
+
 
 >If you list/dir the contents of this directory, you should see a `pom.xml` file. Maven uses the contents of the `pom.xml’ file to perform the build.
 
@@ -157,26 +159,34 @@ B. In the CLI, invoke maven to create a Java package:
 
     `mvn package`  
 
-    >Note: If you created service instances with different names than were recommended, edit the auto-generated 'manifest.yml' file to adjust the names of service instances in the services section to match those that you have created. (These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.
+
+>Note: If you created service instances with different names than were recommended, edit the auto-generated 'manifest.yml' file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
+
+
 >Note: The Linux `cp` command will fail in a Windows environment. In this case, manually copy two manifest (YAML) files from the subdirectories to the current working directory. Locations and files are:
+
     `target/classes/manifest.yml`
     `target/classes/manifest-mqtt.yml`
-Log into the Cloud Foundry CLI using the following command:
-            `cf login -a your_analytics_platform_uri_here’
-
-            	>Note: Copy the TAP instance URI, then replace `console` at the beginning
-            	with `api`. Examples:
 
 
-                Before:  `console.ourtap07.teamanalytics.com’
-                After:  `api.ourtap07.teamanalytics.com’
+C. Log into the Cloud Foundry CLI using the following command:
+
+    `cf login -a your_analytics_platform_uri_here’  
 
 
-When prompted, enter your:
+>Note: Copy the TAP instance URI, then replace `console` at the beginning with `api`. Examples:  
+
+    Before:  `console.ourtap07.teamanalytics.com’  
+    After:  `api.ourtap07.teamanalytics.com’  
+
+
+D. When prompted, enter your:
 * TAP user name
 * TAP password
-* Organization number (if there are multiple organizations)
-Push the application to the platform using the Cloud Foundry (CF) command:
+* Organization number (if there are multiple organizations)  
+
+
+E. Push the application to the platform using the Cloud Foundry (CF) command:
  ‘cf push’
 >You can see this login and push command sequence in the TAP Console **App Development** tab.
 CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the ‘manifest.yml’ file in the previous step, the application will be started, but *no* data is being sent to it yet.
