@@ -10,7 +10,7 @@ This page describes the steps for deploying the Analytics Toolkit version of the
 | 4 | Creating the Jupyter instance and uploading Space Shuttle notebook |  
 | 5 | Connecting to TAP Analytics Toolkit server and generating the model |  
 | 6 | Creating the scoring engine |  
-| 7 | Creating instances of additional services (InfluxDB, Zookeeper, Gateway) |  
+| 7 | Creating instances of additional services (InfluxDB, Zookeeper, and Gateway) |  
 | 8 | Building and uploading the central app |  
 | 9 | Sending data to Gateway and Kafka |  
 
@@ -37,7 +37,7 @@ B. Navigate to **Data catalog > Submit Transfer**.
 
 C. Select the **input type: Local path**.
 
-D. Select the sample training data file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/train-data.csv`
+D. Find and select the sample training data file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/train-data.csv`
 
 E. Enter a data set title in the **Title** field.
 
