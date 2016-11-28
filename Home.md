@@ -37,7 +37,7 @@
   - [Adding new component to TAP deployment](https://github.com/trustedanalytics/apployer/tree/v0.7#adding-new-element-to-tap-deployment)
   - [Kerberos Authentication] (https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Kerberos-Authentication)
 * Sample Applications
-  - [Space Shuttle Demo Application](https://github.com/trustedanalytics/space-shuttle-demo)
+  - [Space Shuttle Demo Application](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Space-Shuttle-Example-for-Analytics-Toolkit)
   - [Dataset Reader Example](https://github.com/trustedanalytics/dataset-reader-sample)
   - [Data ingestion through a Kafka queue] (https://github.com/trustedanalytics/ingestion-ws-kafka-hdfs)
 * [[EnableIoT and GearPump]]
