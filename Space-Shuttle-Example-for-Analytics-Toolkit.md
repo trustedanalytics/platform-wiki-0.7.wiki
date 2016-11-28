@@ -53,7 +53,7 @@ I. Click on the name of the dataset to see detailed information. (You will need 
 # Step 3: Creating Analytics Toolkit instance  
 A. In the TAP console, navigate to **Data Science > TAP Analytics Toolkit**.
 
-B. If there is an instance of TAP Analytics Toolkit already installed, you will see it in an instances list; in this case, *no* further action is needed. You can skip to Step 4.
+B. If there is an instance of TAP Analytics Toolkit already installed, you will see it in the Installed Instances list; in this case, *no* further action is needed. You can skip to Step 4.
 
 C. But if there are *no* instances, you will be asked if you want to create one. Enter a toolkit **Name** and select **Yes** on dialog box.
 
