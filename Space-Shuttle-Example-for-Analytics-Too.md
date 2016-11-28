@@ -35,7 +35,7 @@ A. Login to the TAP console and select the organization and space to work in fro
 
 B. Navigate to **Data catalog > Submit Transfer**.
 
-C. Select the input type: Local path.
+C. Select the **input type: Local path**.
 
 D. Select the sample training data file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/train-data.csv`
 
@@ -47,7 +47,7 @@ G. Click the **Upload** button.
 
 H. When the upload is completed, click **OK** in the dialog box. Then click the **Data catalog > Data sets** tab. Your dataset is listed.
 
-I. Click on the name of the dataset to see detailed information.  
+I. Click on the name of the dataset to see detailed information. (You will need the URI to the dataset later.) 
 
 
 # Step 3: Creating Analytics Toolkit instance  
