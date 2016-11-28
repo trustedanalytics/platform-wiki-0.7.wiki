@@ -90,16 +90,16 @@ A. On the menu bar at the top of the Jupyter window, click **TAP Help > Create C
 B. In the TAP Console, copy the URL for your Analytics Toolkit instance from the **Data Science > TAP Analytics Toolkit** tab.
 
 C. In Jupyter, paste this URL over the default name for the `atk.server.uri` in the first cell.
-`atk.server.uri=`your_atk_server_uri__here'`
 
+    `atk.server.uri=`your_atk_server_uri__here'`  
 
-    >Do *not* include the ‘http://’ protocol prefix.
+>Do *not* include the ‘http://’ protocol prefix.
 
 D. Now paste the same URL over the default name for the `ia.server.uri` in the second cell.
-`ia.server.uri=”your_atk_server_uri_here”`
 
+    `ia.server.uri=”your_atk_server_uri_here”`  
 
-    >Do *not* include the ‘http://’ protocol prefix.
+>Do *not* include the ‘http://’ protocol prefix.
 
 E. Replace the `Shuttle.creds` default credentials filename in the second cell with `ATK.creds`.
 `ia.connect(r`ATK.creds’)`
