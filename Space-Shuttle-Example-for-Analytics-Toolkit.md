@@ -1,5 +1,5 @@
 # Deploying Space Shuttle example to TAP
-This page describes the steps for deploying the Analytics Toolkit version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps.
+This page describes the steps for deploying the Analytics Toolkit version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [here](https://github.com/trustedanalytics/space-shuttle-demo).
 
 | Steps | Summary |
 | ----- | ------- |
