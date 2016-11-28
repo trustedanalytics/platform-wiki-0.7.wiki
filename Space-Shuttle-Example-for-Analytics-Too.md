@@ -2,7 +2,7 @@
 This page describes the steps for deploying the Analytics Toolkit version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps.
 
 | Steps | Summary |
-| +---+ | +-----+ |
+| ----- | ------- |
 | 0 | Prerequisites |
 | 1 | Clone or Download the GitHub repository |
 | 2-5 | Creating the model  
@@ -21,11 +21,11 @@ Gateway |
 
 # Step 0: Prerequisites  
 The following prerequisites are needed to successfully complete this example:
-An IDE environment such as IntelliJ IDE Community Edition (or Eclipse)
-Oracle JDK  1.8
-Apache maven
-Cloud Foundry CLI
-See the *Sample environment variables for Windows* information at the end of this page when using Windows.
+- An IDE environment such as IntelliJ IDE Community Edition (or Eclipse)
+- Oracle JDK  1.8
+- Apache maven
+- Cloud Foundry CLI
+See the [*Sample environment variables for Windows*](#environment_windows) information at the end of this page when using Windows.
 
 # Step 1: Clone or Download GitHub repository  
 Clone/download [this GitHub repository][https://github.com/trustedanalytics/space-shuttle-demo] to your local system.
@@ -33,22 +33,22 @@ Clone/download [this GitHub repository][https://github.com/trustedanalytics/spac
 
 
 # Step 2: Uploading training data set to HDFS  
-Login to the TAP console and select the organization and space to work in from the dropdown menus in the upper right of the TAP console. (You will return here later.) 
-Navigate to **Data catalog > Submit Transfer**.
-Select the input type: Local path.
-Select the sample training data file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/train-data.csv`
-Enter a data set title in the **Title** field.
-Choose a **Category** if you want to help you keep things organized going forward. (**Other** is the default.)
-Click the **Upload** button.
-When the upload is completed, click **OK** in the dialog box. Then click the **Data catalog > Data sets** tab. Your dataset is listed.
-Click on the name of the dataset to see detailed information.  
+1. Login to the TAP console and select the organization and space to work in from the drop-down menus in the upper right of the TAP console. (You will return here later.) 
+9. Navigate to **Data catalog > Submit Transfer**.
+9. Select the input type: Local path.
+9. Select the sample training data file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/train-data.csv`
+9. Enter a data set title in the **Title** field.
+9. Choose a **Category** if you want to help you keep things organized going forward. (**Other** is the default.)
+9. Click the **Upload** button.
+9. When the upload is completed, click **OK** in the dialog box. Then click the **Data catalog > Data sets** tab. Your dataset is listed.
+9. Click on the name of the dataset to see detailed information.  
 
 
 # Step 3: Creating Analytics Toolkit instance  
-In the TAP console, navigate to **Data Science > TAP Analytics Toolkit**.
-If there is an instance of TAP Analytics Toolkit already installed, you will see it in an instances list; in this case, *no* further action is needed. You can skip to Step 4.
-But if there are *no* instances, you will be asked if you want to create one. Enter a toolkit Name and select **Yes** on dialog box.
-Wait until the application is created (this can take a minute or two). The application will appear in the TAP Analytics Toolkit Installed Instances list after creation.
+1. In the TAP console, navigate to **Data Science > TAP Analytics Toolkit**.
+9. If there is an instance of TAP Analytics Toolkit already installed, you will see it in an instances list; in this case, *no* further action is needed. You can skip to Step 4.
+9. But if there are *no* instances, you will be asked if you want to create one. Enter a toolkit Name and select **Yes** on dialog box.
+9. Wait until the application is created (this can take a minute or two). The application will appear in the TAP Analytics Toolkit Installed Instances list after creation.
 >You can watch progress of the instance creation by clicking the **Log Event dashboard** link.
 
 
@@ -154,7 +154,7 @@ Data will start to be sent to the application.
 In the TAP Console, navigate to **Applications** and click the link for the Space Shuttle Client. The space shuttle image appears, followed by the anomaly data grid, and, finally, by anomaly data.
 
 
-###Sample environment variables for Windows:
+###<a name="environment_windows">Sample environment variables for Windows:
 ####PATH system environment variable:
     C:\CF\CloudFoundry
     C:\Program Files\Java\jdk1.8.0_112\bin
