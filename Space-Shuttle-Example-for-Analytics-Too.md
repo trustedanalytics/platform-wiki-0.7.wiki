@@ -21,10 +21,11 @@ The following prerequisites are needed to successfully complete this example:
 - Oracle JDK  1.8
 - Apache maven
 - Cloud Foundry CLI  
+
 See the [*Sample environment variables for Windows*](#environment_windows) information at the end of this page when using Windows.
 
 # Step 1: Clone or Download GitHub repository  
-Clone/download [this GitHub repository][https://github.com/trustedanalytics/space-shuttle-demo] to your local system.
+Clone/download [this GitHub repository](https://github.com/trustedanalytics/space-shuttle-demo) to your local system.
 >New to GitHub?  Cloning instructions are  [here](https://help.github.com/articles/cloning-a-repository/).
 
 
