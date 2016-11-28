@@ -55,7 +55,7 @@ A. In the TAP console, navigate to **Data Science > TAP Analytics Toolkit**.
 
 B. If there is an instance of TAP Analytics Toolkit already installed, you will see it in an instances list; in this case, *no* further action is needed. You can skip to Step 4.
 
-C. But if there are *no* instances, you will be asked if you want to create one. Enter a toolkit Name and select **Yes** on dialog box.
+C. But if there are *no* instances, you will be asked if you want to create one. Enter a toolkit **Name** and select **Yes** on dialog box.
 
 D. Wait until the application is created (this can take a minute or two). The application will appear in the TAP Analytics Toolkit Installed Instances list after creation.
 
@@ -63,11 +63,12 @@ D. Wait until the application is created (this can take a minute or two). The ap
 
 
 # Step 4: Creating Jupyter instance and uploading Space Shuttle notebook  
+
 A.In the TAP console, navigate to **Data Science > Jupyter**.
 
 B. If a Jupyter notebook already exists, skip this step.
 
-C. If no Jupyter notebook exists, then enter a notebook Instance Name and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
+C. If no Jupyter notebook exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
 
 D. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
 
