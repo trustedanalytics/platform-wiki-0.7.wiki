@@ -133,7 +133,7 @@ C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5
 
 D. Click the **Create new instance** button.  
 
-    >This may take a minute.
+>This may take a minute.
 
 
 # Step 7: Create instances of additional services  
@@ -146,7 +146,7 @@ These services can all be found in **Services > Marketplace**.
 
 The application will connect to these service instances using Spring Cloud Connectors.
 
-    >Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are not covered here.
+>Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are not covered here.
 
 # Step 8: Building and uploading central app 
 A. Open a command line window and change directory to the location where you cloned your GitHub repository.  
