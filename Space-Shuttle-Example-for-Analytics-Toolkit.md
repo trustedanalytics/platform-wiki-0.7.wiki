@@ -90,12 +90,14 @@ A. On the menu bar at the top of the Jupyter window, click **TAP Help > Create C
 B. In the TAP Console, copy the URL for your Analytics Toolkit instance from the **Data Science > TAP Analytics Toolkit** tab.
 
 C. In Jupyter, paste this URL over the default name for the `atk.server.uri` in the first cell.
-`atk.server.uri=’your_atk_server_uri__here’`  
+`atk.server.uri=`your_atk_server_uri__here'`
+
 
     >Do *not* include the ‘http://’ protocol prefix.
 
 D. Now paste the same URL over the default name for the `ia.server.uri` in the second cell.
 `ia.server.uri=”your_atk_server_uri_here”`
+
 
     >Do *not* include the ‘http://’ protocol prefix.
 
@@ -134,11 +136,14 @@ D. Click the **Create new instance** button.
 
 # Step 7: Create instances of additional services  
 Create the following required service instances (if they do not exist already):
-InfluxDB (recommended name: ‘space-shuttle-db’)
-Zookeeper (recommended name: ‘space-shuttle-zookeeper’, create as Shared plan)
-Gateway (recommended name: ‘space-shuttle-gateway’)
+- InfluxDB (recommended name: ‘space-shuttle-db’)
+- Zookeeper (recommended name: ‘space-shuttle-zookeeper’, create as Shared plan)
+- Gateway (recommended name: ‘space-shuttle-gateway’)
+
 These services can all be found in **Services > Marketplace**.
+
 The application will connect to these service instances using Spring Cloud Connectors.
+
 >Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are not covered here.
 
 # Step 8: Building and uploading central app 
