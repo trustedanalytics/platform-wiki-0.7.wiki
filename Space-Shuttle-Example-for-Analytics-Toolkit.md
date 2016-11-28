@@ -68,7 +68,7 @@ A. In the TAP console, navigate to **Data Science > Jupyter**.
 
 B. If a Jupyter instance already exists, skip this step.
 
-C. If no Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
+C. If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
 
 D. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
 
@@ -139,7 +139,7 @@ D. Click the **Create new instance** button.
 
 
 # Step 7: Create instances of additional services  
-Create the following required service instances (if they do not exist already):
+Create the following required service instances (if they do *not* exist already):
 - InfluxDB (recommended name: ‘space-shuttle-db’)
 - Zookeeper (recommended name: ‘space-shuttle-zookeeper’, create as Shared plan)
 - Gateway (recommended name: ‘space-shuttle-gateway’)
@@ -148,7 +148,7 @@ These services can all be found in **Services > Marketplace**.
 
 The application will connect to these service instances using Spring Cloud Connectors.
 
->Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are not covered here.
+>Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are *not* covered here.
 
 # Step 8: Building and uploading central app
 
@@ -197,7 +197,7 @@ E. Push the application to the platform using the Cloud Foundry (CF) command:
 
 CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the ‘manifest.yml’ file in the previous step, the application will be started, but *no* data is being sent to it yet.
 
->Note: If you removed the services section from ‘manifest.yml’, the application will not be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (‘cf restage’) it.  
+>Note: If you removed the services section from ‘manifest.yml’, the application will *not* be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (‘cf restage’) it.  
 
 
 >If the default application name (space-shuttle) is already uploaded to any organization on the TAP platform, you will get an error message stating that the host name is taken. In this case, open the `manifest.yml` file and rename the application. Then attempt the `cf push` again.
