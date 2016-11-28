@@ -64,7 +64,7 @@ D. Wait until the application is created (this can take a minute or two). The ap
 
 # Step 4: Creating Jupyter instance and uploading Space Shuttle notebook  
 
-A.In the TAP console, navigate to **Data Science > Jupyter**.
+A. In the TAP console, navigate to **Data Science > Jupyter**.
 
 B. If a Jupyter notebook already exists, skip this step.
 
@@ -83,38 +83,53 @@ H. In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
 
 # Step 5: Connecting to TAP Analytics Toolkit server and generating the model  
 
-A. In this step, you modify the generic notebook script, then run it to create the model.
+In this step, you modify the generic notebook script, then run it to create the model.  
 
-On the menu bar at the top of the Jupyter window, click **TAP Help > Create Credentials**. Jupyter inserts a new cell at the top of the script.
-In the TAP Console, copy the URL for your Analytics Toolkit instance from the **Data Science > TAP Analytics Toolkit** tab.
-In Jupyter, paste this URL over the default name for the `atk.server.uri` in the first cell.
-`atk.server.uri=’your_atk_server_uri__here’`
->Do *not* include the ‘http://’ protocol prefix.
-Now paste the same URL over the default name for the `ia.server.uri` in the second cell.
+A. On the menu bar at the top of the Jupyter window, click **TAP Help > Create Credentials**. Jupyter inserts a new cell at the top of the script.
+
+B. In the TAP Console, copy the URL for your Analytics Toolkit instance from the **Data Science > TAP Analytics Toolkit** tab.
+
+C. In Jupyter, paste this URL over the default name for the `atk.server.uri` in the first cell.
+`atk.server.uri=’your_atk_server_uri__here’`  
+
+    >Do *not* include the ‘http://’ protocol prefix.
+
+D. Now paste the same URL over the default name for the `ia.server.uri` in the second cell.
 `ia.server.uri=”your_atk_server_uri_here”`
->Do *not* include the ‘http://’ protocol prefix.
-Replace the `Shuttle.creds` default credentials filename in the second cell with `ATK.creds`.
+
+    >Do *not* include the ‘http://’ protocol prefix.
+
+E. Replace the `Shuttle.creds` default credentials filename in the second cell with `ATK.creds`.
 `ia.connect(r`ATK.creds’)`
-In the TAP Console, navigate to the **Data catalog > Data sets** tab and then click on the name of the dataset to show detailed information. Copy the URI for the data set for use in the next step.
-In Jupyter, paste this URI over the default name for data set ‘ds’ in the fourth cell.
+
+F. In the TAP Console, navigate to the **Data catalog > Data sets** tab and then click on the name of the dataset to show detailed information. Copy the URI for the data set for use in the next step.
+
+G. In Jupyter, paste this URI over the default name for data set ‘ds’ in the fourth cell.
 ‘ds=”your_dataset_uri_here”’
-In Jupyter, select the first cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below** (same as the ![icon_link] icon) to run the script in the first cell. You will be prompted for:
-The URL of the ATK server (again). Paste the URL into the field and press **Enter**.
-Your TAP user name. Type your user name and press **Enter**.
+
+H. In Jupyter, select the first cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below** (same as the ![icon_link] icon) to run the script in the first cell. You will be prompted for:
+- The URL of the ATK server (again). Paste the URL into the field and press **Enter**.
+- Your TAP user name. Type your user name and press **Enter**.
 Your TAP password. Type your password and press **Enter**.
-To connect to the Analytics Toolkit server. Enter **Y** and press **Enter**.
-When execution of the first cell is finished, the asterisk in the `In [*]’ text on the right side of the cell is replaced by the cell number. Work through the remaining cells, one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
-When finished, the URI for the created model in HDFS is displayed in the Output for Cell 7. Copy the URI for use in the Step 6.
+- To connect to the Analytics Toolkit server. Enter **Y** and press **Enter**.
+
+I. When execution of the first cell is finished, the asterisk in the `In [*]’ text on the right side of the cell is replaced by the cell number. Work through the remaining cells, one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
+
+J. When finished, the URI for the created model in HDFS is displayed in the Output for Cell 7. Copy the URI for use in the Step 6.
 
 
 # Step 6: Create the scoring model  
 To create the Scoring Engine service instance:
-From the TAP console, navigate to **Services > Marketplace**. Select the “TAP Scoring Engine” service.
-Type the name ‘space-shuttle-scoring-engine’
-Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair :
+
+A. From the TAP console, navigate to **Services > Marketplace**. Select the “TAP Scoring Engine” service.
+
+B. Type the name ‘space-shuttle-scoring-engine’
+
+C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair :
 ‘key: uri value: hdfs://path_to_your_model_here'.
-Click the **Create new instance** button.
->This may take a minute.
+
+D. Click the **Create new instance** button.
+    >This may take a minute.
 
 
 # Step 7: Create instances of additional services  
