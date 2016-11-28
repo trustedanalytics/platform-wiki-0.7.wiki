@@ -131,7 +131,8 @@ C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5
 
     ‘key: uri value: hdfs://path_to_your_model_here'.
 
-D. Click the **Create new instance** button.
+D. Click the **Create new instance** button.  
+
     >This may take a minute.
 
 
@@ -145,14 +146,18 @@ These services can all be found in **Services > Marketplace**.
 
 The application will connect to these service instances using Spring Cloud Connectors.
 
->Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are not covered here.
+    >Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are not covered here.
 
 # Step 8: Building and uploading central app 
-Open a command line window and change directory to the location where you cloned your GitHub repository.
+A. Open a command line window and change directory to the location where you cloned your GitHub repository.  
+
 >If you list/dir the contents of this directory, you should see a `pom.xml` file. Maven uses the contents of the `pom.xml’ file to perform the build.
-In the CLI, invoke maven to create a Java package:
-`mvn package`
->Note: If you created service instances with different names than were recommended, edit the auto-generated 'manifest.yml' file to adjust the names of service instances in the services section to match those that you have created. (These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.
+
+B. In the CLI, invoke maven to create a Java package:
+
+    `mvn package`  
+
+    >Note: If you created service instances with different names than were recommended, edit the auto-generated 'manifest.yml' file to adjust the names of service instances in the services section to match those that you have created. (These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.
 >Note: The Linux `cp` command will fail in a Windows environment. In this case, manually copy two manifest (YAML) files from the subdirectories to the current working directory. Locations and files are:
     `target/classes/manifest.yml`
     `target/classes/manifest-mqtt.yml`
