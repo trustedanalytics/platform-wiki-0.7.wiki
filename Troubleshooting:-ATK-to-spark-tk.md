@@ -17,5 +17,6 @@ each node of the cluster has been restarted since you modified the `spark-defaul
  
 Locate and specify the `.jar' file with a driver compatible with the JDBC data sink when creating the TkContext instance:
 
-    ```
-    >>> tc = sparktk.TkContext(pyspark_submit_args='--jars myJDBCDriver.jar')
+```
+>>> tc = sparktk.TkContext(pyspark_submit_args='--jars myJDBCDriver.jar')
+```
