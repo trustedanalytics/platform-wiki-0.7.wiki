@@ -5,9 +5,9 @@ This page documents issues/resolutions you may encounter when switching from the
 
 ## Q: I am seeing the error message below when running my spark-tk application, which includes a PostgresSQL DB. The application worked fine with the Analytics Toolkit. How do I get my spark-tk application to work?  
 
-    ``` 
-     java.sql.SQLException: No suitable driver found for <jdbcUrl>  
-    ```  
+```
+    java.sql.SQLException: No suitable driver found for <jdbcUrl>  
+```  
 
 	 
 **Summary:** The Analytics Toolkit included a driver for the PostgresSQL DB it used, so compatibility was ensured. Since spark-tk doesn't include any drivers, each JDBC connection will need it's own driver.
