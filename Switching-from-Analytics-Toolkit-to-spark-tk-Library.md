@@ -77,3 +77,7 @@ print model.report
 ```
 
 These are the kinds of changes that may be needed when switching from the Analytics Toolkit to the spark-tk Library.
+
+## Troubleshooting
+
+For issues you may encounter when switching to spark-tk, go [here](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Troubleshooting-ATK-to-spark-tk).
