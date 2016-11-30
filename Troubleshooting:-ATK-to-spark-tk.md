@@ -15,7 +15,7 @@ java.sql.SQLException: No suitable driver found for <jdbcUrl>
 **Details:** If this error is encountered while running your application, then your JDBC library *cannot* be found by the node running the application. If you're running in Local mode, make sure that you have used the `--driver-class-path`  parameter. If a Spark cluster is involved, make sure that each cluster member has a copy of the JDBC library, and that 
 each node of the cluster has been restarted since you modified the `spark-defaults.conf` file.  Details on this [site](https://sparkour.urizone.net/recipes/using-jdbc/).
  
-Locate and specify a driver compatible with the JDBC data sink when creating the TkContext instance:
+Locate and specify the 1.jar' file with a driver compatible with the JDBC data sink when creating the TkContext instance:
 
     ```
     >>> tc = sparktk.TkContext(pyspark_submit_args='--jars myJDBCDriver.jar')
