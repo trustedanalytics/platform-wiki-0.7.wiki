@@ -14,7 +14,7 @@ java.sql.SQLException: No suitable driver found for <jdbcUrl>
 	 
 The Analytics Toolkit included a driver for the PostgresSQL DB it used, so compatibility was ensured. Since spark-tk doesn't include any drivers, each JDBC connection will need its own driver.
 
-If this error is encountered while running your application, then your JDBC library *cannot* be found by the node(s) running the application. Details are located on [this site](https://sparkour.urizone.net/recipes/using-jdbc/).
+If this error is encountered while running your application, then your JDBC library *cannot* be found by the node(s) running the application. Instructions are located on [this site](https://sparkour.urizone.net/recipes/using-jdbc/).
  
 You need to locate and specify the `.jar' file with the compatible JDBC driver when creating the TkContext instance:
 
