@@ -129,7 +129,7 @@ B. Type the name `space-shuttle-scoring-engine`
 
 C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair:
 
-    `key: uri value: hdfs://path_to_your_model_here`.
+    `key: uri value: hdfs://path_to_your_model_here`  
 
 D. Click the **Create new instance** button.  
 
