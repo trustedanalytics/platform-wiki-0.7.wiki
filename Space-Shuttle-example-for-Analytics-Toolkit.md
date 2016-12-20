@@ -176,10 +176,10 @@ C. Log into the Cloud Foundry CLI using the following command:
 
 >Note: Copy the TAP instance URI, then replace `console` at the beginning with `api`. Examples:  
 
-    Before:  `console.ourtap07.teamanalytics.com’  
-    After:  `api.ourtap07.teamanalytics.com’  
-
-
+    Before:  `console.ourtap07.teamanalytics.com`  
+    After:  `api.ourtap07.teamanalytics.com`  
+  
+  
 D. When prompted, enter your:
 * TAP user name
 * TAP password
