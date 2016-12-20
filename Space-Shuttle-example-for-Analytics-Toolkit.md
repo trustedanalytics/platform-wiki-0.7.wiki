@@ -79,7 +79,7 @@ F. Select the file and click the second (blue) **Upload** button.
 G. In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
 
 
-# Step 5: Connecting to TAP Analytics Toolkit server and generating the model  
+# Step 5: Connecting to TAP server and generating the model  
 
 In this step, you modify the generic notebook script, then run it to create the model.  
 
