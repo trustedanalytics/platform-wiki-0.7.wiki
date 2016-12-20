@@ -67,18 +67,17 @@ D. Wait until the application is created (this can take a minute or two). The ap
 A. In the TAP console, navigate to **Data Science > Jupyter**.
 
 B. If a Jupyter instance already exists, skip this step.
+   If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
 
-C. If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
+C. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
 
-D. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
+D. Click the **App Url** link to login to your Jupyter instance, using the password you just copied.
 
-E. Click the **App Url** link to login to your Jupyter instance, using the password you just copied.
+E. In Jupyter, click the (white) **Upload** button, then navigate to the Space Shuttle notebook file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/Space_Shuttle_SVM.ipynb`
 
-F. In Jupyter, click the (white) **Upload** button, then navigate to the Space Shuttle notebook file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/Space_Shuttle_SVM.ipynb`
+F. Select the file and click the second (blue) **Upload** button.
 
-G. Select the file and click the second (blue) **Upload** button.
-
-H. In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
+G. In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
 
 
 # Step 5: Connecting to TAP Analytics Toolkit server and generating the model  
