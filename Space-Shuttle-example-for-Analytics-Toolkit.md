@@ -76,7 +76,7 @@ E. In Jupyter, click the (white) **Upload** button, then navigate to the Space S
 
 F. Select the file and click the second (blue) **Upload** button.
 
-G. In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
+G. Back in Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
 
 
 ## Step 5: Connecting to TAP server and generating the model  
@@ -117,7 +117,7 @@ G. In Jupyter, paste this URI over the default name for data set `ds` in the fou
     ds=”your_dataset_uri_here”
 ```
 
-H. In Jupyter, select the first cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below**, this is the same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon, to run the script in the first cell. You will be prompted for:
+H. Back in Jupyter, select the first cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below**, this is the same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon, to run the script in the first cell. You will be prompted for:
 - The URL of the ATK server (again). Paste the URL into the field and press **Enter**.
 - Your TAP user name. Type your user name and press **Enter**.
 Your TAP password. Type your password and press **Enter**.
