@@ -72,7 +72,7 @@ C. If *no* Jupyter instance exists, enter a notebook **Instance Name** and click
 
 D. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
 
-E. Click the App Url link to login to your Jupyter instance, using the password you just copied.
+E. Click the **App Url** link to login to your Jupyter instance, using the password you just copied.
 
 F. In Jupyter, click the (white) **Upload** button, then navigate to the Space Shuttle notebook file, which can be found here: `space-shuttle-demo-master/atkmodelgenerator/Space_Shuttle_SVM.ipynb`
 
