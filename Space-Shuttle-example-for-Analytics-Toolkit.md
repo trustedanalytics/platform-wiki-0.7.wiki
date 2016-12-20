@@ -183,13 +183,14 @@ B. In the CLI, invoke maven to create a Java package:
 
 C. Log into the Cloud Foundry CLI using the following command:
 
-    `cf login -a your_analytics_platform_uri_here’  
-
+```
+    cf login -a your_analytics_platform_uri_here  
+```
 
 >Note: Copy the TAP instance URI, then replace `console` at the beginning with `api`. Examples:  
 
-    Before:  `console.ourtap07.teamanalytics.com`  
-    After:  `api.ourtap07.teamanalytics.com`  
+* Before:  `console.ourtap07.teamanalytics.com`  
+* After:  `api.ourtap07.teamanalytics.com`  
   
   
 D. When prompted, enter your:
