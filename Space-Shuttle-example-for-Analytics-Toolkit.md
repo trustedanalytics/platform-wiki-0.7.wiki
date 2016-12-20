@@ -1,4 +1,4 @@
-# Deploying Space Shuttle example to TAP
+## Deploying Space Shuttle example to TAP
 This page describes the steps for deploying the Analytics Toolkit version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [located here](https://github.com/trustedanalytics/space-shuttle-demo).
 
 | Steps | Summary |
@@ -15,7 +15,7 @@ This page describes the steps for deploying the Analytics Toolkit version of the
 | 9 | Sending data to Gateway and Kafka |  
 
 
-# Step 0: Prerequisites  
+## Step 0: Prerequisites  
 The following prerequisites are needed to successfully complete this example:
 - An IDE environment such as IntelliJ IDE Community Edition (or Eclipse)
 - Oracle JDK  1.8
@@ -24,12 +24,12 @@ The following prerequisites are needed to successfully complete this example:
 
 See the [*Sample environment variables for Windows*](#environment_windows) information at the end of this page when using Windows.
 
-# Step 1: Clone or Download GitHub repository  
+## Step 1: Clone or Download GitHub repository  
 Clone/download [this GitHub repository](https://github.com/trustedanalytics/space-shuttle-demo) to your local system.
 >New to GitHub?  Cloning instructions are  [located here](https://help.github.com/articles/cloning-a-repository/).
 
 
-# Step 2: Uploading training data set to HDFS  
+## Step 2: Uploading training data set to HDFS  
 
 A. Login to the TAP console and select the organization and space to work in from the drop-down menus in the upper right of the TAP console. 
 
@@ -50,7 +50,7 @@ H. When the upload is completed, click **OK** in the dialog box. Then click the 
 I. Click on the name of the data set to see detailed information. (You will need the URI to the data set later.) 
 
 
-# Step 3: Creating Analytics Toolkit instance  
+## Step 3: Creating Analytics Toolkit instance  
 A. In the TAP console, navigate to **Data Science > TAP Analytics Toolkit**.
 
 B. If there is an instance of TAP Analytics Toolkit already installed, you will see it in the Installed Instances list; in this case, *no* further action is needed. You can skip to Step 4.
@@ -62,7 +62,7 @@ D. Wait until the application is created (this can take a minute or two). The ap
 >You can watch progress of the instance creation by clicking the **Log Event dashboard** link.
 
 
-# Step 4: Creating Jupyter instance and uploading Space Shuttle notebook  
+## Step 4: Creating Jupyter instance and uploading Space Shuttle notebook  
 
 A. In the TAP console, navigate to **Data Science > Jupyter**.
 
@@ -79,7 +79,7 @@ F. Select the file and click the second (blue) **Upload** button.
 G. In Jupyter, click on the `Space_Shuttle_SVM.ipynb` file to open the file.
 
 
-# Step 5: Connecting to TAP server and generating the model  
+## Step 5: Connecting to TAP server and generating the model  
 
 In this step, you modify the generic notebook script, then run it to create the model.  
 
@@ -120,7 +120,7 @@ I. When execution of the first cell is finished, the asterisk in the `In [*]` te
 J. When finished, the URI for the created model in HDFS is displayed in the Output for Cell 7. Copy the URI for use in the Step 6.
 
 
-# Step 6: Create the scoring model  
+## Step 6: Create the scoring model  
 To create the Scoring Engine service instance:
 
 A. From the TAP console, navigate to **Services > Marketplace**. Select the "TAP Scoring Engine" service.
@@ -136,7 +136,7 @@ D. Click the **Create new instance** button.
 >This may take a minute or two. You can monitor the process via the **Event Log** tab.
 
 
-# Step 7: Create instances of additional services  
+## Step 7: Create instances of additional services  
 Create the following required service instances (if they do *not* exist already):
 - InfluxDB (recommended name: ‘space-shuttle-db’)
 - Zookeeper (recommended name: ‘space-shuttle-zookeeper’, create as **Shared** plan)
@@ -148,7 +148,7 @@ The application will connect to these service instances using Spring Cloud Conne
 
 >If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are *not* covered here.
 
-# Step 8: Building and uploading central app
+## Step 8: Building and uploading central app
 
 A. Open a command line window and change directory to the location where you cloned your GitHub repository.  
 
@@ -201,7 +201,7 @@ CF uses the `manifest.yml’ file to upload the application to TAP. If you used 
 >If the default application name (space-shuttle) is already uploaded to any organization on the TAP platform, you will get an error message stating that the host name is taken. In this case, open the `manifest.yml` file and rename the application. Then attempt the `cf push` again.
 
 
-# Step 9: Sending data to Kafka  
+## Step 9: Sending data to Kafka  
 
 To send data to Kafka through a gateway you can either:
 - Change your directory to `client`, then push `space_shuttle_client` from the client directory to the TAP space with the existing gateway instance, using this command:
@@ -221,14 +221,14 @@ In the TAP Console, navigate to **Applications** and click the link for the Spac
           `cf logs space-shuttle`  
 Use your actual application name if you chose something other than the default name.  
 
-###<a name="environment_windows">Sample environment variables for Windows:
+##<a name="environment_windows">Sample environment variables for Windows:
 
-####PATH system environment variable:
+###PATH system environment variable:
 
 - C:\CF\CloudFoundry
 - C:\Program Files\Java\jdk1.8.0_112\bin
 - C:\maven\apache-maven-3.3.9\bin
 
-####JAVA_HOME system environment variable:
+###JAVA_HOME system environment variable:
 
 - C:\Program Files\Java\jdk1.8.0_112\bin
