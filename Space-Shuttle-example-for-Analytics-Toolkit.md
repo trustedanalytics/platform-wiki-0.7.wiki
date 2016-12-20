@@ -217,7 +217,7 @@ CF uses the `manifest.yml` file to upload the application to TAP. If you used th
 
 ## Step 9: Sending data to Kafka  
 
-To send data to the Kafka queue (integrated into TAP) through the Gateway service instance, you can either:
+To send data to the Kafka queue (integrated into TAP), through the Gateway service instance, you can either:
 - Change your directory to `client`, then push `space_shuttle_client` from the client directory to the TAP space with the existing Gateway instance, using this command:
 
 ```
@@ -228,7 +228,7 @@ To send data to the Kafka queue (integrated into TAP) through the Gateway servic
 
 *or*  
 
-- Use the Python file `space_shuttle_client.py`, locally passing the Gateway url as a parameter.
+- Use the Python file `space_shuttle_client.py`, locally passing the Gateway URL as a parameter.
 Data will start to be sent to the application.
 
 In the TAP Console, navigate to **Applications** and click the link for the Space Shuttle Client. The space shuttle image appears, followed by the anomaly data grid, and, finally, by anomaly data.
