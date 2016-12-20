@@ -167,17 +167,19 @@ A. Open a command line window and change directory to the location where you clo
 
 B. In the CLI, invoke maven to create a Java package:
 
-    `mvn package`  
-
+```
+    mvn package  
+```
 
 >If you created service instances with different names than were recommended, edit the auto-generated `manifest.yml` file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
 
 
 >The Linux `cp` command will fail in a Windows environment. In this case, manually copy two manifest (YAML) files from the subdirectories to the current working directory. Locations and files are:
 
-    `target/classes/manifest.yml`
-    `target/classes/manifest-mqtt.yml`
-
+```
+    target/classes/manifest.yml  
+    target/classes/manifest-mqtt.yml  
+```
 
 C. Log into the Cloud Foundry CLI using the following command:
 
