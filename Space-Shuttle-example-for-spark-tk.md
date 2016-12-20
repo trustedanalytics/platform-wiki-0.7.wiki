@@ -110,7 +110,9 @@ B. Type the name `space-shuttle-scoring-engine`
 
 C. Click **+ Add an extra parameter** and add the URI to your model (from Step 4I) as part of this key/value pair:
 
-    `key: uri value: hdfs://path_to_your_model_here`  
+```
+    key: uri value: hdfs://path_to_your_model_here  
+```
 
 D. Click the **Create new instance** button.  
 
@@ -140,7 +142,9 @@ A. Open a command line window and change directory to the location where you clo
 
 B Using your IDE, locate the following Java file and open it:  
 
-`src\main\java\org\trustedanalytics\serviceinfo\ScoringEngineServiceInfoCreator.java`  
+```
+    src\main\java\org\trustedanalytics\serviceinfo\ScoringEngineServiceInfoCreator.java  
+```  
 
 C. Change the name of the `SCORING-ENGINE-ID`:   
 
