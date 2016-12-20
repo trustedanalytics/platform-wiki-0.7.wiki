@@ -148,8 +148,8 @@ B Using your IDE, locate the following Java file and open it:
 
 C. Change the name of the `SCORING-ENGINE-ID`:   
 
-- From:  `scoring-engine`  
-- To:  `scoring-engine-spark-tk`  
+* Before:  `scoring-engine`  
+* After:  `scoring-engine-spark-tk`  
 
     Save and close the file.
 
@@ -177,8 +177,8 @@ E. Log into the Cloud Foundry CLI using the following command:
 
 >Copy the TAP instance URI, then replace `console` at the beginning with `api`. Examples:  
 
-* Before:  `console.ourtap07.teamanalytics.com’  
-* After:  `api.ourtap07.teamanalytics.com’  
+* Before:  `console.ourtap07.teamanalytics.com`  
+* After:  `api.ourtap07.teamanalytics.com`  
 
 
 F. When prompted, enter your:
@@ -194,7 +194,7 @@ G. Push the application to the platform using the Cloud Foundry (CF) command:
 
 >You can see this login and push command sequence in the TAP Console **App Development** tab.
 
-CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the `manifest.yml` file in the previous step, the application will be started, but *no* data is being sent to it yet.
+CF uses the `manifest.yml` file to upload the application to TAP. If you used the recommended names earlier, or edited the `manifest.yml` file in the previous step, the application will be started, but *no* data is being sent to it yet.
 
 
 >If you removed the services section from `manifest.yml`, the application will *not* be started yet. First, bind the required service instances (`cf bind-service`) to the application and then restage (`cf restage`) it.  
