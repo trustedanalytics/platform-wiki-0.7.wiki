@@ -89,25 +89,33 @@ B. In the TAP Console, copy the URL for your Analytics Toolkit instance from the
 
 C. In Jupyter, paste this URL over the default name for the `atk.server.uri` in the first cell.
 
-    `atk.server.uri=\`your_atk_server_uri__here'`  
+```
+    atk.server.uri=\`your_atk_server_uri__here'
+```  
 
 >Do *not* include the `http://` protocol prefix.
 
 D. Now paste the same URL over the default name for the `ia.server.uri` in the second cell.
 
-    `ia.server.uri=”your_atk_server_uri_here”`  
+```
+    ia.server.uri=”your_atk_server_uri_here”
+```  
 
->Do *not* include the ‘http://’ protocol prefix.
+>Do *not* include the `http://` protocol prefix.
 
 E. Replace the `Shuttle.creds` default credentials filename in the second cell with `ATK.creds`.  
 
-    `ia.connect(r`ATK.creds’)`
+```
+    ia.connect(r`ATK.creds’)
+````
 
 F. In the TAP Console, navigate to the **Data catalog > Data sets** tab and then click on the name of the data set to show detailed information. Copy the URI for the data set for use in the next step.
 
 G. In Jupyter, paste this URI over the default name for data set ‘ds’ in the fourth cell.  
 
-    ‘ds=”your_dataset_uri_here”’
+```
+    ds=”your_dataset_uri_here”
+```
 
 H. In Jupyter, select the first cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below**, this is the same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon, to run the script in the first cell. You will be prompted for:
 - The URL of the ATK server (again). Paste the URL into the field and press **Enter**.
