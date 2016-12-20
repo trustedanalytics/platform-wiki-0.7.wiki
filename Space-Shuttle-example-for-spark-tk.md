@@ -49,13 +49,13 @@ H. When the upload is completed, click **OK** in the dialog box. Then click the 
 
 I. Click on the name of the data set to see detailed information. (You will need the URI to the data set later.) 
 
+
 # Step 3: Creating Jupyter instance and uploading Space Shuttle notebook  
 
 A. In the TAP console, navigate to **Data Science > Jupyter**.
 
-B. If a Jupyter instance already exists, skip this step.
-
-C. If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
+B. If a Jupyter instance already exists, skip this step.  
+   If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
 
 D. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
 
