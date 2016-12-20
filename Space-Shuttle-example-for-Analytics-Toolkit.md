@@ -66,8 +66,7 @@ D. Wait until the application is created (this can take a minute or two). The ap
 
 A. In the TAP console, navigate to **Data Science > Jupyter**.
 
-B. If a Jupyter instance already exists, skip this step.
-   If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
+B. If a Jupyter instance already exists, skip this step. If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
 
 C. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
 
