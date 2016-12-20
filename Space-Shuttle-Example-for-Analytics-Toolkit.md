@@ -1,5 +1,5 @@
 # Deploying Space Shuttle example to TAP
-This page describes the steps for deploying the Analytics Toolkit version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [here](https://github.com/trustedanalytics/space-shuttle-demo).
+This page describes the steps for deploying the Analytics Toolkit version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [located here](https://github.com/trustedanalytics/space-shuttle-demo).
 
 | Steps | Summary |
 | ----- | ------- |
@@ -26,7 +26,7 @@ See the [*Sample environment variables for Windows*](#environment_windows) infor
 
 # Step 1: Clone or Download GitHub repository  
 Clone/download [this GitHub repository](https://github.com/trustedanalytics/space-shuttle-demo) to your local system.
->New to GitHub?  Cloning instructions are  [here](https://help.github.com/articles/cloning-a-repository/).
+>New to GitHub?  Cloning instructions are  [located here](https://help.github.com/articles/cloning-a-repository/).
 
 
 # Step 2: Uploading training data set to HDFS  
@@ -45,9 +45,9 @@ F. Choose a **Category** if you want to help you keep things organized going for
 
 G. Click the **Upload** button.
 
-H. When the upload is completed, click **OK** in the dialog box. Then click the **Data catalog > Data sets** tab. Your dataset is listed.
+H. When the upload is completed, click **OK** in the dialog box. Then click the **Data catalog > Data sets** tab. Your data set is listed.
 
-I. Click on the name of the dataset to see detailed information. (You will need the URI to the dataset later.) 
+I. Click on the name of the data set to see detailed information. (You will need the URI to the data set later.) 
 
 
 # Step 3: Creating Analytics Toolkit instance  
