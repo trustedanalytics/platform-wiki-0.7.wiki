@@ -134,16 +134,16 @@ The application will connect to these service instances using Spring Cloud Conne
 A. Open a command line window and change directory to the location where you cloned your GitHub repository.  
 
 
->If you list/dir the contents of this directory, you should see a `pom.xml` file. Maven uses the contents of the `pom.xml’ file to perform the build.
+>If you list/dir the contents of this directory, you should see a `pom.xml` file. Maven uses the contents of the `pom.xml` file to perform the build.
 
 B Using your IDE, locate the following Java file and open it:  
 
 `src\main\java\org\trustedanalytics\serviceinfo\ScoringEngineServiceInfoCreator.java`  
 
-C. Change the name of the `SCORING-ENGINE-ID`  
+C. Change the name of the `SCORING-ENGINE-ID`:  
 
-- From:  `scoring-engine`  
-- To: `scoring-engine-spark-tk`  
+     From:  `scoring-engine`  
+     To: `scoring-engine-spark-tk`  
 
     Save and close the file.
 
@@ -152,7 +152,7 @@ D. In the CLI, invoke maven to create a Java package:
     `mvn package`  
 
 
-If you created service instances with different names than were recommended, edit the auto-generated 'manifest.yml' file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
+>If you created service instances with different names than were recommended, edit the auto-generated 'manifest.yml' file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
 
 
 >The Linux `cp` command will fail in a Windows environment. In this case, manually copy two manifest (YAML) files from the subdirectories to the current working directory. Locations and files are:
@@ -163,7 +163,7 @@ If you created service instances with different names than were recommended, edi
 
 E. Log into the Cloud Foundry CLI using the following command:
 
-    `cf login -a your_analytics_platform_uri_here’  
+    `cf login -a your_analytics_platform_uri_here` 
 
 
 >Note: Copy the TAP instance URI, then replace `console` at the beginning with `api`. Examples:  
@@ -187,13 +187,13 @@ G. Push the application to the platform using the Cloud Foundry (CF) command:
 
 CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the ‘manifest.yml’ file in the previous step, the application will be started, but *no* data is being sent to it yet.
 
->Note: If you removed the services section from ‘manifest.yml’, the application will *not* be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (‘cf restage’) it.  
+>If you removed the services section from ‘manifest.yml’, the application will *not* be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (‘cf restage’) it.  
 
 
 >If the default application name (space-shuttle) is already uploaded to any organization on the TAP platform, you will get an error message stating that the host name is taken. In this case, open the `manifest.yml` file and rename the application. Then attempt the `cf push` again.
 
 
-# Step 9: Sending data to Kafka  
+# Step 8: Sending data to Kafka  
 
 To send data to Kafka through a gateway you can either:
 - Change your directory to `client`, then push `space_shuttle_client` from the client directory to the TAP space with the existing gateway instance, using this command:
