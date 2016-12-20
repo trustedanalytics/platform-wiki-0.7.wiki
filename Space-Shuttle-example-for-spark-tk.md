@@ -146,10 +146,11 @@ B Using your IDE, locate the following Java file and open it:
     src\main\java\org\trustedanalytics\serviceinfo\ScoringEngineServiceInfoCreator.java  
 ```  
 
-C. Change the name of the `SCORING-ENGINE-ID`:   
+C. Change the name of the `SCORING-ENGINE-ID`:  
 
 * Before:  `scoring-engine`  
 * After:  `scoring-engine-spark-tk`  
+
 
     Save and close the file.
 
