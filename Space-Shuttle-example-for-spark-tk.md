@@ -83,10 +83,9 @@ C. In Jupyter, select the second cell, then on the Jupyter menu, select **Cell >
 D. When execution of the cell is finished, the asterisk in the `In [\*]’ text on the right side of the cell is replaced by the cell number. Work through Cells 3 through 6,  one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
 
 E. When you start Cell 7, you will be prompted for:  
-
-    - The URL of your TAP server. Paste the domain name of the TAP server into the field and press **Enter**. (Example: ontap07.demo-gotapaas.com.)  
-    - Your TAP user name. Type your user name and press **Enter**.  
-    - Your TAP password. Type your password and press **Enter**.  
+- The URL of your TAP server. Paste the domain name of the TAP server into the field and press **Enter**. (Example: ontap07.demo-gotapaas.com.)  
+- Your TAP user name. Type your user name and press **Enter**.  
+- Your TAP password. Type your password and press **Enter**.  
 
 F. In the next cell, you are prompted for the organization number, for example **[1-2]**. Enter the organization number and press **Enter**.
 >If there is only one organization, you will *not* be prompted.
@@ -94,7 +93,7 @@ F. In the next cell, you are prompted for the organization number, for example *
 G. Work through the remaining cells, one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
 
 H. When finished, the trained model will appear in the **Data catalog > Data sets** tab. Filename = `spaceshuttleSVMmodel.mar`.
->Note: The Model ARchive format (.mar) is a new model format for use with spark-tk.
+>The Model ARchive format (.mar) is a new model format for use with spark-tk.
 
 
 <page under construction>
