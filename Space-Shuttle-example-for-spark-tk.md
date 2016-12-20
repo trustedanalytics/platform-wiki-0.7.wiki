@@ -95,35 +95,40 @@ G. Work through the remaining cells, one at a time, using **Cell > Run, Highligh
 H. When finished, the trained model will appear in the **Data catalog > Data sets** tab. Filename = `spaceshuttleSVMmodel.mar`.
 >The Model ARchive format (.mar files) is a new model format for use with spark-tk.
 
-I. Click on the model name to see detailed information. Copy the URI for the model for use in Step 5.
+I. Click on the model name to see detailed information. Copy the targetURI for the model for use in Step 5.
+
 
 # Step 5: Create the scoring model  
+
 To create the Scoring Engine service instance:
 
 A. From the TAP console, navigate to **Services > Marketplace**. Select the "Scoring Engine for Spark-tk” service.
 
 B. Type the name ‘space-shuttle-scoring-engine’
 
-C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair:
+C. Click **+ Add an extra parameter** and add the URI to your model (from Step 4I) as part of this key/value pair:
 
     ‘key: uri value: hdfs://path_to_your_model_here'.
 
 D. Click the **Create new instance** button.  
 
->This may take a minute.
+>This may take a minute or two. You can monitor the process via the **Event Log** tab.
 
 
-# Step 7: Create instances of additional services  
-Create the following required service instances (if they do *not* exist already):
-- InfluxDB (recommended name: ‘space-shuttle-db’)
-- Zookeeper (recommended name: ‘space-shuttle-zookeeper’, create as Shared plan)
-- Gateway (recommended name: ‘space-shuttle-gateway’)
+# Step 6: Create instances of additional services  
+
+Create the following required service instances (if they do *not* exist already):  
+
+- InfluxDB (recommended name: ‘space-shuttle-db’)  
+- Zookeeper (recommended name: ‘space-shuttle-zookeeper’, create as **Shared** plan)  
+- Gateway (recommended name: ‘space-shuttle-gateway’)  
 
 These services can all be found in **Services > Marketplace**.
 
 The application will connect to these service instances using Spring Cloud Connectors.
 
->Note: If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are *not* covered here.
+>If you use the recommended names for the required service instances, they will be bound automatically with the application when it is pushed to Cloud Foundry. Otherwise, service instance names will need to be either: (1) adjusted in the 'manifest.yml' file manually or (2) removed from 'manifest.yml' and bound manually after the application is pushed to Cloud Foundry. These two options are *not* covered here.
 
-# Step 8: Building and uploading central app
+# Step 7: Building and uploading central app
+
 <page under construction>
