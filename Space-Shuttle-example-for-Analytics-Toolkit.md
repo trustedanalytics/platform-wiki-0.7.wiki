@@ -8,7 +8,7 @@ This page describes the steps for deploying the Analytics Toolkit version of the
 | 2 | Uploading training data set to HDFS |  
 | 3 | Creating Analytics Toolkit instance |  
 | 4 | Creating the Jupyter instance and uploading Space Shuttle notebook |  
-| 5 | Connecting to TAP Analytics Toolkit server and generating the model |  
+| 5 | Connecting to TAP server and generating the model |  
 | 6 | Creating the scoring engine |  
 | 7 | Creating instances of additional services (InfluxDB, Zookeeper, and Gateway) |  
 | 8 | Building and uploading the central app |  
