@@ -102,13 +102,13 @@ I. Click on the model name to see detailed information. Copy the targetURI for t
 
 To create the Scoring Engine service instance:
 
-A. From the TAP console, navigate to **Services > Marketplace**. Select the "Scoring Engine for Spark-tk” service.
+A. From the TAP console, navigate to **Services > Marketplace**. Select the "Scoring Engine for Spark-tk" service.
 
-B. Type the name ‘space-shuttle-scoring-engine’
+B. Type the name `space-shuttle-scoring-engine`
 
 C. Click **+ Add an extra parameter** and add the URI to your model (from Step 4I) as part of this key/value pair:
 
-    ‘key: uri value: hdfs://path_to_your_model_here'.
+    `key: uri value: hdfs://path_to_your_model_here`.
 
 D. Click the **Create new instance** button.  
 
