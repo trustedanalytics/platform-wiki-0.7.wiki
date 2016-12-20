@@ -75,9 +75,9 @@ In this step, you modify the generic notebook script, then run it to create the 
 A. In the TAP Console, navigate to the **Data catalog > Data sets** tab and then click on the name of the data set to show detailed information. Copy the URI for the data set for use in the next step.
 
 B In Jupyter, paste this URI over the default name for data set `ds=` in the third cell.  
-
-    `ds=”your_dataset_uri_here”`
-
+    ```
+    ds=”your_dataset_uri_here”
+    ```  
 C. In Jupyter, select the second cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below** (same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon) to run the script in the cell.
 
 D. When execution of the cell is finished, the asterisk in the `In [\*]’ text on the right side of the cell is replaced by the cell number. Work through Cells 3 through 6,  one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
