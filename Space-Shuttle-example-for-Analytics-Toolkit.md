@@ -117,7 +117,7 @@ G. Back in Jupyter, paste this URI over the default name for data set `ds` in th
     ds=”your_dataset_uri_here”
 ```
 
-H. Still in Jupyter, select the first cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below**, this is the same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon, to run the script in the first cell. You will be prompted for:
+H. Select the first cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below**, this is the same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon, to run the script in the first cell. You will be prompted for:
 - The URL of the ATK server (again). Paste the URL into the field and press **Enter**.
 - Your TAP user name. Type your user name and press **Enter**.
 Your TAP password. Type your password and press **Enter**.
