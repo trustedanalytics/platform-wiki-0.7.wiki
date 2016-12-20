@@ -153,14 +153,14 @@ The application will connect to these service instances using Spring Cloud Conne
 A. Open a command line window and change directory to the location where you cloned your GitHub repository.  
 
 
->If you list/dir the contents of this directory, you should see a `pom.xml` file. Maven uses the contents of the `pom.xml’ file to perform the build.
+>If you list/dir the contents of this directory, you should see a `pom.xml` file. Maven uses the contents of the `pom.xml` file to perform the build.
 
 B. In the CLI, invoke maven to create a Java package:
 
     `mvn package`  
 
 
->Note: If you created service instances with different names than were recommended, edit the auto-generated 'manifest.yml' file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
+>Note: If you created service instances with different names than were recommended, edit the auto-generated `manifest.yml` file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
 
 
 >Note: The Linux `cp` command will fail in a Windows environment. In this case, manually copy two manifest (YAML) files from the subdirectories to the current working directory. Locations and files are:
