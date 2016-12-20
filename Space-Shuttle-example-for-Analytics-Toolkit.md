@@ -91,7 +91,7 @@ C. In Jupyter, paste this URL over the default name for the `atk.server.uri` in 
 
     `atk.server.uri=`your_atk_server_uri__here'`  
 
->Do *not* include the ‘http://’ protocol prefix.
+>Do *not* include the `http://` protocol prefix.
 
 D. Now paste the same URL over the default name for the `ia.server.uri` in the second cell.
 
