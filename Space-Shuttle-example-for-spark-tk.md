@@ -108,7 +108,7 @@ B. Type the name `space-shuttle-scoring-engine`
 
 C. Click **+ Add an extra parameter** and add the URI to your model (from Step 4I) as part of this key/value pair:
 
-    `key: uri value: hdfs://path_to_your_model_here`
+    `key: uri value: hdfs://path_to_your_model_here`  
 
 D. Click the **Create new instance** button.  
 
@@ -180,15 +180,15 @@ F. When prompted, enter your:
 
 G. Push the application to the platform using the Cloud Foundry (CF) command:  
 
-    ‘cf push’  
+    `cf push`  
 
 
 >You can see this login and push command sequence in the TAP Console **App Development** tab.
 
-CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the ‘manifest.yml’ file in the previous step, the application will be started, but *no* data is being sent to it yet.
+CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the `manifest.yml` file in the previous step, the application will be started, but *no* data is being sent to it yet.
 
 
->If you removed the services section from ‘manifest.yml’, the application will *not* be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (‘cf restage’) it.  
+>If you removed the services section from `manifest.yml`, the application will *not* be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (`cf restage`) it.  
 
 
 >If the default application name (space-shuttle) is already uploaded to any organization on the TAP platform, you will get an error message stating that the host name is taken. In this case, open the `manifest.yml` file and rename the application. Then attempt the `cf push` again.
@@ -200,13 +200,13 @@ To send data to Kafka through a gateway you can either:
 
 - Change your directory to `client`, then push `space_shuttle_client` from the client directory to the TAP space with the existing Gateway instance, using this command:
 
-        ‘cf push space-shuttle-client’  
+        `cf push space-shuttle-client`  
  
 >CF uses the `manifest.yml` file in the client directory.  
 
 *or*  
 
-- Use the Python file ‘space_shuttle_client.py’, locally passing the Gateway url as a parameter.
+- Use the Python file `space_shuttle_client.py`, locally passing the Gateway url as a parameter.
 Data will start to be sent to the application.
 
 In the TAP Console, navigate to **Applications** and click the link for the Space Shuttle Client. The space shuttle image appears, followed by the anomaly data grid, and, finally, by anomaly data.
