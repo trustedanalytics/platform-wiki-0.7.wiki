@@ -209,19 +209,21 @@ To send data to the Kafka queue (integrated into TAP), through the Gateway servi
 
 - Change your directory to `client`, then push `space_shuttle_client` from the client directory to the TAP space with the existing Gateway instance, using this command:
 
-        `cf push space-shuttle-client`  
+```
+     cf push space-shuttle-client
+```  
  
 >CF uses the `manifest.yml` file in the client directory.  
 
 *or*  
 
-- Use the Python file `space_shuttle_client.py`, locally passing the Gateway url as a parameter.
+- Use the Python file `space_shuttle_client.py`, locally passing the Gateway URL as a parameter.
 Data will start to be sent to the application.
 
 In the TAP Console, navigate to **Applications** and click the link for the Space Shuttle Client. The space shuttle image appears, followed by the anomaly data grid, and, finally, by anomaly data.
 
 >It may take several minutes for the data grid to appear, and up to several hours for anomaly data to appear. Good data, however, is being sent immediately. You can check on data flow to the application via the following command in your CLI window:  
-          `cf logs space-shuttle`  
+`cf logs space-shuttle`  
 Use your actual application name if you chose something other than the default name.  
 
 ##<a name="environment_windows">Sample environment variables for Windows:
