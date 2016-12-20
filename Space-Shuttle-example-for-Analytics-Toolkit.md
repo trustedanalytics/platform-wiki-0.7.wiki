@@ -133,7 +133,7 @@ C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5
 
 D. Click the **Create new instance** button.  
 
->This may take a minute.
+>This may take a minute or two. You can monitor the process via the **Event Log** tab.
 
 
 # Step 7: Create instances of additional services  
