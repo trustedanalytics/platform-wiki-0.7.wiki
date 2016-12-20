@@ -201,17 +201,18 @@ D. When prompted, enter your:
 
 E. Push the application to the platform using the Cloud Foundry (CF) command:  
 
-    ‘cf push’  
-
+```
+    cf push  
+```
 
 >You can see this login and push command sequence in the TAP Console **App Development** tab.
 
-CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the ‘manifest.yml’ file in the previous step, the application will be started, but *no* data is being sent to it yet.
+CF uses the `manifest.yml` file to upload the application to TAP. If you used the recommended names earlier, or edited the `manifest.yml` file in the previous step, the application will be started, but *no* data is being sent to it yet.
 
->Note: If you removed the services section from `manifest.yml`, the application will *not* be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (`cf restage`) it.  
+>If you removed the services section from `manifest.yml`, the application will *not* be started yet. First, bind the required service instances (`cf bind-service`) to the application and then restage (`cf restage`) it.  
 
 
->If the default application name (space-shuttle) is already uploaded to any organization on the TAP platform, you will get an error message stating that the host name is taken. In this case, open the `manifest.yml` file and rename the application. Then attempt the `cf push` again.
+>If the default application name (`space-shuttle`) is already uploaded to any organization on the TAP platform, you will get an error message stating that the host name is taken. In this case, open the `manifest.yml` file and rename the application. Then attempt the `cf push` again.
 
 
 ## Step 9: Sending data to Kafka  
