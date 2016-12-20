@@ -2,7 +2,7 @@
 
 This page describes the steps for deploying the spark-tk version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [located here](https://github.com/trustedanalytics/space-shuttle-demo).
 
-| Steps | Summary |
+|:Steps:| Summary |
 | ----- | ------- |
 | 0 | Prerequisites |
 | 1 | Clone or Download the GitHub repository |  
