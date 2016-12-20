@@ -2,7 +2,7 @@
 This page describes the steps for deploying the Analytics Toolkit version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [located here](https://github.com/trustedanalytics/space-shuttle-demo).
 
 | Steps | Summary |
-| ----- | ------- |
+|:-----:| ------- |
 | 0 | Prerequisites |
 | 1 | Clone or Download the GitHub repository |  
 | 2 | Uploading training data set to HDFS |  
@@ -66,7 +66,7 @@ D. Wait until the application is created (this can take a minute or two). The ap
 
 A. In the TAP console, navigate to **Data Science > Jupyter**.
 
-B. If a Jupyter instance already exists, skip this step. If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. This takes less than a minute to complete.
+B. If a Jupyter instance already exists, skip this step. If *no* Jupyter instance exists, enter a notebook **Instance Name** and click the **Create a new Jupyter instance** button. (This takes less than a minute to complete.)
 
 C. For your Jupyter instance, click **Show** to see the password for the instance. Copy the password for use in the next step.
 
