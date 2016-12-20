@@ -90,7 +90,7 @@ B. In the TAP Console, copy the URL for your Analytics Toolkit instance from the
 C. In Jupyter, paste this URL over the default name for the `atk.server.uri` in the first cell.
 
 ```
-    atk.server.uri=\`your_atk_server_uri__here'
+    atk.server.uri=`your_atk_server_uri__here'
 ```  
 
 >Do *not* include the `http://` protocol prefix.
