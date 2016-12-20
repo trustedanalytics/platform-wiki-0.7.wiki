@@ -152,8 +152,6 @@ C. Change the name of the `SCORING-ENGINE-ID`:
 * After:  `scoring-engine-spark-tk`  
 
 
-    Save and close the file.
-
 D. In the CLI, invoke maven to create a Java package:
 
 ```
