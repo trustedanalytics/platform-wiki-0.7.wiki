@@ -142,10 +142,8 @@ B Using your IDE, locate the following Java file and open it:
 
 C. Change the name of the `SCORING-ENGINE-ID`:   
 
-    From:  `scoring-engine`  
-    To:  `scoring-engine`  
-
-
+- From:  `scoring-engine`  
+- To:  `scoring-engine`  
 
     Save and close the file.
 
@@ -189,6 +187,7 @@ G. Push the application to the platform using the Cloud Foundry (CF) command:
 
 CF uses the `manifest.yml’ file to upload the application to TAP. If you used the recommended names earlier, or edited the ‘manifest.yml’ file in the previous step, the application will be started, but *no* data is being sent to it yet.
 
+
 >If you removed the services section from ‘manifest.yml’, the application will *not* be started yet. First, bind the required service instances (‘cf bind-service’) to the application and then restage (‘cf restage’) it.  
 
 
@@ -197,8 +196,9 @@ CF uses the `manifest.yml’ file to upload the application to TAP. If you used 
 
 # Step 8: Sending data to Kafka  
 
-To send data to Kafka through a gateway you can either:
-- Change your directory to `client`, then push `space_shuttle_client` from the client directory to the TAP space with the existing gateway instance, using this command:
+To send data to Kafka through a gateway you can either:  
+
+- Change your directory to `client`, then push `space_shuttle_client` from the client directory to the TAP space with the existing Gateway instance, using this command:
 
         ‘cf push space-shuttle-client’  
  
@@ -211,7 +211,7 @@ Data will start to be sent to the application.
 
 In the TAP Console, navigate to **Applications** and click the link for the Space Shuttle Client. The space shuttle image appears, followed by the anomaly data grid, and, finally, by anomaly data.
 
->Note: It may take several minutes for the data grid to appear, and up to several hours for anomaly data to appear. Good data, however, is being sent immediately. You can check on data flow to the application via the following command in your CLI window:  
+>It may take several minutes for the data grid to appear, and up to several hours for anomaly data to appear. Good data, however, is being sent immediately. You can check on data flow to the application via the following command in your CLI window:  
           `cf logs space-shuttle`  
 Use your actual application name if you chose something other than the default name.  
 
