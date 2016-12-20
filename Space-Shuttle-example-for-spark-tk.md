@@ -76,9 +76,9 @@ A. In the TAP Console, navigate to the **Data catalog > Data sets** tab and then
 
 B In Jupyter, paste this URI over the default name for data set `ds=` in the third cell.  
 
-    ```
+```
     ds=”your_dataset_uri_here”
-    ```  
+```  
 
 C. In Jupyter, select the second cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below** (same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon) to run the script in the cell.
 
