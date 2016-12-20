@@ -82,10 +82,10 @@ B In Jupyter, paste this URI over the default name for data set `ds=` in the thi
 
 C. In Jupyter, select the second cell, then on the Jupyter menu, select **Cell > Run Cell, Select Below** (same as the ![](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Jup_Run_Sel_Next_Icon.png) icon) to run the script in the cell.
 
-D. When execution of the cell is finished, the asterisk in the `In [\*]’ text on the right side of the cell is replaced by the cell number. Work through Cells 3 through 6,  one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
+D. When execution of the cell is finished, the asterisk in the `In [*]` text on the right side of the cell is replaced by the cell number. Work through Cells 3 through 6,  one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
 
 E. When you start Cell 7, you will be prompted for:  
-- The URL of your TAP server. Paste the domain name of the TAP server into the field and press **Enter**. (Example: ontap07.demo-gotapaas.com.)  
+- The URL of your TAP server. Paste the domain name of the TAP server into the field and press **Enter**. (Example: `ontap07.demo-gotapaas.com`.)  
 - Your TAP user name. Type your user name and press **Enter**.  
 - Your TAP password. Type your password and press **Enter**.  
 
