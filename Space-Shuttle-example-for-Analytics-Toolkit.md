@@ -123,13 +123,13 @@ J. When finished, the URI for the created model in HDFS is displayed in the Outp
 # Step 6: Create the scoring model  
 To create the Scoring Engine service instance:
 
-A. From the TAP console, navigate to **Services > Marketplace**. Select the "TAP Scoring Engine” service.
+A. From the TAP console, navigate to **Services > Marketplace**. Select the "TAP Scoring Engine" service.
 
-B. Type the name ‘space-shuttle-scoring-engine’
+B. Type the name `space-shuttle-scoring-engine`
 
 C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair:
 
-    ‘key: uri value: hdfs://path_to_your_model_here'.
+    `key: uri value: hdfs://path_to_your_model_here`.
 
 D. Click the **Create new instance** button.  
 
