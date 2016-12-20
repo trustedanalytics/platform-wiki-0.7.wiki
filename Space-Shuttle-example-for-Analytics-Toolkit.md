@@ -137,7 +137,9 @@ B. Type the name `space-shuttle-scoring-engine`
 
 C. Click **+ Add an extra parameter** and add the URI to your model (from Step 5J) as part of this key/value pair:
 
-    `key: uri value: hdfs://path_to_your_model_here`  
+```
+    key: uri value: hdfs://path_to_your_model_here  
+```
 
 D. Click the **Create new instance** button.  
 
@@ -168,10 +170,10 @@ B. In the CLI, invoke maven to create a Java package:
     `mvn package`  
 
 
->Note: If you created service instances with different names than were recommended, edit the auto-generated `manifest.yml` file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
+>If you created service instances with different names than were recommended, edit the auto-generated `manifest.yml` file to adjust the names of service instances in the services section to match those that you have created. These files are located at: `src/cloudfoundry/`. You can also remove the services section and bind them manually later. You may also want to change the application host/name.  
 
 
->Note: The Linux `cp` command will fail in a Windows environment. In this case, manually copy two manifest (YAML) files from the subdirectories to the current working directory. Locations and files are:
+>The Linux `cp` command will fail in a Windows environment. In this case, manually copy two manifest (YAML) files from the subdirectories to the current working directory. Locations and files are:
 
     `target/classes/manifest.yml`
     `target/classes/manifest-mqtt.yml`
