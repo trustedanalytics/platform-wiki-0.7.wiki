@@ -148,9 +148,9 @@ D. Click the **Create new instance** button.
 
 ## Step 7: Create instances of additional services  
 Create the following required service instances (if they do *not* exist already):
-- InfluxDB (recommended name: ‘space-shuttle-db’)
-- Zookeeper (recommended name: ‘space-shuttle-zookeeper’, create as **Shared** plan)
-- Gateway (recommended name: ‘space-shuttle-gateway’)
+- InfluxDB (recommended name: `space-shuttle-db`)
+- Zookeeper (recommended name: `space-shuttle-zookeeper`, create as **Shared** plan)
+- Gateway (recommended name: `space-shuttle-gateway`)
 
 These services can all be found in **Services > Marketplace**.
 
