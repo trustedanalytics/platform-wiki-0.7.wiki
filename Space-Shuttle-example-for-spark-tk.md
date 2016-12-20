@@ -8,7 +8,7 @@ This page describes the steps for deploying the Analytics Toolkit version of the
 | 1 | Clone or Download the GitHub repository |  
 | 2 | Uploading training data set to HDFS |  
 | 3 | Creating the Jupyter instance and uploading Space Shuttle notebook |  
-| 4 | Connecting to TAP Analytics Toolkit server and generating the model |  
+| 4 | Connecting to TAP server and generating the model |  
 | 5 | Creating the scoring engine |  
 | 6 | Creating instances of additional services (InfluxDB, Zookeeper, and Gateway) |  
 | 7 | Building and uploading the central app |  
@@ -82,7 +82,7 @@ C. In Jupyter, select the second cell, then on the Jupyter menu, select **Cell >
 
 D. When execution of the cell is finished, the asterisk in the `In [\*]’ text on the right side of the cell is replaced by the cell number. Work through Cells 3 through 6,  one at a time, using **Cell > Run, Highlight Next**. Make sure you wait for the current cell to complete before moving to the next one.
 
-E. When you start Cell 7, you will be prompted for:
+E. When you start Cell 7, you will be prompted for:  
     - The URL of your TAP server. Paste the domain name of the TAP server into the field and press **Enter**. (Example: ontap07.demo-gotapaas.com.)
     - Your TAP user name. Type your user name and press **Enter**.
     - Your TAP password. Type your password and press **Enter**.
