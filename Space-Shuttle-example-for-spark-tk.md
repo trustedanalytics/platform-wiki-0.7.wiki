@@ -1,6 +1,6 @@
 ## Deploying Space Shuttle example to TAP
 
-This page describes the steps for deploying the spark-tk version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [located here](https://github.com/trustedanalytics/space-shuttle-demo).
+This page describes the steps for deploying the spark-tk version of the space-shuttle-demo application to TAP. Most of the major steps have sub-steps. The link to the GitHub repository for this example is [https://github.com/trustedanalytics/space-shuttle-demo](https://github.com/trustedanalytics/space-shuttle-demo).
 
 | Steps | Summary |
 |:-----:| ------- |
@@ -26,13 +26,13 @@ See the [*Sample environment variables for Windows*](#environment_windows) infor
 
 
 ## Step 1: Clone or Download GitHub repository  
-Clone/download [this GitHub repository](https://github.com/trustedanalytics/space-shuttle-demo) to your local system.
->New to GitHub?  Cloning instructions are  [located here](https://help.github.com/articles/cloning-a-repository/).
+Clone/download [https://github.com/trustedanalytics/space-shuttle-demo](https://github.com/trustedanalytics/space-shuttle-demo) to your local system.
+>New to GitHub?  Cloning instructions are here [https://help.github.com/articles/cloning-a-repository/](https://help.github.com/articles/cloning-a-repository/).
 
 
 ## Step 2: Uploading training data set to HDFS  
 
-A. Login to the TAP console and select the organization and space to work in from the drop-down menus in the upper right of the TAP console. 
+A. Login to the TAP console and select the organization and space from the drop-down menus in the upper right of the TAP console. 
 
 B. Navigate to **Data catalog > Submit Transfer**.
 
@@ -42,7 +42,7 @@ D. Find and select the sample training data file, which can be found here: `spac
 
 E. Enter a data set title in the **Title** field.
 
-F. Choose a **Category** if you want to help you keep things organized going forward. (**Other** is the default.)
+F. Choose a **Category** if you want to keep things organized going forward. (**Other** is the default.)
 
 G. Click the **Upload** button.
 
