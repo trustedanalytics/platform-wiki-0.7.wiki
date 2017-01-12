@@ -42,6 +42,10 @@ from sparktk import TkContext
 tc = TkContext()
 ```
 
+>The SparkContext created by TkContext follows the system's current Spark configuration. If your system defaults to HDFS, but you want to use a local file system instead, include `use_local_fs=True` when creating your TkContext, as follows:
+     ```  
+tc = sparktk.TkContext(use_local_fs=True)  
+     ```  
 ## Numbers
 Integers and floating point numbers used with the Analytics Toolkit are denoted: `ta.int32`. `ta.int64`, `ta.float32`, and `ta.float64`. With the spark-tk Library, these simply become `int` and `float`, respectively. See the following integer example.
 
