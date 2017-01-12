@@ -42,7 +42,7 @@ from sparktk import TkContext
 tc = TkContext()
 ```
 
-Note that the SparkContext created by TkContext follows the system's current Spark configuration. If your system defaults to HDFS, but you want to use a local file system instead (for example, for exporting models), include `use_local_fs=True` when creating your TkContext, as follows:  
+Note that the SparkContext created by `TkContext` follows the system's current Spark configuration. If your system defaults to HDFS, but you want to use a local file system instead (for example, for exporting models), include `use_local_fs=True` when creating your TkContext, as follows:  
   
       tc = sparktk.TkContext(use_local_fs=True)  
   
