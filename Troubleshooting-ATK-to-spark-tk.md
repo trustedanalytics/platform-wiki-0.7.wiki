@@ -22,7 +22,7 @@ You need to locate and specify the `.jar' file with the compatible JDBC driver w
 >>> tc = sparktk.TkContext(pyspark_submit_args='--jars myJDBCDriver.jar')
 ```
 
-### Q: I am using spark-tk and want to save files to my local file system instead of HDFS. How do I do that?
+### Q: I am using spark-tk and want to save files/export models to my local file system instead of HDFS. How do I do that?
 
 The SparkContext created by TkContext follows the system's current Spark configuration. If your system defaults to HDFS, but you want to use a local file system instead, include `use_local_fs=True` when creating your TkContext, as follows:  
   
