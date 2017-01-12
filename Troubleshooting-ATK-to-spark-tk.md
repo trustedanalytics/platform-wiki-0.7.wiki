@@ -24,7 +24,7 @@ You need to locate and specify the `.jar' file with the compatible JDBC driver w
 
 ### Q: I am using spark-tk and want to save files/export models to my local file system instead of HDFS. How do I do that?
 
-The SparkContext created by TkContext follows the system's current Spark configuration. If your system defaults to HDFS, but you want to use a local file system instead, include `use_local_fs=True` when creating your TkContext, as follows:  
+The SparkContext created by `TkContext` follows the system's current Spark configuration. If your system defaults to HDFS, but you want to use a local file system instead, include `use_local_fs=True` when creating your `TkContext`, as follows:  
   
       tc = sparktk.TkContext(use_local_fs=True)  
   
