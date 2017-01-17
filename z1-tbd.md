@@ -11,10 +11,13 @@ The upgrade script supports upgrading TAP 0.7.2/0.7.3 to TAP 0.7.4 with *no* CDH
 
 2.  Back up your mission-critical data (CDH, Docker DBMS, etc.).
 
-3.  Log in to your JumpBox instance using SSH and become `root`:
+3.  Log in to your JumpBox instance using SSH and become `root`:  
+
      `ssh ubuntu@<JumpBoxEIP> -i <key.pem>`  
 
-4.  Use your virtual terminal to copy the upgrade script to: `/root/upgrade_to_v0.7.4.sh`
+4.  Use your virtual terminal to copy the upgrade script to:  
+
+     `/root/upgrade_to_v0.7.4.sh`
 
 5.  As root, run the following command:
 
