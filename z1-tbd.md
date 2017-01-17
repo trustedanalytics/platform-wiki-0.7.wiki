@@ -1,122 +1,53 @@
-0.7.4-OrientDB-in-Jupyter
-#TAP 0.7.4 Using OrientDB with Jupyter  
+0.7.4-Upgrade-procedure
+## Run platform upgrade script
 
->Starting with TAP 0.7.4, you can access OrientDB from a Jupyter Notebook. This page shows you how to do that.
+>Applying this upgrade will stop and reboot your nodes. Therefore, you should reserve a window of *at least 3 hours* for the upgrade.
 
-##Connecting OrientDB with Jupyter  
+The upgrade script supports upgrading TAP 0.7.2/0.7.3 to TAP 0.7.4 with *no* CDH pre-work. When upgrading from TAP 0.7.0/0.7.1, however, you must update CDH first.
 
-1. Create an instance of OrientDB in TAP via **Services >Marketplace**. See [Creating a service instance](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Creating-a-service-instance).  
+>If you are using TAP 0.7.0 or TAP 0.7.1, refer to the [CDH update instructions](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7.3-Upgrade-CDH-to-5.7.1)
 
-2. After the OrientDB instance has been created, download the OrientDB keys to use in the Jupyter notebook. Here are the steps to do that:  
+1.  Make sure the CDH cluster state is green.
 
-    a. In the TAP Console, navigate to **Services >Instances**. 
-    
-    ![OrientDB in Jupyter Screen 1](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen1.PNG)  
-  
-    b. Locate your OrientDB instance and click on it. TAP displays **Create Key**.
+2.  Back up your mission-critical data (CDH, Docker DBMS, etc.).
 
-    ![OrientDB in Jupyter Screen 2](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen2.PNG)  
-  
-    ![OrientDB in Jupyter Screen 3](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen3.PNG)  
+3.  Log in to your JumpBox instance using SSH and become `root`:
+     `ssh ubuntu@<JumpBoxEIP> -i <key.pem>`  
 
-    c. click **Create Key**, enter a name for your key, and click the **Add** button.
+4.  Use your virtual terminal to copy the upgrade script to: `/root/upgrade_to_v0.7.4.sh`
 
-    ![OrientDB in Jupyter Screen 4](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen4.PNG)  
+5.  As root, run the following command:
 
-    d.   The name is displayed along with an **+ Add to exports option**. Click **+ Add to exports** to add these OrientDB keys to the export queue for the services on the page.
+    `chmod +x /root/upgrade_to_v0.7.4.sh; /root/upgrade_to_v0.7.4.sh`
 
-    ![OrientDB in Jupyter Screen 5](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen5.PNG)  
-
-    e.   Scroll up and click the **Export keys** button at the top right of the page to export the keys.
- 
-    ![OrientDB in Jupyter Screen 6](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen6.PNG)  
-    
-    >The **Export keys** button exports the *all* the keys in the export queue. Typically, these are the keys for just one service. If you need to export keys for multiple services, however, you can create the keys and add them to the export queue for all the desired services first, then click the **Export keys** button. 
-
-    f.   Scroll down to see the OrientDB keys in JSON format. Click the **Download JSON file** button to download the keys as a JSON file, so you can copy/paste them into your Jupyter notebook.
- 
-    ![OrientDB in Jupyter Screen 7](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen7.PNG)  
-    
-
-##Export/Import a graph to/from OrientDB database
-
-These steps assume you have already exported your OrientDB instance keys, as previously described. They also assume you have already created a Jupyter notebook.
-
->See [Creating a Jupyter Notebook Instance](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Creating-a-Jupyter-Notebook-Instance) if you are new to working with Jupyter notebooks.  
-
-1. Import the spark-tk library to your Jupyter notebook and establish a spark-tk context.
+  * with Kerberos disabled:
 
     ```
-import sparktk as tk  
-tc= tk.TkContext()  
+sudo -i curl -Sso upgrade_to_v0.7.4.sh https://s3.amazonaws.com/trustedanalytics/upgrade_to_v0.7.4.sh && sudo -i bash upgrade_to_v0.7.4.sh
     ```
 
-2. The `create_OrientDB_conf` API creates a connection to the OrientDB container. Copy the required settings from the previously downloaded OrientDB instance keys (connection settings) for use with this API..
+  * with Kerberos enabled:
+
     ```
-hostname = "localhost"
-portnumber = "xxxx"
-root_password = "rxkp094rbtvbli6d"
-orient_conf = tc.graph.create_orientdb_conf(hostname,portnumber,"admin","admin",root_password)
-orient_conf
+sudo -i curl -Sso upgrade_to_v0.7.4.sh https://s3.amazonaws.com/trustedanalytics/upgrade_to_v0.7.4.sh && sudo -i KERBEROS_ENABLED=True bash upgrade_to_v0.7.4.sh
     ```
 
-3. The `export_to_orientdb` API creates an OrientDB database with the specified name and exports the spark-tk graph to the database. The API returns summary statistics for the exported data. You can see this in the example that follows.
+6.  Monitor the upgrade process. If the command fails, try again. When done, all your nodes, including your JumpBox, will be rebooted.
 
-4. The `import_from_orientdb` API imports the graph from the given OrientDB database name to the spark-tk graph. You can see this in the example that follows.
+7.  Check the integrity of your data. Restore any data of bad or suspect integrity from the backups you made in step 2.
 
 
-#Example
 
-The code snippets here show a graph being exported to the OrientDB database, then imported back.
+## Openstack/Bare Metal Troubleshooting
 
-For the following graph dataset:
-
-```
-v = tc.frame.create([("a", "Alice", 34,"female"),
-                     ("b", "Bob", 36,"male"),
-                     ("c", "Charlie", 30,"male"),
-                     ("d", "David", 29,"male"),
-                     ("e", "Esther", 32,"female"),
-                     ("f", "Fanny", 36,"female")], ["id", "name", "age","gender"])
-```
+If you *cannot* create organizations or users, the `auth-gateway` service is having issues with the Znode connection. The following procedure will synchronize organizations and repair the problem.
 
 ```
-e = tc.frame.create([("a", "b", "friend"),
-                     ("b", "c", "follow"),
-                     ("c", "b", "follow"),
-                     ("f", "c", "follow"),
-                     ("e", "f", "follow"),
-                     ("e", "d", "friend"),
-                     ("d", "a", "friend"),
-                     ("a", "e", "friend")], ["src", "dst", "relationship"])
+cf se auth-gateway ENGINE_TIMEOUT 6000
+cf restage auth-gateway
+curl -X PUT -H "Authorization: $(cf oauth-token |grep bearer)" -v auth-gateway.<tap_domain>/synchronize?async=true -f
 ```
-
-Create a spark-tk graph:
-
+wait ~45 minutes.
 ```
-graph.graphframe.vertices.show()
-graph.graphframe.edges.show()
+curl -X PUT -H "Authorization: $(cf oauth-token |grep bearer)" -v auth-gateway.<tap_domain>/jobs/<jobId from synchronize output>
 ```
-
-Export the graph to the OrientDB database:
-
-```
-graph.export_to_orientdb(orient_conf,
-                         db_name = "Demo" ,
-                         vertex_type_column_name="gender",
-                         edge_type_column_name="relationship",
-                         batch_size=1000,
-                         db_properties=({"db.validation":"false"}))
-```
-
-Import the data back from OrientDB to the spark-tk graph:
-
-```
-orient_graph = tc.graph.import_orientdb_graph(orient_conf,
-                                              db_name="Demo",
-                                              db_properties=({"db.validation":"false"}))
-```
-
->The `db_properties` parameter is an optional parameter to configure the OrientDB database default settings. For more information on OrientDB database properties options, see http://orientdb.com/docs/2.1/Configuration.html
- 
->To access the OrientDB studio from TAP, see https://github.com/trustedanalytics/platform-wiki-0.7/wiki/OrientDB#accessing-the-orientdb-dashboard
