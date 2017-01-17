@@ -46,19 +46,19 @@ These steps assume you have already exported your OrientDB instance keys, as pre
 
 1. Import the spark-tk library to your Jupyter notebook and establish a spark-tk context.
 
-```
+    ```
 import sparktk as tk  
 tc= tk.TkContext()  
-```
+    ```
 
 2. The `create_OrientDB_conf` API creates a connection to the OrientDB container. Copy the required settings from the previously downloaded OrientDB instance keys (connection settings) for use with this API..
-```
+    ```
 hostname = "localhost"
 portnumber = "xxxx"
 root_password = "rxkp094rbtvbli6d"
 orient_conf = tc.graph.create_orientdb_conf(hostname,portnumber,"admin","admin",root_password)
 orient_conf
-```
+    ```
 
 3. The `export_to_orientdb` API creates an OrientDB database with the specified name and exports the spark-tk graph to the database. The API returns summary statistics for the exported data. You can see this in the example that follows.
 
