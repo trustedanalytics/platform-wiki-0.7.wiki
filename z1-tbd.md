@@ -5,7 +5,7 @@
 
 ##Connecting OrientDB with Jupyter  
 
-1. Create an instance of OrientDB in TAP via **Services >Marketplace**. See [Creating a service instance]().  
+1. Create an instance of OrientDB in TAP via **Services >Marketplace**. See [Creating a service instance](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Creating-a-service-instance).  
 
 2. After the OrientDB instance has been created, download the OrientDB keys to use in the Jupyter notebook. Here are the steps to do that: 
     a. In the TAP Console, navigate to **Services >Instances**. 
