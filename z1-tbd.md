@@ -10,31 +10,31 @@
 2. After the OrientDB instance has been created, download the OrientDB keys to use in the Jupyter notebook. Here are the steps to do that: 
     a. In the TAP Console, navigate to **Services >Instances**. 
     
-    ![]()  
+    ![OrientDB in Jupyter Screen 1](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen1.PNG)  
   
     b. Locate your OrientDB instance and click on it. TAP displays **Create Key**.
 
-    ![]()  
+    ![OrientDB in Jupyter Screen 2](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen2.PNG)  
   
-    ![]()  
+    ![OrientDB in Jupyter Screen 3](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen3.PNG)  
 
     c. click **Create Key**, enter a name for your key, and click the **Add** button.
 
-    ![]()  
+    ![OrientDB in Jupyter Screen 4](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen4.PNG)  
 
     d.   The name is displayed along with an **+ Add to exports option**. Click **+ Add to exports** to add these OrientDB keys to the export queue for the services on the page.
 
-    ![]()  
+    ![OrientDB in Jupyter Screen 5](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen5.PNG)  
 
     e.   Scroll up and click the **Export keys** button at the top right of the page to export the keys.
  
-    ![]()  
+    ![OrientDB in Jupyter Screen 6](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen6.PNG)  
     
     >The **Export keys** button exports the all the keys in the export queue. Typically, these are the keys for just one service. If you need to export keys for multiple services, however, you can create the keys and add them to the export queue for all the desired services first, then click the **Export keys** button. 
 
     f.   Scroll down to see the OrientDB keys in JSON format. Click the **Download JSON file** button to download the keys as a JSON file, so you can copy/paste them into your Jupyter notebook.
  
-    ![]()  
+    ![OrientDB in Jupyter Screen 7](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen7.PNG)  
     
 
 ##Export/Import a graph to/from OrientDB database
