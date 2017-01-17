@@ -42,7 +42,7 @@
 
 These steps assume you have already exported your OrientDB instance keys, as previously described. They also assume you have already created a Jupyter notebook.
 
->See Creating a Jupyter Notebook if you are new to working with Jupyter notebooks.  
+>See [Creating a Jupyter Notebook instance](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Creating-a-Jupyter-Notebook-Instance)if you are new to working with Jupyter notebooks.  
 
 1. Import the spark-tk library to your Jupyter notebook and establish a spark-tk context.
 
