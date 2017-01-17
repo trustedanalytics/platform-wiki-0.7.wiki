@@ -31,7 +31,7 @@
  
     ![OrientDB in Jupyter Screen 6](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Marketplace_Instances_Orientdb_Keys_v7_Screen6.PNG)  
     
-    >The **Export keys** button exports the all the keys in the export queue. Typically, these are the keys for just one service. If you need to export keys for multiple services, however, you can create the keys and add them to the export queue for all the desired services first, then click the **Export keys** button. 
+    >The **Export keys** button exports the *all* the keys in the export queue. Typically, these are the keys for just one service. If you need to export keys for multiple services, however, you can create the keys and add them to the export queue for all the desired services first, then click the **Export keys** button. 
 
     f.   Scroll down to see the OrientDB keys in JSON format. Click the **Download JSON file** button to download the keys as a JSON file, so you can copy/paste them into your Jupyter notebook.
  
