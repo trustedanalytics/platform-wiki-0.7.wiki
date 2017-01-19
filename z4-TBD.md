@@ -17,7 +17,7 @@ The easiest way to get started with Spark-tk on TAP is within a Jupyter notebook
   
     ![Accessing Readme files](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen1.PNG)  
   
-3. The README notebook demonstrates how to create a SparkContext and contains some simple Spark code.
+3. The README notebook demonstrates how to create a SparkContext and contains some simple Spark-tk code.
   
     ![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen2.PNG)
 
@@ -36,7 +36,7 @@ The other example notebooks show how to use Spark dataframes, RDDs, streaming, S
   
     ![Jupyter Terminal](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen5.PNG)  
 
-You can enter CF commands in the terminal window.
+You can enter CLI commands in the terminal window.
 
 ##Troublshooting Tips
 
@@ -45,3 +45,5 @@ You can enter CF commands in the terminal window.
 The SparkContext created by `TkContext` follows the system's current Spark configuration. If your system defaults to HDFS, but you want to use a local file system instead, include `use_local_fs=True` when creating your `TkContext`, as follows:  
   
       tc = sparktk.TkContext(use_local_fs=True)  
+
+If switching from ATK to Spark-tk, some additional information is available at: []().
