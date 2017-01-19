@@ -72,7 +72,7 @@ To apply the TAP 0.7.4 upgrade follow the instructions at [0.7.4-upgrade-procedu
 
 | Application name | TAP 0.7.3 | TAP 0.7.4 |
 | ---------------- | --------- | --------- |
-| atk | 0.7.3 | <no longer supported> |
+| atk | 0.7.3 | (no longer supported) |
 | spark-tk | 0.7.3 | 0.7.4 |
 | scoring-engine-for-spark-tk | 0.7.3 | 0.7.4 |
 | jupyter | 0.7.3 | 0.7.4 |
