@@ -1,4 +1,7 @@
+Getting-started-with-spark-tk
 ##Getting Started with Spark-tk
+
+>Spark-tk is supported in TAP versions 0.7.3 and 0.7.4.
 
 Spark-tk is an analytics toolkit library that is compatible with Apache Spark. It provides APIs for Python and Scala. This page explains how to use Spark in TAP.
 
