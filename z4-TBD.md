@@ -21,7 +21,7 @@ The easiest way to get started with Spark-tk on TAP is within a Jupyter notebook
   
     ![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen2.PNG)
 
-The other example notebooks show how to use Spark-tk dataframes, RDDs, streaming, SQL, and machine learning with K-Means and Linear Regression.
+The other example notebooks show how to use Spark-tk Datacatalog, Frame, Latent Dirichlet Allocation, and Logistic Regression.
   
 ![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen3.PNG)
 
@@ -46,4 +46,4 @@ The SparkContext created by `TkContext` follows the system's current Spark confi
   
       tc = sparktk.TkContext(use_local_fs=True)  
 
-If switching from ATK to Spark-tk, some additional information is available at: []().
+If switching from ATK to Spark-tk, some additional information is available at: [https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Switching-from-Analytics-Toolkit-to-spark-tk-Library](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Switching-from-Analytics-Toolkit-to-spark-tk-Library).
