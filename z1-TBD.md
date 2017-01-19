@@ -49,8 +49,10 @@ If you *cannot* create organizations or users, the `auth-gateway` service is hav
 cf se auth-gateway ENGINE_TIMEOUT 6000
 cf restage auth-gateway
 curl -X PUT -H "Authorization: $(cf oauth-token |grep bearer)" -v auth-gateway.<tap_domain>/synchronize?async=true -f
-```
-wait ~45 minutes.
+```  
+
+Wait ~45 minutes.  
+
 ```
 curl -X PUT -H "Authorization: $(cf oauth-token |grep bearer)" -v auth-gateway.<tap_domain>/jobs/<jobId from synchronize output>
 ```
