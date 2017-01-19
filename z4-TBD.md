@@ -10,9 +10,9 @@ The easiest way to get started with Spark-tk on TAP is within a Jupyter notebook
 
 1. First, [create a Jupyter notebook](/Building-Analytics/Creating_Jupyter_Notebook_Instance.md).
 
-2. Open your Jupyter instance and navigate to **jupyter-default-notebooks/notebooks/examples/tklibs/sparktk/README.ipynb**  
+2. Open your Jupyter instance and navigate to **/examples/tklibs/sparktk/README.ipynb**  
   
-    ![Accessing Readme files](/wikiImages/Sparktk_Start_v7_Screen1mages/Sparktk_Start_v7_Screen1.png)  
+    ![Accessing Readme files](/wikiImages/Sparktk_Start_v7_Screen1.png)  
   
 3. The README notebook demonstrates how to create a SparkContext and contains some simple Spark code.
   
@@ -20,7 +20,7 @@ The easiest way to get started with Spark-tk on TAP is within a Jupyter notebook
 
 The other example notebooks show how to use Spark dataframes, RDDs, streaming, SQL, and machine learning with K-Means and Linear Regression.
   
-    ![Readme files in Jupyter Sample](/wikiImages/Sparktk_Start_v7_Screen3.png)
+![Readme files in Jupyter Sample](/wikiImages/Sparktk_Start_v7_Screen3.png)
 
 >More information about Spark is available on the [Apache Spark website](http://spark.apache.org/)
 
@@ -31,7 +31,7 @@ The other example notebooks show how to use Spark dataframes, RDDs, streaming, S
 
 2. Select **Terminal** from the sub menu to open a new terminal within Jupyter. 
   
-    ![Jupyter Terminal](/wikiImages/Sparktk_Start_v7_Screen5mages/Sparktk_Start_v7_Screen5mages/Sparktk_Start_v7_Screen5mages/Sparktk_Start_v7_Screen5.png)  
+    ![Jupyter Terminal](/wikiImages/Sparktk_Start_v7_Screen5mages/Sparktk_Start_v7_Screen5mages/Sparktk_Start_v7_Screen5.png)  
 
 You can enter Spark commands (spark-shell, spark-submit, etc.) in the terminal window.
 
