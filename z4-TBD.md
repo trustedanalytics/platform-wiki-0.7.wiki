@@ -17,11 +17,11 @@ The easiest way to get started with Spark-tk on TAP is within a Jupyter notebook
   
     ![Accessing Readme files](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen1.PNG)  
   
-3. The README notebook demonstrates how to create a SparkContext and contains some simple Spark-tk code.
+3. The README notebook demonstrates how to create a TkContext for Spark-tk and contains some simple Spark-tk code.
   
     ![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen2.PNG)
 
-The other example notebooks show how to use Spark dataframes, RDDs, streaming, SQL, and machine learning with K-Means and Linear Regression.
+The other example notebooks show how to use Spark-tk dataframes, RDDs, streaming, SQL, and machine learning with K-Means and Linear Regression.
   
 ![Readme files in Jupyter Sample](https://github.com/trustedanalytics/platform-wiki/blob/master/wikiImages/Sparktk_Start_v7_Screen3.PNG)
 
