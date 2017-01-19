@@ -11,7 +11,7 @@ Spark-tk is an analytics toolkit library that is compatible with Apache Spark. I
 
 The easiest way to get started with Spark-tk on TAP is within a Jupyter notebook, as follows:
 
-1. First, [create a Jupyter notebook](Creating_Jupyter_Notebook_Instance.md).
+1. First, [create a Jupyter notebook](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Creating-a-Jupyter-Notebook-Instance).
 
 2. Open your Jupyter instance and navigate to **/examples/tklibs/sparktk/README.ipynb**  
   
