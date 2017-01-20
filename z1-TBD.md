@@ -3,23 +3,23 @@
 
 >Applying this upgrade will stop and reboot your nodes. Therefore, you should reserve a window of *at least 3 hours* for the upgrade.
 
-The upgrade script supports upgrading TAP 0.7.2/0.7.3 to TAP 0.7.4 with *no* CDH pre-work. When upgrading from TAP 0.7.0/0.7.1, however, you must update CDH first.
-
->If you are using TAP 0.7.0 or TAP 0.7.1, refer to the [CDH update instructions](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7.3-Upgrade-CDH-to-5.7.1)
+The upgrade script supports upgrading TAP 0.7.3 to TAP 0.7.4 with *no* CDH pre-work.
 
 1.  Make sure the CDH cluster state is green.
 
 2.  Back up your mission-critical data (CDH, Docker DBMS, etc.).
 
-3.  Log in to your JumpBox instance using SSH and become `root`:  
+3. Back up all ELK data if needed, as the upgrade process will clear all indices.
+
+4.  Log in to your JumpBox instance using SSH and become `root`:  
 
      `ssh ubuntu@<JumpBoxEIP> -i <key.pem>`  
 
-4.  Use your virtual terminal to copy the upgrade script to:  
+5.  Use your virtual terminal to copy the upgrade script to:  
 
      `/root/upgrade_to_v0.7.4.sh`
 
-5.  As root, run the following command:
+6.  As root, run the following command:
 
     `chmod +x /root/upgrade_to_v0.7.4.sh; /root/upgrade_to_v0.7.4.sh`
 
@@ -35,9 +35,9 @@ sudo -i curl -Sso upgrade_to_v0.7.4.sh https://s3.amazonaws.com/trustedanalytics
 sudo -i curl -Sso upgrade_to_v0.7.4.sh https://s3.amazonaws.com/trustedanalytics/upgrade_to_v0.7.4.sh && sudo -i KERBEROS_ENABLED=True bash upgrade_to_v0.7.4.sh
     ```
 
-6.  Monitor the upgrade process. If the command fails, try again. When done, all your nodes, including your JumpBox, will be rebooted.
+7.  Monitor the upgrade process. If the command fails, try again. When done, all your nodes, including your JumpBox, will be rebooted.
 
-7.  Check the integrity of your data. Restore any data of bad or suspect integrity from the backups you made in step 2.
+8.  Check the integrity of your data. Restore any data of bad or suspect integrity from the backups you made in step 2.
 
 
 
