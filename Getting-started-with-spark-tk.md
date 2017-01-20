@@ -1,4 +1,3 @@
-Getting-started-with-spark-tk
 ##Getting Started with Spark-tk
 
 >Spark-tk is supported in TAP versions 0.7.3 and 0.7.4.
