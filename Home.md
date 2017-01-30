@@ -48,6 +48,7 @@
   - [How EnableIoT uses Gearpump](https://github.com/enableiot/iotanalytics-gearpump-rule-engine/wiki)
 * Miscellaneous Topics
   - [[OrientDB]]
+  - [Using OrientDB in Jupyter](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/0.7.4-OrientDB-in-Jupyter)
   - [[REST APIs Documentation]]
   - [Getting Started with Spark-tk](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Getting-started-with-spark-tk)
   - [[Spark-in-TAP]]
