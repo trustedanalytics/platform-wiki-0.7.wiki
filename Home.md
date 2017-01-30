@@ -49,6 +49,7 @@
 * Miscellaneous Topics
   - [[OrientDB]]
   - [[REST APIs Documentation]]
+  - [Getting Started with Spark-tk](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/Getting-started-with-spark-tk)
   - [[Spark-in-TAP]]
   - [[System Logs]]
   - [[Components and Versions]]
