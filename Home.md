@@ -1,6 +1,6 @@
 ## Wiki for Trusted Analytics Platform  
 
-> See [TAP JIRA Guidelines](https://github.com/trustedanalytics/platform-wiki-0.7/wiki/JIRA-Project-for-Trusted-Analytics-Platform) for information on submitting an issue or feature request for TAP.
+TAP JIRA is no longer available.
 
 * Trusted Analytics Platform (TAP)
    - [Overview] (Overview of Trusted Analytics Platform)
