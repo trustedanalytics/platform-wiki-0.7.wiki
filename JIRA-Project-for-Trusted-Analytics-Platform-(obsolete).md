@@ -1,7 +1,6 @@
-# JIRA Project
-To ease TAP development and use, a JIRA project for TAP has been created.  
+# JIRA Project (obsolete)
 
-> See https://trustedanalytics.atlassian.net to submit issues/requests now.
+**JIRA project for TAP is no longer available.**
 
 This JIRA project allows you to:
 * Enter defects for platform components
